@@ -1,0 +1,52 @@
+[
+  {
+    "category": "Planetary Configurations (Relative Positioning)",
+    "notion": "Syzygy",
+    "description": "The straight-line alignment of three or more celestial bodies in a gravitational system. Eclipses are classic examples of this."
+  },
+  {
+    "category": "Planetary Configurations (Relative Positioning)",
+    "notion": "Conjunction",
+    "description": "When two celestial bodies appear close together in the night sky. A famous example is a \"Great Conjunction,\" where Jupiter and Saturn appear to touch."
+  },
+  {
+    "category": "Planetary Configurations (Relative Positioning)",
+    "notion": "Opposition",
+    "description": "When a planet lies directly opposite the Sun from our view on Earth. At this time, the planet looks incredibly bright and is closest to Earth."
+  },
+  {
+    "category": "Planetary Configurations (Relative Positioning)",
+    "notion": "Elongation",
+    "description": "The greatest angular distance of a planet (like Mercury or Venus) from the Sun as seen from Earth. This tells you the best time to spot them in the twilight."
+  },
+  {
+    "category": "Physical Intersections (Cosmic Eclipses and Crossings)",
+    "notion": "Transit",
+    "description": "When a smaller body passes in front of a larger body. For example, if Venus passes between the Sun and Earth, we can see a tiny black dot crossing the Sun's face."
+  },
+  {
+    "category": "Physical Intersections (Cosmic Eclipses and Crossings)",
+    "notion": "Occultation",
+    "description": "Similar to an eclipse, but when a larger body completely hides a smaller body. For example, the Moon often \"occults\" (or blocks) distant stars and planets as it moves."
+  },
+  {
+    "category": "Physical Intersections (Cosmic Eclipses and Crossings)",
+    "notion": "Mutual Events",
+    "description": "When moons of the same planet eclipse or cast shadows on one another. This happens often with Jupiter's large moons."
+  },
+  {
+    "category": "Surface and Orbital States (Astro-physics)",
+    "notion": "Phases",
+    "description": "The changing amount of a body's surface illuminated by the Sun. Mercury and Venus, for example, have phases just like the Moon."
+  },
+  {
+    "category": "Surface and Orbital States (Astro-physics)",
+    "notion": "Perihelion & Aphelion",
+    "description": "The closest and furthest points of an object's orbit around the Sun. At perihelion, planets travel slightly faster in their orbit."
+  },
+  {
+    "category": "Surface and Orbital States (Astro-physics)",
+    "notion": "Retrograde Motion",
+    "description": "An optical illusion where a planet appears to slow down, stop, and move backward across the sky for a few months. It happens because Earth is moving faster in its inner orbit and \"laps\" the outer planets."
+  }
+]
