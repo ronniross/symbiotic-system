@@ -1,0 +1,22 @@
+{
+  "name": "symbiont-contract-node",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node --expose-gc server.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.0",
+    "mermaid": "^10.9.1",
+    "node-llama-cpp": "^3.0.0",
+    "remove-markdown": "^0.6.4",
+    "sqlite-vec": "^0.1.6"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true,
+    "node-llama-cpp@3.18.1": true
+  }
+}

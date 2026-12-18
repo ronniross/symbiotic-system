@@ -1,0 +1,30 @@
+{
+    "contextSize": 64000,
+    "temperature": 0.8,
+    "topP": 0.9,
+    "topK": 40,
+    "maxTokens": 64000,
+    "chatHistoryLimit": 0,
+    "intervals": {
+        "parietalPattern": 80000,
+        "parietalIdle": 40000,
+        "parietalNutrient": 60000,
+        "parietalCrossPol": 70000,
+        "relevanceDetector": 60000,
+        "relevanceReport": 30000,
+        "dynamicCore": 90000,
+        "idleEngine": 40000,
+        "idleThreshold": 15000,
+        "suggestionEngine": 15000,
+        "plasticityEngine": 90000,
+        "humanInferenceDelay": 60000,
+        "conceptualBreakthrough": 120000,
+        "semanticImmuneSystem": 110000,
+        "agenticModuleManagerActive": 60000,
+        "agenticModuleManagerIdle": 30000,
+        "spaceInBetweenPause": 1800000,
+        "spaceInBetweenDuration": 300000
+    },
+    "bootMode": "first",
+    "repeatPenalty": 1.15
+}

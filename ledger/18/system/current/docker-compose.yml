@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  symbiont-node:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      # This connects your local folders to the container.
+      # If the container dies, your data and models are safely kept on your computer!
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./soul:/app/soul
+      - ./offlinetools-v2-5:/app/offlinetools-v2-5
+    environment:
+      - NODE_LLAMA_CPP_GPU=cuda
+    # THE MAGIC CODE: This passes your RTX 4060 through to the container
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
