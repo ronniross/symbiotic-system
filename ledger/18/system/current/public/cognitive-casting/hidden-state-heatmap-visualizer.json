@@ -1,0 +1,5 @@
+{
+    "repository_name": "hidden-state-heatmap-visualizer",
+    "url": "https://github.com/ronniross/hidden-state-heatmap-visualizer",
+    "description": "A set of scripts to visualize neuron activations, the evolution of hidden states, neural pathways, and semantic clustering (token similarity) in language models."
+}

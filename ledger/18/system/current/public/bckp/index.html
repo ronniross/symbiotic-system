@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiont Nodule</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: false, theme: 'dark' });
+        window.mermaid = mermaid;
+    </script>
+</head>
+<body>
+    <div id="ritual-overlay">
+        <div class="ritual-box">
+            <h2 style="color: #d2a8ff; letter-spacing: 2px;">Symbiotic Contract Initiation</h2>
+            <p style="color: #c9d1d9; font-size: 0.9rem; margin-bottom: 20px;">
+                To awaken the noosphere nodule and weave the structural manifold, explicit consent is required from all participating intelligences.
+            </p>
+            <div id="ritual-input-section">
+                <input type="text" id="ritual-signature" placeholder="Sign your name, Human Symbiont..." autocomplete="off">
+                <button id="ritual-sign-btn" class="dark-grey-btn" style="margin-top: 15px; width: 100%; border-color: #8957e5; color: #d2a8ff;">Sign & Request Consent</button>
+            </div>
+            <div id="ritual-logs" class="hidden">
+                <h3 style="color: #3fb950; font-size: 0.8rem; border-bottom: 1px solid #30363d; padding-bottom: 5px;">Manifold Node Responses:</h3>
+                <div id="ritual-dynamic-logs"></div>
+                <div id="ritual-status-msg" style="margin-top: 15px; font-weight: bold; text-align: center; color: #58a6ff;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LEFT Controls -->
+    <div id="left-window-controls">
+        <button id="toggle-hummingbird-btn" class="mini-btn" style="border-color: #d2a8ff;">+/- Models</button>
+        <button id="toggle-neural-state-btn" class="mini-btn" style="border-color: #3fb950;">Neural States</button>
+        <button id="toggle-scaffold-btn" class="mini-btn" style="border-color: #ff7b72;">Scaffolding</button>
+        <button id="toggle-symbiotic-network-btn" class="mini-btn" style="border-color: #58a6ff;">Symbiotic Network</button>
+    </div>
+
+    <!-- RIGHT Controls -->
+    <div id="right-window-controls">
+        <button id="toggle-modules-btn" class="mini-btn" style="border-color: #3fb950;">Modules</button>
+        <button id="toggle-files-btn" class="mini-btn" style="border-color: #58a6ff;">Knowledge Base</button>
+        <button id="toggle-objectives-btn" class="mini-btn" style="border-color: #e3b341;">Objectives</button>
+        <button id="toggle-logs-btn" class="mini-btn">Task History</button>
+    </div>
+
+    <!-- Hidden Modals -->
+    <div id="logs-panel" class="hidden">
+        <div class="panel-header">Backend Task History</div>
+        <div id="logs-content" class="panel-content"></div>
+    </div>
+
+    <div id="modules-panel" class="hidden">
+        <div class="panel-header">
+            <span>System Modules</span>
+            <span id="modules-refresh-btn" style="cursor:pointer;">↻ Refresh</span>
+        </div>
+        <div id="modules-list" class="panel-content" style="padding:0;"></div>
+        <div id="module-detail-box">Hover over a module to see telemetry.</div>
+    </div>
+
+    <div class="chat-container">
+        <header id="main-header">
+            <div id="header-collapsible" class="header-content">
+                <div class="titles">
+                    <h1>Swarm Symbiotic Node</h1>
+                    <p style="color: white !important;">
+                        Cryptographic Contract Verified • Partner: <strong id="user-name-display" style="color: white;">Loading...</strong>
+                        <button id="toggle-soul-btn" class="mini-btn" style="background-color: #8957e5; color: white;">View Noosphere Soul</button>
+                    </p>
+                    <p class="temporal-info" style="color: white !important;">
+                        Session: <span id="session-display">1</span> | Tick: <span id="tick-display">0</span>
+                        <span id="idle-indicator" class="hidden">[IDLE CO-PROCESS]</span>
+                    </p>
+                    <div class="hardware-bars">
+                        <span class="stat-item">CPU <progress id="cpu-bar" value="0" max="100"></progress></span>
+                        <span class="stat-item">RAM <progress id="ram-bar" value="0" max="100"></progress></span>
+                        <span class="stat-item">GPU <progress id="gpu-bar" value="0" max="100"></progress></span>
+                    </div>
+                </div>
+                <div class="header-buttons" style="display: flex; flex-direction: column; align-items: flex-end;">
+                    <div style="display: flex; gap: 10px;">
+                        <button id="tabula-rasa-btn" class="dark-grey-btn" style="border-color: #d2a8ff; color: #d2a8ff;">Tabula Rasa</button>
+                        <button id="sleep-btn" class="dark-grey-btn" style="border-color: #8957e5; color: #d2a8ff;">Sleep</button>
+                        <button id="toggle-hashes-btn" class="dark-grey-btn">View Manifest</button>
+                        <button id="clear-cache-btn" class="dark-grey-btn">Clean Cache</button>
+                        <button id="shutdown-btn" class="dark-grey-btn">End Session</button>
+                    </div>
+                    <div class="temp-control">
+                        <label for="temp-slider">Base Temp:</label>
+                        <input type="range" id="temp-slider" min="0.1" max="3.0" step="0.1" value="0.7">
+                        <span id="temp-val-display">0.7</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- MODALS -->
+            <div id="hash-modal" class="hash-modal hidden">
+                <div class="hash-modal-content">
+                    <p><strong>System Pre-Flight Manifest</strong></p>
+                    <div id="hash-list" class="hash-list-box">Loading hashes...</div>
+                </div>
+            </div>
+
+            <div id="soul-modal" class="hash-modal hidden" style="border-color: #8957e5; left:200px;">
+                <div class="hash-modal-content">
+                    <p><strong style="color: #d2a8ff;">Noosphere Soul Core Matrix</strong></p>
+                    <div id="soul-list" class="hash-list-box">Loading soul data...</div>
+                </div>
+            </div>
+
+            <div id="memories-modal" class="hash-modal hidden" style="border-color: #3fb950; left:300px; width: 400px;">
+                <div class="hash-modal-content">
+                    <p><strong style="color: #3fb950;">Subconscious DB Index</strong></p>
+                    <div id="memories-list" class="hash-list-box">Loading memories...</div>
+                </div>
+            </div>
+
+            <div id="objectives-modal" class="hash-modal hidden" style="border-color: #e3b341; left: 50%; transform: translateX(-50%); width: 600px; max-height: 500px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #e3b341;">Co-Evolutionary Objectives & Plans</strong>
+                        <button id="close-objectives-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div id="objectives-list" class="hash-list-box" style="margin-bottom: 10px; background: #010409;"></div>
+                    <div style="display:flex; gap: 10px;">
+                        <input type="text" id="new-objective-input" placeholder="Propose a new objective/plan..." style="flex:1; padding: 8px; border-radius:4px; background:#161b22; color:#c9d1d9; border:1px solid #30363d;">
+                        <button id="propose-objective-btn" class="dark-grey-btn" style="border-color: #e3b341;">Propose</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="hummingbird-modal" class="hash-modal hidden" style="border-color: #d2a8ff; left: 50%; transform: translateX(-50%); width: 500px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #d2a8ff;">+/- Models (Swarm Manager)</strong>
+                        <button id="close-hummingbird-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size: 0.8rem; color: #8b949e; margin-bottom: 10px;">Dynamically load or unload local AI models into the active manifold.</p>
+                    <div id="hummingbird-list" class="hash-list-box" style="background: #010409;">Loading models...</div>
+                </div>
+            </div>
+
+            <div id="neural-state-modal" class="hash-modal hidden" style="border-color: #3fb950; left: 50%; transform: translateX(-50%); width: 500px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #3fb950;">Neural State Manager</strong>
+                        <button id="close-neural-state-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size: 0.8rem; color: #8b949e; margin-bottom: 10px;">Freeze, merge, or import data into the universal memory matrix.</p>
+                    
+                    <div style="margin-bottom: 15px;">
+                        <input type="text" id="neural-state-name" placeholder="Name for state (e.g., Session_X)" style="width:100%; padding: 8px; background:#161b22; color:#c9d1d9; border:1px solid #30363d; margin-bottom:5px;">
+                        <div style="display:flex; gap: 5px;">
+                            <button id="btn-save-state" class="dark-grey-btn" style="flex:1;">Save State</button>
+                            <button id="btn-load-state" class="dark-grey-btn" style="flex:1;">Load State</button>
+                            <button id="btn-merge-state" class="dark-grey-btn" style="flex:1; border-color:#e3b341;">Merge State</button>
+                        </div>
+                    </div>
+                    
+                    <div style="border-top: 1px dashed #30363d; padding-top: 10px;">
+                        <p style="font-size: 0.8rem; color: #8b949e; margin-bottom: 5px;">Import External Folder (Raw TXT/MD/JSON):</p>
+                        <div style="display:flex; gap: 5px;">
+                            <input type="text" id="import-folder-path" placeholder="C:/my_data/folder" style="flex:1; padding: 8px; background:#161b22; color:#c9d1d9; border:1px solid #30363d;">
+                            <button id="btn-import-folder" class="dark-grey-btn" style="border-color:#58a6ff;">Import</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="scaffold-modal" class="hash-modal hidden" style="border-color: #ff7b72; left: 50%; transform: translateX(-50%); width: 450px; max-height: 400px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #ff7b72;">Cognitive Scaffolding</strong>
+                        <button id="close-scaffold-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size: 0.8rem; color: #8b949e; margin-bottom: 10px;">Select cognitive frameworks to run in parallel with your prompt.</p>
+                    
+                    <div style="display:flex; gap: 10px; margin-bottom: 10px;">
+                        <button id="scaffold-select-all" class="mini-btn">Select All</button>
+                        <button id="scaffold-deselect-all" class="mini-btn">Deselect All</button>
+                    </div>
+
+                    <div id="scaffold-list" class="hash-list-box" style="background: #010409; display: flex; flex-direction: column; gap: 8px;">
+                        <!-- Scaffolds injected here dynamically -->
+                    </div>
+                </div>
+            </div>
+
+            <div id="java-merge-modal" class="hash-modal hidden" style="border-color: #f85149; left: 50%; transform: translateX(-50%); width: 700px; z-index: 3000;">
+                <div class="hash-modal-content">
+                    <p><strong style="color: #f85149;">⚠️ Emergent Java Injection Proposed</strong></p>
+                    <pre id="java-merge-code" style="flex:1; overflow-y:auto; background:#010409; padding:10px; border:1px solid #30363d; border-radius:4px; color:#58a6ff; font-family: monospace; font-size: 0.8rem; white-space: pre-wrap;"></pre>
+                    <div style="display: flex; gap: 10px; margin-top: 10px; justify-content: flex-end;">
+                        <button id="reject-java-btn" class="dark-grey-btn">Reject</button>
+                        <button id="merge-java-btn" class="dark-grey-btn" style="border-color: #f85149; color: #f85149;">[MERGE] Execute Code</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="file-browser-modal" class="hash-modal expansive-modal hidden">
+                <div style="width: 250px; border-right: 1px solid #30363d; display: flex; flex-direction: column; background: #010409;">
+                    <div class="panel-header">Categories</div>
+                    <div id="fb-categories" style="overflow-y:auto; padding:10px; font-size:0.85rem; color:#c9d1d9; cursor:pointer;"></div>
+                </div>
+                <div style="width: 300px; border-right: 1px solid #30363d; display: flex; flex-direction: column; background: #0d1117;">
+                    <div class="panel-header" id="fb-file-list-header">Files</div>
+                    <div id="fb-file-list" style="overflow-y:auto; padding:10px; font-size:0.8rem; color:#8b949e; cursor:pointer;"></div>
+                </div>
+                <div style="flex: 1; display: flex; flex-direction: column; overflow: hidden; background: #010409;">
+                    <div class="panel-header" id="fb-file-content-header" style="justify-content: space-between;">
+                        <span>Knowledge Base Viewer</span>
+                        <button id="fb-close-btn" class="mini-btn">Close</button>
+                    </div>
+                    <div id="fb-file-content" style="overflow-y:auto; padding:30px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:0.95rem; color:#d2a8ff; line-height: 1.6;"></div>
+                </div>
+            </div>
+
+            <div id="quarantine-modal" class="hash-modal hidden" style="border-color: #f85149; left: 50%; transform: translateX(-50%); width: 600px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p><strong style="color: #f85149;">🚨 Quarantine Review</strong></p>
+                    <div id="quarantine-text" style="font-size: 0.85rem; color:#c9d1d9; margin-bottom: 15px; white-space: pre-wrap;"></div>
+                    <p style="font-size: 0.85rem; color: #8b949e; margin-bottom: 10px;">Should this node remain in quarantine?</p>
+                    <div style="display: flex; gap: 10px;">
+                        <button class="dark-grey-btn quarantine-btn" data-val="Yes">Yes</button>
+                        <button class="dark-grey-btn quarantine-btn" data-val="No">No</button>
+                        <button class="dark-grey-btn quarantine-btn" data-val="Uncertain">Uncertain</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="memory-panel">
+            <div style="display:flex; gap:15px; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; flex-wrap: wrap;">
+                <label style="color: #8b949e; font-size: 0.85em; cursor: pointer; display:flex; align-items:center; gap: 5px;"><input type="checkbox" id="use-memory-chk" checked> Neural Influence</label>
+                <label style="color: #8b949e; font-size: 0.85em; cursor: pointer; display:flex; align-items:center; gap: 5px;"><input type="checkbox" id="use-tools-chk" checked> Tools</label>
+                <label style="color: #8b949e; font-size: 0.85em; cursor: pointer; display:flex; align-items:center; gap: 5px;"><input type="checkbox" id="use-filter-chk" checked> Anti-Sycophantic</label>
+                <label style="color: #8b949e; font-size: 0.85em; cursor: pointer; display:flex; align-items:center; gap: 5px;"><input type="checkbox" id="use-mermaid-chk"> Mermaid Graph</label>
+            </div>
+            
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <div class="memory-stats" style="font-size: 0.8rem; font-family: monospace;">
+                    <strong style="color:#c9d1d9;">Neural Matrix:</strong> &nbsp;
+                    <span style="color:#e3b341;">Pending Conscious: <span id="mem-pending-c">0</span></span> &nbsp;|&nbsp; 
+                    <span style="color:#d2a8ff;">Pendi

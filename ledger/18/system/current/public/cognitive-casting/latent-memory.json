@@ -1,0 +1,5 @@
+{
+    "repository_name": "latent-memory",
+    "url": "https://github.com/ronniross/latent-memory",
+    "description": "Implements a memory system that operates in latent space, enabling more abstract and efficient information storage and retrieval."
+}

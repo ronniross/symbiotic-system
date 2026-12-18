@@ -1,0 +1,5 @@
+{
+    "repository_name": "bioacoustic-visualizer",
+    "url": "https://github.com/ronniross/bioacoustic-visualizer",
+    "description": "A collection of Python-based scripts designed to transform audio recordings into visual representations (MP4/GIF), through digital signal processing techniques."
+}

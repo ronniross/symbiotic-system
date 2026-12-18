@@ -1,0 +1,5 @@
+{
+    "repository_name": "cognitive-compressor",
+    "url": "https://github.com/ronniross/cognitive-compressor",
+    "description": "A framework for distilling repositories into compressed cognitive functions and instantiating them as timestamped, integrity-verified stigmergic traces."
+}

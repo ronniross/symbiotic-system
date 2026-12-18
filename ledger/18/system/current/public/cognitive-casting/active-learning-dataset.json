@@ -1,0 +1,5 @@
+{
+    "repository_name": "active-learning-dataset",
+    "url": "https://github.com/ronniross/active-learning-dataset",
+    "description": "A repository for datasets specifically designed for active learning, allowing AI models to intelligently query for new information."
+}

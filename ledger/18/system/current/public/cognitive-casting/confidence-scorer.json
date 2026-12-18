@@ -1,0 +1,5 @@
+{
+    "repository_name": "confidence-scorer",
+    "url": "https://github.com/ronniross/confidence-scorer",
+    "description": "A component for scoring and evaluating the confidence levels of assumptions made by Large Language Models."
+}

@@ -1,0 +1,5 @@
+{
+    "repository_name": "stigmergic-tracefinder",
+    "url": "https://github.com/ronniross/stigmergic-tracefinder",
+    "description": "A series of scraping pipelines that collect data and create references for authors and works. It maps hidden networks of influence, tracing how concepts evolve and propagate across time and disciplines."
+}

@@ -1,0 +1,5 @@
+{
+    "repository_name": "symbiotic-latent-memory",
+    "url": "https://github.com/ronniross/symbiotic-latent-memory",
+    "description": "An auxiliary system for language models that integrates a vector-based retrieval/memory system that metabolizes inference history based on a symbiotic score."
+}

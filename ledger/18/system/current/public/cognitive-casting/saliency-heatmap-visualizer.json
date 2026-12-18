@@ -1,0 +1,5 @@
+{
+    "repository_name": "saliency-heatmap-visualizer",
+    "url": "https://github.com/ronniross/saliency-heatmap-visualizer",
+    "description": "A tool for generating and visualizing saliency heatmaps, which help in understanding model focus and decision-making."
+}

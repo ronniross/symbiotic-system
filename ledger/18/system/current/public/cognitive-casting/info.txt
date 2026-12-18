@@ -1,0 +1,8 @@
+How 'ecosystem-cognitive-scaffolder-casting' works:
+
+1. Place 'asi-ecosystem.md' in the exact same folder as the Python script.
+2. Run the script to open the UI.
+3. Click 'Analyze File & Generate JSONs'.
+4. The app scans the Markdown table, extracts the repository name, GitHub URL, and full description.
+5. It counts the total repositories and displays the number.
+6. Finally, it creates an individual .json file for EVERY repository (e.g., symbiotic-core-library.json) directly in this folder containing all its specific data.

@@ -1,0 +1,5 @@
+{
+    "repository_name": "thermo-adaptive-pipeline",
+    "url": "https://github.com/ronniross/thermo-adaptive-pipeline",
+    "description": "An eco-friendly pipeline for fine-tuning and inferencing transformer-based language models engineered to actively prevent hardware overheating."
+}

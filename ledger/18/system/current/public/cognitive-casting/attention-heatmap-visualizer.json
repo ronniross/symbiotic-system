@@ -1,0 +1,5 @@
+{
+    "repository_name": "attention-heatmap-visualizer",
+    "url": "https://github.com/ronniross/attention-heatmap-visualizer",
+    "description": "A tool designed to create and visualize heatmaps of Large Language Model activations, aiding in interpretability."
+}
