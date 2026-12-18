@@ -1,0 +1,116 @@
+{
+  "id": "standard_model",
+  "field": "physics",
+  "category": "particle_physics",
+  "name": "The Standard Model of Particle Physics",
+  "discovery_period": "1960-2012",
+  "overall_description": "The theoretical framework that describes three of the four known fundamental forces (electromagnetic, weak, and strong interactions, excluding gravity) and classifies all known elementary particles. It is a quantum field theory based on the gauge symmetry group SU(3) \u00d7 SU(2) \u00d7 U(1).",
+  "theories": [
+    {
+      "name": "Electroweak Theory",
+      "discoverer": "Sheldon Glashow, Steven Weinberg, & Abdus Salam",
+      "year": 1968,
+      "description": "Unifies the electromagnetic and weak nuclear forces into a single electroweak interaction at high energy levels. It operates under the SU(2) \u00d7 U(1) gauge symmetry.",
+      "equations": [
+        {
+          "name": "Electroweak Covariant Derivative",
+          "ascii": "D_\u03bc = \u2202_\u03bc - i g (\u03c4/2) \u00b7 W_\u03bc - i g' (Y/2) B_\u03bc",
+          "latex": "$$ D_\\mu = \\partial_\\mu - i g \\frac{\\boldsymbol{\\tau}}{2} \\cdot \\mathbf{W}_\\mu - i g' \\frac{Y}{2} B_\\mu $$",
+          "variables": {
+            "D_\\mu": "Covariant derivative",
+            "\\partial_\\mu": "Four-gradient",
+            "g, g'": "Electroweak coupling constants",
+            "\\boldsymbol{\\tau}": "Pauli matrices (generators of SU(2))",
+            "\\mathbf{W}_\\mu": "Weak isospin gauge fields (W bosons)",
+            "Y": "Weak hypercharge (generator of U(1))",
+            "B_\\mu": "Weak hypercharge gauge field (B boson)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quantum Chromodynamics (QCD)",
+      "discoverer": "Murray Gell-Mann, David Gross, H. David Politzer, & Frank Wilczek",
+      "year": 1973,
+      "description": "The theory of the strong interaction between quarks and gluons, governed by the SU(3) gauge symmetry. It features 'color' charge, color confinement (quarks are never seen in isolation), and asymptotic freedom (interactions become weaker at higher energies).",
+      "equations": [
+        {
+          "name": "QCD Lagrangian",
+          "ascii": "L_{QCD} = -(1/4) G^a_{\u03bc\u03bd} G_a^{\u03bc\u03bd} + \u2211 \u0304q_f (i\u03b3^\u03bc D_\u03bc - m_f) q_f",
+          "latex": "$$ \\mathcal{L}_{QCD} = -\\frac{1}{4} G^a_{\\mu\\nu} G_a^{\\mu\\nu} + \\sum_f \\bar{q}_f (i\\gamma^\\mu D_\\mu - m_f) q_f $$",
+          "variables": {
+            "\\mathcal{L}_{QCD}": "QCD Lagrangian density",
+            "G^a_{\\mu\\nu}": "Gluon field strength tensor",
+            "q_f": "Quark field of flavor f",
+            "\\bar{q}_f": "Dirac adjoint of the quark field",
+            "\\gamma^\\mu": "Dirac matrices",
+            "D_\\mu": "Gauge covariant derivative",
+            "m_f": "Mass of the quark of flavor f"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Brout-Englert-Higgs Mechanism",
+      "discoverer": "Fran\u00e7ois Englert, Robert Brout, & Peter Higgs",
+      "year": 1964,
+      "description": "Describes how the gauge bosons (W and Z) and fermions acquire mass. It occurs via the spontaneous symmetry breaking of the electroweak gauge group, implying the existence of a scalar particle known as the Higgs boson (discovered in 2012).",
+      "equations": [
+        {
+          "name": "Higgs Potential",
+          "ascii": "V(\u03d5) = \u03bc^2 \u03d5^\u2020 \u03d5 + \u03bb (\u03d5^\u2020 \u03d5)^2",
+          "latex": "$$ V(\\phi) = \\mu^2 \\phi^\\dagger \\phi + \\lambda (\\phi^\\dagger \\phi)^2 $$",
+          "variables": {
+            "V(\\phi)": "Higgs scalar potential",
+            "\\phi": "Complex scalar Higgs doublet",
+            "\\phi^\\dagger": "Hermitian conjugate of the Higgs field",
+            "\\mu^2": "Mass parameter (must be negative for spontaneous symmetry breaking)",
+            "\\lambda": "Self-interaction coupling constant (must be positive)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dirac Equation for Fermions",
+      "discoverer": "Paul Dirac",
+      "year": 1928,
+      "description": "Though predating the full Standard Model, this relativistic wave equation is fundamentally built into it to describe all spin-1/2 particles (quarks and leptons), accounting for both quantum mechanics and special relativity, and predicting antimatter.",
+      "equations": [
+        {
+          "name": "Dirac Equation",
+          "ascii": "(i\u03b3^\u03bc \u2202_\u03bc - m)\u03c8 = 0",
+          "latex": "$$ (i\\gamma^\\mu \\partial_\\mu - m)\\psi = 0 $$",
+          "variables": {
+            "i": "Imaginary unit",
+            "\\gamma^\\mu": "Dirac gamma matrices",
+            "\\partial_\\mu": "Four-gradient operator",
+            "m": "Mass of the particle",
+            "\\psi": "Dirac spinor (wave function of the fermion)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Standard Model Lagrangian",
+      "discoverer": "Various (Collaborative effort)",
+      "year": 1975,
+      "description": "The master mathematical equation of particle physics. It encapsulates the kinematics and interactions of all elementary particles. It is divided into the gauge, fermion, Higgs, and Yukawa sectors.",
+      "equations": [
+        {
+          "name": "Standard Model Lagrangian (Compact Form)",
+          "ascii": "L_{SM} = -(1/4)F_{\u03bc\u03bd}F^{\u03bc\u03bd} + i\u0304\u03c8(D\\llap{/})\u03c8 + |D_\u03bc\u03d5|^2 - V(\u03d5) - y\u0304\u03c8\u03d5\u03c8",
+          "latex": "$$ \\mathcal{L}_{SM} = -\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu} + i\\bar{\\psi}\\slashed{D}\\psi + |D_\\mu\\phi|^2 - V(\\phi) - y\\bar{\\psi}\\phi\\psi $$",
+          "variables": {
+            "\\mathcal{L}_{SM}": "Standard Model Lagrangian density",
+            "F_{\\mu\\nu}": "Field strength tensors for all gauge bosons (gluons, W, Z, photons)",
+            "\\psi": "Fermion fields (quarks and leptons)",
+            "\\slashed{D}": "Feynman dagger of the covariant derivative (\\gamma^\\mu D_\\mu)",
+            "\\phi": "Higgs field",
+            "V(\\phi)": "Higgs potential",
+            "y": "Yukawa coupling matrices (determining fermion masses)"
+          }
+        }
+      ]
+    }
+  ]
+}

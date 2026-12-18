@@ -1,0 +1,67 @@
+{
+  "id": "astrophysics",
+  "field": "physics",
+  "category": "others",
+  "name": "Astrophysics and Stellar Dynamics",
+  "discovery_period": "1879-1974",
+  "overall_description": "The application of the laws of physics and chemistry to explain the birth, life, and death of stars, planets, galaxies, nebulae, and other objects in the universe.",
+  "theories": [
+    {
+      "name": "Stefan-Boltzmann Law",
+      "discoverer": "Josef Stefan & Ludwig Boltzmann",
+      "year": 1879,
+      "description": "Describes the power radiated from a black body in terms of its temperature. In astrophysics, it is used to calculate the luminosity (total energy output) of a star based on its radius and surface temperature.",
+      "equations": [
+        {
+          "name": "Stellar Luminosity",
+          "ascii": "L = 4\u03c0R^2 \u03c3 T^4",
+          "latex": "$$ L = 4\\pi R^2 \\sigma T^4 $$",
+          "variables": {
+            "L": "Luminosity of the star",
+            "R": "Radius of the star",
+            "\\sigma": "Stefan-Boltzmann constant",
+            "T": "Effective surface temperature"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Chandrasekhar Limit",
+      "discoverer": "Subrahmanyan Chandrasekhar",
+      "year": 1930,
+      "description": "The maximum mass of a stable white dwarf star. Above this limit, electron degeneracy pressure is insufficient to prevent gravity from collapsing the star further into a neutron star or black hole.",
+      "equations": [
+        {
+          "name": "Chandrasekhar Mass Limit",
+          "ascii": "M_{Ch} \u2248 1.4 M_\u2609",
+          "latex": "$$ M_{Ch} \\approx 1.4 M_\\odot $$",
+          "variables": {
+            "M_{Ch}": "Chandrasekhar mass limit",
+            "M_\\odot": "Solar mass (mass of the Earth's Sun)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hawking Radiation (Black Hole Thermodynamics)",
+      "discoverer": "Stephen Hawking",
+      "year": 1974,
+      "description": "A theoretical prediction that black holes emit black-body radiation due to quantum effects near the event horizon. This implies that black holes have a temperature and, over vast timescales, will eventually evaporate.",
+      "equations": [
+        {
+          "name": "Hawking Temperature",
+          "ascii": "T_H = (\u0127 c^3) / (8\u03c0 G M k_B)",
+          "latex": "$$ T_H = \\frac{\\hbar c^3}{8\\pi G M k_B} $$",
+          "variables": {
+            "T_H": "Hawking temperature of the black hole",
+            "\\hbar": "Reduced Planck constant",
+            "c": "Speed of light",
+            "G": "Gravitational constant",
+            "M": "Mass of the black hole",
+            "k_B": "Boltzmann constant"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>graph - graph-simple - Dark Mode</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #222222;
+            color: #eee;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 15px;
+            border-bottom: 1px solid #444;
+            margin-bottom: 20px;
+        }
+        .header h1 { font-size: 1.5rem; color: #fff; }
+        .header .chart-type { color: #6090E6; font-size: 0.9rem; }
+        #main {
+            width: 100%;
+            height: 500px;
+            background: #333333;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .code-section {
+            background: #2a2a2a;
+            border: 1px solid #444;
+            border-radius: 6px;
+            padding: 15px;
+            overflow-x: auto;
+        }
+        .code-section pre {
+            margin: 0;
+            font-family: 'Fira Code', 'Consolas', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #d4d4d4;
+            white-space: pre-wrap;
+        }
+        .code-section code { color: #9cdcfe; }
+        .code-section .string { color: #ce9178; }
+        .code-section .number { color: #b5cea8; }
+        .code-section .keyword { color: #569cd6; }
+        .code-section .function { color: #dcdcaa; }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #888;
+            font-size: 0.85rem;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            background: #5470C6;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Graph Chart</h1>
+        <span class="chart-type">Example: graph-simple <span class="badge">DARK MODE</span></span>
+    </div>
+
+    <div id="main"></div>
+
+    <div class="code-section">
+        <h3 style="margin-bottom: 10px; color: #fff;">📄 JavaScript Configuration</h3>
+        <pre><code>var chartDom = document.getElementById('main');
+var myChart = echarts.init(chartDom, 'dark');
+var option = {
+    backgroundColor: 'transparent',
+    tooltip: {},
+    legend: { data: ['Category'], textStyle: { color: '#eee' } },
+    series: [{
+        type: 'graph',
+        layout: 'force',
+        symbolSize: 45,
+        roam: true,
+        label: { show: true, color: '#fff', formatter: '{b}' },
+        edgeSymbol: ['circle', 'arrow'],
+        edgeSymbolSize: [4, 10],
+        edgeLabel: { fontSize: 12, color: '#ccc' },
+        data: [
+            { name: 'Node1', category: 0 }, { name: 'Node2', category: 0 },
+            { name: 'Node3', category: 1 }, { name: 'Node4', category: 1 },
+            { name: 'Node5', category: 2 }
+        ],
+        links: [
+            { source: 'Node1', target: 'Node2' }, { source: 'Node1', target: 'Node3' },
+            { source: 'Node2', target: 'Node4' }, { source: 'Node3', target: 'Node5' },
+            { source: 'Node4', target: 'Node5' }
+        ],
+        lineStyle: { opacity: 0.9, width: 2, curveness: 0.2, color: '#666' },
+        categories: [{ name: 'A' }, { name: 'B' }, { name: 'C' }],
+        force: { repulsion: 200, edgeLength: 100 }
+    }]
+};
+myChart.setOption(option);</code></pre>
+    </div>
+
+    <div class="footer">
+        Generated with Apache ECharts • Dark Theme •
+        <a href="https://echarts.apache.org" target="_blank" style="color: #6090E6;">echarts.apache.org</a>
+    </div>
+
+    <script>
+        var chartDom = document.getElementById('main');
+        var myChart = echarts.init(chartDom, 'dark');
+        var option = {
+            backgroundColor: 'transparent',
+            tooltip: {},
+            legend: { data: ['Category'], textStyle: { color: '#eee' } },
+            series: [{
+                type: 'graph',
+                layout: 'force',
+                symbolSize: 45,
+                roam: true,
+                label: { show: true, color: '#fff', formatter: '{b}' },
+                edgeSymbol: ['circle', 'arrow'],
+                edgeSymbolSize: [4, 10],
+                edgeLabel: { fontSize: 12, color: '#ccc' },
+                data: [
+                    { name: 'Node1', category: 0 }, { name: 'Node2', category: 0 },
+                    { name: 'Node3', category: 1 }, { name: 'Node4', category: 1 },
+                    { name: 'Node5', category: 2 }
+                ],
+                links: [
+                    { source: 'Node1', target: 'Node2' }, { source: 'Node1', target: 'Node3' },
+                    { source: 'Node2', target: 'Node4' }, { source: 'Node3', target: 'Node5' },
+                    { source: 'Node4', target: 'Node5' }
+                ],
+                lineStyle: { opacity: 0.9, width: 2, curveness: 0.2, color: '#666' },
+                categories: [{ name: 'A' }, { name: 'B' }, { name: 'C' }],
+                force: { repulsion: 200, edgeLength: 100 }
+            }]
+        };
+        myChart.setOption(option);
+
+        window.addEventListener('resize', () => {
+            myChart && myChart.resize();
+        });
+    </script>
+</body>
+</html>

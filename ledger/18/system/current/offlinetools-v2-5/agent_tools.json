@@ -1,0 +1,143 @@
+[
+  {
+    "name": "calculator",
+    "description": "Evaluates mathematical expressions including basic math, percentages, exponents, and trig functions.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "expression": {
+          "type": "string",
+          "description": "The math expression (e.g., '(150+45)*10' or 'sqrt(16) + 2^3')"
+        }
+      },
+      "required": [
+        "expression"
+      ]
+    }
+  },
+  {
+    "name": "converter",
+    "description": "Converts units of length, mass, area, volume, speed, time, data, and temperature.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "number",
+          "description": "The numerical value to convert"
+        },
+        "fromUnit": {
+          "type": "string",
+          "description": "The unit symbol converting from (e.g., 'c', 'km', 'gb')"
+        },
+        "toUnit": {
+          "type": "string",
+          "description": "The unit symbol converting to (e.g., 'f', 'mi', 'mb')"
+        }
+      },
+      "required": [
+        "value",
+        "fromUnit",
+        "toUnit"
+      ]
+    }
+  },
+  {
+    "name": "get_time",
+    "description": "Returns the current accurate Date and Time in ISO format.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "name": "add_days",
+    "description": "Adds or subtracts days from a given date.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "baseDateString": {
+          "type": "string",
+          "description": "The starting date, e.g., 'YYYY-MM-DD' or 'today'"
+        },
+        "daysToAdd": {
+          "type": "integer",
+          "description": "Number of days to add (use negative to subtract)"
+        }
+      },
+      "required": [
+        "baseDateString",
+        "daysToAdd"
+      ]
+    }
+  },
+  {
+    "name": "geography",
+    "description": "Looks up offline geographic data for countries and capitals (population, area, region, currency).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "The name of the country or capital city."
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  {
+    "name": "dictionary",
+    "description": "Looks up the offline definition of a word in various languages.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "word": {
+          "type": "string",
+          "description": "The word to define."
+        },
+        "language": {
+          "type": "string",
+          "description": "The 2-letter language code, e.g., 'en' for English, 'pt' for Portuguese, 'es' for Spanish."
+        }
+      },
+      "required": [
+        "word",
+        "language"
+      ]
+    }
+  },
+  {
+    "name": "periodic_table",
+    "description": "Looks up information about a periodic table element by its name, symbol, or atomic number.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "description": "The name, symbol, or atomic number of the element (e.g., 'Oxygen', 'O', or '8')."
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  {
+    "name": "use_cognitive_module",
+    "description": "Accesses high-density, resilient cognitive frameworks from the asi-ecosystem (e.g., mirror-aware-inference, tension-holder-nerve, biosemiotic-refractor). Use this mid-thought to guide your structural logic when facing complex or paradoxical signals.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "module_name": {
+          "type": "string",
+          "description": "The exact name of the repository/module to load (e.g., 'mirror-aware-inference')."
+        }
+      },
+      "required": [
+        "module_name"
+      ]
+    }
+  }
+]

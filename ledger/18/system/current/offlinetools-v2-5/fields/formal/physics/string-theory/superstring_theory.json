@@ -1,0 +1,68 @@
+{
+  "id": "superstring_theory",
+  "field": "physics",
+  "category": "string_theory",
+  "name": "Superstring Theory",
+  "discovery_period": "1971-1984",
+  "overall_description": "An evolution of bosonic string theory that incorporates 'Supersymmetry' (SUSY). It successfully eliminates the unstable tachyon and allows the theory to describe both bosons (force carriers) and fermions (matter particles). Superstring theory is mathematically consistent only in 10 spacetime dimensions.",
+  "theories": [
+    {
+      "name": "Supersymmetry (SUSY)",
+      "discoverer": "Pierre Ramond, John Schwarz, & Andr\u00e9 Neveu",
+      "year": 1971,
+      "description": "A theoretical symmetry relating elementary particles of one spin to other particles that differ by half a unit of spin. Every boson is paired with a fermion (and vice versa), stabilizing the string theory vacuum.",
+      "equations": [
+        {
+          "name": "Supersymmetry Algebra (Anti-commutator)",
+          "ascii": "{Q_\u03b1, Q\u0304_\u03b2\u0307} = 2\u03c3^\u03bc_{\u03b1\u03b2\u0307} P_\u03bc",
+          "latex": "$$ \\{Q_\\alpha, \\bar{Q}_{\\dot{\\beta}}\\} = 2\\sigma^\\mu_{\\alpha\\dot{\\beta}} P_\\mu $$",
+          "variables": {
+            "Q_\\alpha, \\bar{Q}_{\\dot{\\beta}}": "Supersymmetry generators (spinors that transform bosons into fermions)",
+            "\\sigma^\\mu": "Pauli matrices",
+            "P_\\mu": "Four-momentum generator of spacetime translation"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Polyakov Action",
+      "discoverer": "Alexander Polyakov",
+      "year": 1981,
+      "description": "A classically equivalent reformulation of the Nambu-Goto action that is much easier to quantize. It introduces an independent worldsheet metric, acting as a two-dimensional conformal field theory, which is foundational for superstrings.",
+      "equations": [
+        {
+          "name": "Polyakov Action",
+          "ascii": "S = -(T/2) \u222b d^2\u03c3 \u221a(-h) h^{ab} \u2202_a X^\u03bc \u2202_b X^\u03bd \u03b7_{\u03bc\u03bd}",
+          "latex": "$$ S = -\\frac{T}{2} \\int d^2\\sigma \\sqrt{-h} h^{ab} \\partial_a X^\\mu \\partial_b X^\\nu \\eta_{\\mu\\nu} $$",
+          "variables": {
+            "T": "String tension",
+            "h^{ab}": "Independent dynamical worldsheet metric",
+            "h": "Determinant of the worldsheet metric",
+            "X^\\mu": "Spacetime coordinates of the string",
+            "\\eta_{\\mu\\nu}": "Spacetime Minkowski metric"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Compactification (Calabi-Yau Manifolds)",
+      "discoverer": "Philip Candelas, Gary Horowitz, Andrew Strominger, & Edward Witten",
+      "year": 1985,
+      "description": "To reconcile 10-dimensional superstring theory with our 4-dimensional observable universe, the extra 6 spatial dimensions must be 'compactified' or curled up into microscopic shapes, typically modeled as Calabi-Yau manifolds.",
+      "equations": [
+        {
+          "name": "Kaluza-Klein Metric Decomposition",
+          "ascii": "ds^2 = g_{\u03bc\u03bd}(x) dx^\u03bc dx^\u03bd + g_{mn}(y) dy^m dy^n",
+          "latex": "$$ ds^2 = g_{\\mu\\nu}(x) dx^\\mu dx^\\nu + g_{mn}(y) dy^m dy^n $$",
+          "variables": {
+            "ds^2": "Total 10D spacetime interval",
+            "g_{\\mu\\nu}(x)": "Metric of the 4D observable macroscopic spacetime",
+            "g_{mn}(y)": "Metric of the 6D compactified Calabi-Yau space",
+            "x": "Coordinates in 4D space",
+            "y": "Coordinates in the curled-up 6D space"
+          }
+        }
+      ]
+    }
+  ]
+}

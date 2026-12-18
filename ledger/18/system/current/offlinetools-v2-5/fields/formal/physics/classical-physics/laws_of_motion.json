@@ -1,0 +1,91 @@
+{
+  "id": "laws_of_motion",
+  "field": "physics",
+  "category": "classical_physics",
+  "name": "Newton's Laws of Motion and Gravitation",
+  "discovery_period": "1687",
+  "overall_description": "The foundational principles of classical mechanics that describe the relationship between a body, the forces acting upon it, and its motion in response to those forces, as well as the universal interaction of mass through gravity.",
+  "theories": [
+    {
+      "name": "Newton's First Law of Motion (Law of Inertia)",
+      "discoverer": "Isaac Newton (building on Galileo Galilei)",
+      "year": 1687,
+      "description": "An object at rest remains at rest, and an object in motion remains in motion at a constant velocity unless acted upon by a net external force. This establishes the concept of an inertial frame of reference.",
+      "equations": [
+        {
+          "name": "Condition for Zero Net Force",
+          "ascii": "\u03a3F = 0 \u21d2 dv/dt = 0",
+          "latex": "$$ \\sum \\mathbf{F} = 0 \\implies \\frac{d\\mathbf{v}}{dt} = 0 $$",
+          "variables": {
+            "\\sum \\mathbf{F}": "Net external force",
+            "\\mathbf{v}": "Velocity vector",
+            "t": "Time"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Newton's Second Law of Motion",
+      "discoverer": "Isaac Newton",
+      "year": 1687,
+      "description": "The rate of change of momentum of a body over time is directly proportional to the force applied, and occurs in the same direction as the applied force. For constant mass, this simplifies to force equals mass times acceleration.",
+      "equations": [
+        {
+          "name": "Momentum Form",
+          "ascii": "F = dp/dt",
+          "latex": "$$ \\mathbf{F} = \\frac{d\\mathbf{p}}{dt} $$",
+          "variables": {
+            "\\mathbf{F}": "Net force",
+            "\\mathbf{p}": "Momentum (mass \u00d7 velocity)"
+          }
+        },
+        {
+          "name": "Constant Mass Form",
+          "ascii": "F = ma",
+          "latex": "$$ \\mathbf{F} = m\\mathbf{a} $$",
+          "variables": {
+            "\\mathbf{F}": "Net force",
+            "m": "Mass of the object",
+            "\\mathbf{a}": "Acceleration vector"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Newton's Third Law of Motion",
+      "discoverer": "Isaac Newton",
+      "year": 1687,
+      "description": "For every action, there is an equal and opposite reaction. When two bodies interact, they apply forces to one another that are equal in magnitude and opposite in direction.",
+      "equations": [
+        {
+          "name": "Action-Reaction Principle",
+          "ascii": "F_{AB} = -F_{BA}",
+          "latex": "$$ \\mathbf{F}_{AB} = -\\mathbf{F}_{BA} $$",
+          "variables": {
+            "\\mathbf{F}_{AB}": "Force exerted by object A on object B",
+            "\\mathbf{F}_{BA}": "Force exerted by object B on object A"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Newton's Law of Universal Gravitation",
+      "discoverer": "Isaac Newton",
+      "year": 1687,
+      "description": "Every particle attracts every other particle in the universe with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centers.",
+      "equations": [
+        {
+          "name": "Universal Gravitation Equation",
+          "ascii": "F = G * (m1 * m2) / r^2",
+          "latex": "$$ F = G \\frac{m_1 m_2}{r^2} $$",
+          "variables": {
+            "F": "Magnitude of the gravitational force",
+            "G": "Gravitational constant",
+            "m_1, m_2": "Masses of the two interacting objects",
+            "r": "Distance between the centers of the masses"
+          }
+        }
+      ]
+    }
+  ]
+}

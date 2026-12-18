@@ -1,0 +1,81 @@
+{
+  "id": "quantum_electrodynamics",
+  "field": "physics",
+  "category": "quantum_mechanics",
+  "name": "Quantum Electrodynamics (QED)",
+  "discovery_period": "1928-1948",
+  "overall_description": "The relativistic quantum field theory of electrodynamics. It describes how light and matter interact and is the first theory where full agreement between quantum mechanics and special relativity is achieved. QED mathematically describes all phenomena involving electrically charged particles interacting by means of exchange of photons.",
+  "theories": [
+    {
+      "name": "The QED Lagrangian",
+      "discoverer": "Paul Dirac, Richard Feynman, Julian Schwinger, & Sin-Itiro Tomonaga",
+      "year": 1948,
+      "description": "The fundamental equation of QED that dictates the dynamics of electrons, positrons, and photons. It combines the Dirac equation for fermions with the Maxwell Lagrangian for electromagnetism, joined by a minimal coupling interaction term.",
+      "equations": [
+        {
+          "name": "QED Lagrangian Density",
+          "ascii": "L = \u0304\u03c8(i\u03b3^\u03bc D_\u03bc - m)\u03c8 - (1/4)F_{\u03bc\u03bd}F^{\u03bc\u03bd}",
+          "latex": "$$ \\mathcal{L}_{QED} = \\bar{\\psi}(i\\gamma^\\mu D_\\mu - m)\\psi - \\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu} $$",
+          "variables": {
+            "\\mathcal{L}_{QED}": "Lagrangian density for QED",
+            "\\psi": "Dirac field (electron/positron wave function)",
+            "\\bar{\\psi}": "Dirac adjoint of the field",
+            "\\gamma^\\mu": "Dirac gamma matrices",
+            "D_\\mu": "Gauge covariant derivative",
+            "m": "Mass of the electron",
+            "F_{\\mu\\nu}": "Electromagnetic field strength tensor"
+          }
+        },
+        {
+          "name": "Minimal Coupling (Gauge Covariant Derivative)",
+          "ascii": "D_\u03bc = \u2202_\u03bc + i e A_\u03bc",
+          "latex": "$$ D_\\mu = \\partial_\\mu + ieA_\\mu $$",
+          "variables": {
+            "D_\\mu": "Covariant derivative",
+            "\\partial_\\mu": "Partial derivative",
+            "e": "Coupling constant (elementary charge)",
+            "A_\\mu": "Electromagnetic four-potential (photon field)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fine-Structure Constant",
+      "discoverer": "Arnold Sommerfeld",
+      "year": 1916,
+      "description": "A dimensionless physical constant characterizing the strength of the electromagnetic interaction between elementary charged particles. In QED, it serves as the expansion parameter for perturbation theory and Feynman diagrams.",
+      "equations": [
+        {
+          "name": "Fine-Structure Equation",
+          "ascii": "\u03b1 = e^2 / (4\u03c0\u03b5_0 \u0127c) \u2248 1/137",
+          "latex": "$$ \\alpha = \\frac{e^2}{4\\pi\\varepsilon_0 \\hbar c} \\approx \\frac{1}{137.036} $$",
+          "variables": {
+            "\\alpha": "Fine-structure constant",
+            "e": "Elementary charge",
+            "\\varepsilon_0": "Vacuum permittivity",
+            "\\hbar": "Reduced Planck constant",
+            "c": "Speed of light in a vacuum"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Anomalous Magnetic Dipole Moment",
+      "discoverer": "Julian Schwinger",
+      "year": 1948,
+      "description": "A historic triumph of QED. The Dirac equation predicts the electron's magnetic moment g-factor to be exactly 2. QED predicts a slight deviation (an anomaly) due to virtual particle interactions (vacuum polarization). The theoretical and experimental match to 10 parts in a billion makes QED the most accurately tested theory in physics.",
+      "equations": [
+        {
+          "name": "Schwinger Term (First-order correction)",
+          "ascii": "a_e = (g - 2)/2 \u2248 \u03b1 / 2\u03c0",
+          "latex": "$$ a_e = \\frac{g - 2}{2} \\approx \\frac{\\alpha}{2\\pi} $$",
+          "variables": {
+            "a_e": "Anomalous magnetic moment of the electron",
+            "g": "Electron g-factor",
+            "\\alpha": "Fine-structure constant"
+          }
+        }
+      ]
+    }
+  ]
+}

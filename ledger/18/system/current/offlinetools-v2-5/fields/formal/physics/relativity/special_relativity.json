@@ -1,0 +1,137 @@
+{
+  "id": "special_relativity",
+  "field": "physics",
+  "category": "relativity",
+  "name": "Theory of Special Relativity",
+  "discovery_period": "1887-1908",
+  "overall_description": "A fundamental physical theory regarding the relationship between space and time. It is based on two postulates: that the laws of physics are invariant in all inertial frames of reference, and that the speed of light in a vacuum is the same for all observers, regardless of the motion of the light source or observer.",
+  "theories": [
+    {
+      "name": "Spacetime Interval Invariance",
+      "discoverer": "Hermann Minkowski",
+      "year": 1908,
+      "description": "Space and time are fused into a single four-dimensional continuum known as Minkowski spacetime. The spacetime interval between two events is an invariant quantity, meaning all observers in inertial reference frames will measure the same interval regardless of their relative velocities.",
+      "equations": [
+        {
+          "name": "Invariant Spacetime Interval",
+          "ascii": "ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2",
+          "latex": "$$ ds^2 = -c^2 dt^2 + dx^2 + dy^2 + dz^2 $$",
+          "variables": {
+            "ds^2": "Spacetime interval squared",
+            "c": "Speed of light in a vacuum",
+            "dt": "Difference in time between two events",
+            "dx, dy, dz": "Differences in spatial coordinates between two events"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lorentz Transformations",
+      "discoverer": "Hendrik Lorentz & Henri Poincaré",
+      "year": 1904,
+      "description": "A set of linear equations that relate the space and time coordinates of one inertial reference frame to another moving at a constant velocity relative to the first. These replace the classical Galilean transformations.",
+      "equations": [
+        {
+          "name": "Lorentz Factor",
+          "ascii": "\u03b3 = 1 / sqrt(1 - v^2/c^2)",
+          "latex": "$$ \\gamma = \\frac{1}{\\sqrt{1 - \\frac{v^2}{c^2}}} $$",
+          "variables": {
+            "\\gamma": "Lorentz factor",
+            "v": "Relative velocity between the reference frames",
+            "c": "Speed of light"
+          }
+        },
+        {
+          "name": "Time Transformation",
+          "ascii": "t' = \u03b3(t - vx/c^2)",
+          "latex": "$$ t' = \\gamma \\left( t - \\frac{vx}{c^2} \\right) $$",
+          "variables": {
+            "t'": "Time coordinate in the moving frame",
+            "t": "Time coordinate in the stationary frame",
+            "x": "Spatial coordinate in the stationary frame",
+            "v": "Relative velocity",
+            "\\gamma": "Lorentz factor",
+            "c": "Speed of light"
+          }
+        },
+        {
+          "name": "Position Transformation (x-axis)",
+          "ascii": "x' = \u03b3(x - vt)",
+          "latex": "$$ x' = \\gamma (x - vt) $$",
+          "variables": {
+            "x'": "Spatial coordinate in the moving frame",
+            "x": "Spatial coordinate in the stationary frame",
+            "v": "Relative velocity",
+            "t": "Time coordinate in the stationary frame",
+            "\\gamma": "Lorentz factor"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Time Dilation",
+      "discoverer": "Albert Einstein",
+      "year": 1905,
+      "description": "The phenomenon where a clock that is moving relative to an observer will be measured to tick slower than a clock that is at rest in the observer's own frame of reference. 'Moving clocks run slow.'",
+      "equations": [
+        {
+          "name": "Time Dilation Equation",
+          "ascii": "\u0394t' = \u03b3\u0394t",
+          "latex": "$$ \\Delta t' = \\gamma \\Delta t $$",
+          "variables": {
+            "\\Delta t'": "Time interval measured by an observer in relative motion (dilated time)",
+            "\\Delta t": "Proper time interval measured by an observer at rest relative to the events",
+            "\\gamma": "Lorentz factor"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Length Contraction",
+      "discoverer": "George FitzGerald & Hendrik Lorentz",
+      "year": 1889,
+      "description": "Also known as Lorentz-FitzGerald contraction. It is the phenomenon where a moving object's length is measured to be shorter than its proper length (the length measured in its own rest frame). The contraction only occurs along the direction of motion.",
+      "equations": [
+        {
+          "name": "Length Contraction Equation",
+          "ascii": "L = L_0 / \u03b3",
+          "latex": "$$ L = \\frac{L_0}{\\gamma} $$",
+          "variables": {
+            "L": "Length measured by an observer in relative motion (contracted length)",
+            "L_0": "Proper length measured by an observer at rest relative to the object",
+            "\\gamma": "Lorentz factor"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mass-Energy Equivalence",
+      "discoverer": "Albert Einstein",
+      "year": 1905,
+      "description": "The principle that mass and energy are mutually convertible and fundamentally equivalent. It implies that a body's rest mass possesses an inherent rest energy, and an object's total energy increases with its momentum.",
+      "equations": [
+        {
+          "name": "Rest Energy",
+          "ascii": "E = mc^2",
+          "latex": "$$ E_0 = mc^2 $$",
+          "variables": {
+            "E_0": "Rest energy",
+            "m": "Invariant (rest) mass",
+            "c": "Speed of light"
+          }
+        },
+        {
+          "name": "Energy-Momentum Relation",
+          "ascii": "E^2 = (pc)^2 + (mc^2)^2",
+          "latex": "$$ E^2 = (pc)^2 + (mc^2)^2 $$",
+          "variables": {
+            "E": "Total relativistic energy",
+            "p": "Relativistic momentum",
+            "c": "Speed of light",
+            "m": "Invariant (rest) mass"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "classical_electromagnetism",
+  "field": "physics",
+  "category": "classical_physics",
+  "name": "Classical Electromagnetism",
+  "discovery_period": "1785-1865",
+  "overall_description": "The study of electromagnetic forces, fields, and light. It unifies electricity and magnetism into a single fundamental interaction, culminating in Maxwell's equations, which describe how electric and magnetic fields are generated and altered by each other and by charges and currents.",
+  "theories": [
+    {
+      "name": "Coulomb's Law",
+      "discoverer": "Charles-Augustin de Coulomb",
+      "year": 1785,
+      "description": "Quantifies the amount of electrostatic force that two stationary, electrically charged particles exert on each other.",
+      "equations": [
+        {
+          "name": "Electrostatic Force",
+          "ascii": "F = k_e * (|q1 * q2| / r^2)",
+          "latex": "$$ F = k_e \\frac{|q_1 q_2|}{r^2} $$",
+          "variables": {
+            "F": "Electrostatic force",
+            "k_e": "Coulomb's constant",
+            "q_1, q_2": "Magnitudes of the charges",
+            "r": "Distance between the charges"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Maxwell's Equations",
+      "discoverer": "James Clerk Maxwell",
+      "year": 1861,
+      "description": "A set of four coupled partial differential equations that form the foundation of classical electromagnetism, classical optics, and electric circuits. They include Gauss's law, Gauss's law for magnetism, Faraday's law of induction, and Amp\u00e8re's law with Maxwell's addition.",
+      "equations": [
+        {
+          "name": "Gauss's Law",
+          "ascii": "\u2207 \u00b7 E = \u03c1 / \u03b5_0",
+          "latex": "$$ \\nabla \\cdot \\mathbf{E} = \\frac{\\rho}{\\varepsilon_0} $$",
+          "variables": {
+            "\\nabla \\cdot \\mathbf{E}": "Divergence of the electric field",
+            "\\rho": "Volumetric charge density",
+            "\\varepsilon_0": "Vacuum permittivity"
+          }
+        },
+        {
+          "name": "Faraday's Law of Induction",
+          "ascii": "\u2207 \u00d7 E = -\u2202B / \u2202t",
+          "latex": "$$ \\nabla \\times \\mathbf{E} = -\\frac{\\partial \\mathbf{B}}{\\partial t} $$",
+          "variables": {
+            "\\nabla \\times \\mathbf{E}": "Curl of the electric field",
+            "\\mathbf{B}": "Magnetic field",
+            "t": "Time"
+          }
+        },
+        {
+          "name": "Amp\u00e8re-Maxwell Law",
+          "ascii": "\u2207 \u00d7 B = \u03bc_0 J + \u03bc_0 \u03b5_0 (\u2202E / \u2202t)",
+          "latex": "$$ \\nabla \\times \\mathbf{B} = \\mu_0 \\mathbf{J} + \\mu_0 \\varepsilon_0 \\frac{\\partial \\mathbf{E}}{\\partial t} $$",
+          "variables": {
+            "\\nabla \\times \\mathbf{B}": "Curl of the magnetic field",
+            "\\mu_0": "Vacuum permeability",
+            "\\mathbf{J}": "Current density",
+            "\\frac{\\partial \\mathbf{E}}{\\partial t}": "Displacement current (Maxwell's addition)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lorentz Force Law",
+      "discoverer": "Hendrik Lorentz",
+      "year": 1895,
+      "description": "Describes the combination of electric and magnetic force on a point charge due to electromagnetic fields.",
+      "equations": [
+        {
+          "name": "Lorentz Force Equation",
+          "ascii": "F = q(E + v \u00d7 B)",
+          "latex": "$$ \\mathbf{F} = q(\\mathbf{E} + \\mathbf{v} \\times \\mathbf{B}) $$",
+          "variables": {
+            "\\mathbf{F}": "Total electromagnetic force",
+            "q": "Electric charge of the particle",
+            "\\mathbf{E}": "Electric field",
+            "\\mathbf{v}": "Velocity of the particle",
+            "\\mathbf{B}": "Magnetic field"
+          }
+        }
+      ]
+    }
+  ]
+}

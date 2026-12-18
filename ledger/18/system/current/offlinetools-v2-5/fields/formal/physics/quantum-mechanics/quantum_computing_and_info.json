@@ -1,0 +1,117 @@
+{
+  "id": "quantum_computing_and_info",
+  "field": "physics",
+  "category": "quantum_mechanics",
+  "name": "Quantum Computing and Information",
+  "discovery_period": "1980-Present",
+  "overall_description": "The study of information processing tasks that can be accomplished using quantum mechanical systems. It leverages the unique properties of quantum physics—such as superposition, entanglement, and interference—to perform computations fundamentally differently and often exponentially faster than classical computers.",
+  "theories": [
+    {
+      "name": "Quantum Superposition (The Qubit)",
+      "discoverer": "Paul Dirac & Richard Feynman (Conceptualized for computing by Yuri Manin)",
+      "year": 1980,
+      "description": "Unlike a classical bit which must be 0 or 1, a quantum bit (qubit) can exist in a linear combination (superposition) of both states simultaneously until measured. The measurement forces the qubit to collapse into one of the basis states.",
+      "equations": [
+        {
+          "name": "Qubit State Vector",
+          "ascii": "|\u03c8\u27e9 = \u03b1|0\u27e9 + \u03b2|1\u27e9",
+          "latex": "$$ |\\psi\\rangle = \\alpha|0\\rangle + \\beta|1\\rangle $$",
+          "variables": {
+            "|\\psi\\rangle": "State vector of the qubit",
+            "\\alpha, \\beta": "Complex probability amplitudes",
+            "|0\\rangle, |1\\rangle": "Computational basis states (Dirac bra-ket notation)"
+          }
+        },
+        {
+          "name": "Normalization Condition",
+          "ascii": "|\u03b1|^2 + |\u03b2|^2 = 1",
+          "latex": "$$ |\\alpha|^2 + |\\beta|^2 = 1 $$",
+          "variables": {
+            "|\\alpha|^2": "Probability of measuring the state as |0\u27e9",
+            "|\\beta|^2": "Probability of measuring the state as |1\u27e9"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quantum Entanglement",
+      "discoverer": "Albert Einstein, Boris Podolsky, Nathan Rosen, & Erwin Schr\u00f6dinger",
+      "year": 1935,
+      "description": "A phenomenon where multiple particles are linked such that the quantum state of one particle cannot be described independently of the state of the others, regardless of the distance separating them. This is the core resource for quantum teleportation and quantum cryptography.",
+      "equations": [
+        {
+          "name": "Maximally Entangled State (Bell State)",
+          "ascii": "|\u03a6^+\u27e9 = (1/\u221a2) (|00\u27e9 + |11\u27e9)",
+          "latex": "$$ |\\Phi^+\\rangle = \\frac{1}{\\sqrt{2}} (|00\\rangle + |11\\rangle) $$",
+          "variables": {
+            "|\\Phi^+\\rangle": "One of the four specific maximally entangled two-qubit Bell states",
+            "|00\\rangle, |11\\rangle": "Joint states of both qubits"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Unitary Evolution (Quantum Logic Gates)",
+      "discoverer": "David Deutsch",
+      "year": 1985,
+      "description": "In quantum computing, operations on qubits are executed by quantum logic gates, which are mathematically represented as unitary matrices. Because they are unitary, quantum computation is inherently reversible (unlike classical logic gates).",
+      "equations": [
+        {
+          "name": "Gate Transformation",
+          "ascii": "|\u03c8'\u27e9 = U |\u03c8\u27e9",
+          "latex": "$$ |\\psi'\\rangle = U |\\psi\\rangle $$",
+          "variables": {
+            "|\\psi'\\rangle": "New state of the qubit after the operation",
+            "U": "Unitary operator representing the quantum gate",
+            "|\\psi\\rangle": "Initial state of the qubit"
+          }
+        },
+        {
+          "name": "Unitarity Condition",
+          "ascii": "U\u2020 U = I",
+          "latex": "$$ U^\\dagger U = I $$",
+          "variables": {
+            "U^\\dagger": "Conjugate transpose (adjoint) of the matrix U",
+            "U": "Unitary matrix",
+            "I": "Identity matrix"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Von Neumann Entropy",
+      "discoverer": "John von Neumann",
+      "year": 1927,
+      "description": "The extension of classical Shannon entropy to the field of quantum mechanics. It measures the amount of quantum information or the degree of uncertainty/entanglement present in a quantum state described by a density matrix.",
+      "equations": [
+        {
+          "name": "Quantum Entropy Equation",
+          "ascii": "S = -Tr(\u03c1 ln \u03c1)",
+          "latex": "$$ S = -\\text{Tr}(\\rho \\ln \\rho) $$",
+          "variables": {
+            "S": "Von Neumann entropy",
+            "\\text{Tr}": "Trace operation (sum of diagonal elements)",
+            "\\rho": "Density matrix representing the mixed quantum state"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bell's Theorem (CHSH Inequality)",
+      "discoverer": "John Stewart Bell, John Clauser, Michael Horne, Abner Shimony, & Richard Holt",
+      "year": 1964,
+      "description": "Proves that quantum mechanics is incompatible with local hidden-variable theories. The CHSH inequality establishes a strict mathematical limit on how strongly classical particles can be correlated; quantum entanglement violates this limit, proving the non-local nature of quantum physics.",
+      "equations": [
+        {
+          "name": "CHSH Inequality (Classical Limit)",
+          "ascii": "|E(a,b) - E(a,b') + E(a',b) + E(a',b')| \u2264 2",
+          "latex": "$$ |E(a,b) - E(a,b') + E(a',b) + E(a',b')| \\le 2 $$",
+          "variables": {
+            "E(x,y)": "Correlation between measurements at angles x and y",
+            "a, a', b, b'": "Detector settings for two separated observers (Alice and Bob)"
+          }
+        }
+      ]
+    }
+  ]
+}

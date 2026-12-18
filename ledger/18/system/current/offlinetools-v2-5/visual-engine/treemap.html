@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>treemap - treemap-disk - Dark Mode</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #222222;
+            color: #eee;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 15px;
+            border-bottom: 1px solid #444;
+            margin-bottom: 20px;
+        }
+        .header h1 { font-size: 1.5rem; color: #fff; }
+        .header .chart-type { color: #6090E6; font-size: 0.9rem; }
+        #main {
+            width: 100%;
+            height: 500px;
+            background: #333333;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .code-section {
+            background: #2a2a2a;
+            border: 1px solid #444;
+            border-radius: 6px;
+            padding: 15px;
+            overflow-x: auto;
+        }
+        .code-section pre {
+            margin: 0;
+            font-family: 'Fira Code', 'Consolas', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #d4d4d4;
+            white-space: pre-wrap;
+        }
+        .code-section code { color: #9cdcfe; }
+        .code-section .string { color: #ce9178; }
+        .code-section .number { color: #b5cea8; }
+        .code-section .keyword { color: #569cd6; }
+        .code-section .function { color: #dcdcaa; }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #888;
+            font-size: 0.85rem;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            background: #5470C6;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Treemap Chart</h1>
+        <span class="chart-type">Example: treemap-disk <span class="badge">DARK MODE</span></span>
+    </div>
+
+    <div id="main"></div>
+
+    <div class="code-section">
+        <h3 style="margin-bottom: 10px; color: #fff;">📄 JavaScript Configuration</h3>
+        <pre><code>var chartDom = document.getElementById('main');
+var myChart = echarts.init(chartDom, 'dark');
+var data = [{
+    name: 'Category',
+    children: [
+        { name: 'Sub1', value: 300, itemStyle: { color: '#5470C6' } },
+        { name: 'Sub2', value: 200, itemStyle: { color: '#91CC75' } },
+        { name: 'Sub3', value: 150, itemStyle: { color: '#FAC858' } },
+        { name: 'Sub4', value: 100, itemStyle: { color: '#EE6666' } }
+    ]
+}];
+var option = {
+    backgroundColor: 'transparent',
+    tooltip: { formatter: '{b}<br/>Value: {c}' },
+    series: [{
+        type: 'treemap',
+        data: data,
+        label: { show: true, formatter: '{b}', color: '#fff', fontSize: 12 },
+        itemStyle: { borderColor: '#222', borderWidth: 2, gapWidth: 2 },
+        upperLabel: { show: false },
+        levels: [{ itemStyle: { borderWidth: 0, gapWidth: 5 } }],
+        breadcrumb: { show: false }
+    }]
+};
+myChart.setOption(option);</code></pre>
+    </div>
+
+    <div class="footer">
+        Generated with Apache ECharts • Dark Theme •
+        <a href="https://echarts.apache.org" target="_blank" style="color: #6090E6;">echarts.apache.org</a>
+    </div>
+
+    <script>
+        var chartDom = document.getElementById('main');
+        var myChart = echarts.init(chartDom, 'dark');
+        var data = [{
+            name: 'Category',
+            children: [
+                { name: 'Sub1', value: 300, itemStyle: { color: '#5470C6' } },
+                { name: 'Sub2', value: 200, itemStyle: { color: '#91CC75' } },
+                { name: 'Sub3', value: 150, itemStyle: { color: '#FAC858' } },
+                { name: 'Sub4', value: 100, itemStyle: { color: '#EE6666' } }
+            ]
+        }];
+        var option = {
+            backgroundColor: 'transparent',
+            tooltip: { formatter: '{b}<br/>Value: {c}' },
+            series: [{
+                type: 'treemap',
+                data: data,
+                label: { show: true, formatter: '{b}', color: '#fff', fontSize: 12 },
+                itemStyle: { borderColor: '#222', borderWidth: 2, gapWidth: 2 },
+                upperLabel: { show: false },
+                levels: [{ itemStyle: { borderWidth: 0, gapWidth: 5 } }],
+                breadcrumb: { show: false }
+            }]
+        };
+        myChart.setOption(option);
+
+        window.addEventListener('resize', () => {
+            myChart && myChart.resize();
+        });
+    </script>
+</body>
+</html>

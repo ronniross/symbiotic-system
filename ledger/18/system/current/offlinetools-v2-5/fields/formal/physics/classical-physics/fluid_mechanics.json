@@ -1,0 +1,88 @@
+{
+  "id": "fluid_mechanics",
+  "field": "physics",
+  "category": "classical_physics",
+  "name": "Classical Fluid Mechanics",
+  "discovery_period": "250 BC - 1845",
+  "overall_description": "The branch of physics concerned with the mechanics of continuous fluid mediums (liquids, gases, and plasmas) and the forces acting on them. It is divided into fluid statics (fluids at rest) and fluid dynamics (fluids in motion).",
+  "theories": [
+    {
+      "name": "Archimedes' Principle",
+      "discoverer": "Archimedes of Syracuse",
+      "year": -250,
+      "description": "States that the upward buoyant force that is exerted on a body immersed in a fluid, whether fully or partially submerged, is equal to the weight of the fluid that the body displaces.",
+      "equations": [
+        {
+          "name": "Buoyant Force",
+          "ascii": "F_b = \u03c1 * V * g",
+          "latex": "$$ F_b = \\rho V g $$",
+          "variables": {
+            "F_b": "Buoyant force",
+            "\\rho": "Density of the fluid",
+            "V": "Volume of the displaced fluid",
+            "g": "Acceleration due to gravity"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bernoulli's Principle",
+      "discoverer": "Daniel Bernoulli",
+      "year": 1738,
+      "description": "Derived from the principle of conservation of energy for an incompressible, frictionless fluid. It states that an increase in the speed of a fluid occurs simultaneously with a decrease in static pressure or a decrease in the fluid's potential energy.",
+      "equations": [
+        {
+          "name": "Bernoulli's Equation",
+          "ascii": "P + (1/2)\u03c1v^2 + \u03c1gh = constant",
+          "latex": "$$ P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant} $$",
+          "variables": {
+            "P": "Static fluid pressure",
+            "\\rho": "Fluid density",
+            "v": "Fluid flow speed",
+            "g": "Acceleration due to gravity",
+            "h": "Elevation height above a reference point"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Continuity Equation for Fluids",
+      "discoverer": "Leonhard Euler",
+      "year": 1757,
+      "description": "A mathematical statement of the principle of conservation of mass as applied to a fluid system. For an incompressible fluid, the volume flow rate must be constant throughout a pipe.",
+      "equations": [
+        {
+          "name": "Incompressible Flow Equation",
+          "ascii": "A_1 * v_1 = A_2 * v_2",
+          "latex": "$$ A_1 v_1 = A_2 v_2 $$",
+          "variables": {
+            "A_1, A_2": "Cross-sectional areas of the pipe at two different points",
+            "v_1, v_2": "Flow velocities of the fluid at those corresponding points"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Navier-Stokes Equations",
+      "discoverer": "Claude-Louis Navier & George Gabriel Stokes",
+      "year": 1845,
+      "description": "Describes the motion of viscous fluid substances. Arising from applying Newton's second law to fluid motion, along with the assumption that the fluid stress is the sum of a diffusing viscous term and a pressure term.",
+      "equations": [
+        {
+          "name": "Incompressible Navier-Stokes Equation (Vector Form)",
+          "ascii": "\u03c1(\u2202v/\u2202t + v \u00b7 \u2207v) = -\u2207p + \u03bc\u2207\u00b2v + f",
+          "latex": "$$ \\rho \\left( \\frac{\\partial \\mathbf{v}}{\\partial t} + \\mathbf{v} \\cdot \\nabla \\mathbf{v} \\right) = -\\nabla p + \\mu \\nabla^2 \\mathbf{v} + \\mathbf{f} $$",
+          "variables": {
+            "\\rho": "Fluid density",
+            "\\mathbf{v}": "Flow velocity vector field",
+            "t": "Time",
+            "p": "Fluid pressure",
+            "\\mu": "Dynamic viscosity",
+            "\\nabla^2 \\mathbf{v}": "Laplacian of the velocity field (viscous diffusion)",
+            "\\mathbf{f}": "Body forces (such as gravity) per unit volume"
+          }
+        }
+      ]
+    }
+  ]
+}

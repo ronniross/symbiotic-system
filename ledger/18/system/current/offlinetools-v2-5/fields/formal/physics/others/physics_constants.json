@@ -1,0 +1,113 @@
+{
+  "id": "physics_constants",
+  "field": "physics",
+  "category": "constants",
+  "name": "Fundamental Physical Constants",
+  "discovery_period": "1676-1900",
+  "overall_description": "Physical constants are universal, invariant quantities that appear in the fundamental equations of physics. They define the scales of the universe, from the absolute speed limit of spacetime to the discrete quantum steps of energy.",
+  "theories": [
+    {
+      "name": "Universal Spacetime Constants",
+      "discoverer": "Ole R\u00f8mer & Henry Cavendish",
+      "year": 1798,
+      "description": "The foundational constants that govern gravity, mass, and the geometry of spacetime.",
+      "equations": [
+        {
+          "name": "Speed of Light in Vacuum",
+          "ascii": "c = 299,792,458 m/s",
+          "latex": "$$ c = 2.99792458 \\times 10^8 \\text{ m/s} $$",
+          "variables": {
+            "c": "Speed of light (exact value)",
+            "m/s": "Meters per second"
+          }
+        },
+        {
+          "name": "Newtonian Constant of Gravitation",
+          "ascii": "G \u2248 6.67430 \u00d7 10^-11 m^3 / (kg \u00b7 s^2)",
+          "latex": "$$ G \\approx 6.67430 \\times 10^{-11} \\text{ m}^3 \\text{ kg}^{-1} \\text{ s}^{-2} $$",
+          "variables": {
+            "G": "Gravitational constant",
+            "m, kg, s": "Meters, kilograms, seconds"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quantum and Atomic Constants",
+      "discoverer": "Max Planck & Robert Millikan",
+      "year": 1900,
+      "description": "Constants that define the discrete nature of energy and the fundamental properties of subatomic particles.",
+      "equations": [
+        {
+          "name": "Planck Constant",
+          "ascii": "h = 6.62607015 \u00d7 10^-34 J\u00b7s",
+          "latex": "$$ h = 6.62607015 \\times 10^{-34} \\text{ J}\\cdot\\text{s} $$",
+          "variables": {
+            "h": "Planck constant (exact value)",
+            "J\u00b7s": "Joule-seconds"
+          }
+        },
+        {
+          "name": "Elementary Charge",
+          "ascii": "e = 1.602176634 \u00d7 10^-19 C",
+          "latex": "$$ e = 1.602176634 \\times 10^{-19} \\text{ C} $$",
+          "variables": {
+            "e": "Charge of a single proton (or magnitude of electron charge)",
+            "C": "Coulombs"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Thermodynamic and Chemical Constants",
+      "discoverer": "Amedeo Avogadro & Ludwig Boltzmann",
+      "year": 1811,
+      "description": "Constants that bridge the microscopic world of particles with macroscopic temperature and substance quantities.",
+      "equations": [
+        {
+          "name": "Boltzmann Constant",
+          "ascii": "k_B = 1.380649 \u00d7 10^-23 J/K",
+          "latex": "$$ k_B = 1.380649 \\times 10^{-23} \\text{ J/K} $$",
+          "variables": {
+            "k_B": "Boltzmann constant (exact value)",
+            "J/K": "Joules per Kelvin"
+          }
+        },
+        {
+          "name": "Avogadro Constant",
+          "ascii": "N_A = 6.02214076 \u00d7 10^23 mol^-1",
+          "latex": "$$ N_A = 6.02214076 \\times 10^{23} \\text{ mol}^{-1} $$",
+          "variables": {
+            "N_A": "Number of constituent particles in one mole of a substance"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Electromagnetic Constants",
+      "discoverer": "James Clerk Maxwell",
+      "year": 1865,
+      "description": "Constants defining the strength of electric and magnetic fields in a pure vacuum.",
+      "equations": [
+        {
+          "name": "Vacuum Permittivity (Electric Constant)",
+          "ascii": "\u03b5_0 \u2248 8.854187 \u00d7 10^-12 F/m",
+          "latex": "$$ \\varepsilon_0 \\approx 8.85418781 \\times 10^{-12} \\text{ F/m} $$",
+          "variables": {
+            "\\varepsilon_0": "Vacuum permittivity",
+            "F/m": "Farads per meter"
+          }
+        },
+        {
+          "name": "Vacuum Permeability (Magnetic Constant)",
+          "ascii": "\u03bc_0 \u2248 1.256637 \u00d7 10^-6 N/A^2",
+          "latex": "$$ \\mu_0 = 4\\pi \\times 10^{-7} \\text{ N/A}^2 \\approx 1.256637 \\times 10^{-6} \\text{ N/A}^2 $$",
+          "variables": {
+            "\\mu_0": "Vacuum permeability",
+            "N/A^2": "Newtons per Ampere squared"
+          }
+        }
+      ]
+    }
+  ]
+}

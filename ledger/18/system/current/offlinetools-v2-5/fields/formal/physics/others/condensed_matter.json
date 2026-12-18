@@ -1,0 +1,65 @@
+{
+  "id": "condensed_matter",
+  "field": "physics",
+  "category": "others",
+  "name": "Condensed Matter Physics",
+  "discovery_period": "1900-1980",
+  "overall_description": "The study of the macroscopic and microscopic physical properties of matter in concentrated phases, primarily solids and liquids. It explores phenomena like crystal lattice structures, magnetism, and superconductivity.",
+  "theories": [
+    {
+      "name": "Bragg's Law of X-Ray Diffraction",
+      "discoverer": "William Lawrence Bragg & William Henry Bragg",
+      "year": 1913,
+      "description": "Gives the angles for coherent and incoherent scattering from a crystal lattice. It is foundational for determining the atomic structure of solid materials and was used to discover the structure of DNA.",
+      "equations": [
+        {
+          "name": "Bragg Equation",
+          "ascii": "n\u03bb = 2d sin(\u03b8)",
+          "latex": "$$ n\\lambda = 2d \\sin\\theta $$",
+          "variables": {
+            "n": "An integer representing the order of diffraction",
+            "\\lambda": "Wavelength of the incident X-ray",
+            "d": "Spacing between the planes in the atomic lattice",
+            "\\theta": "Angle of incidence"
+          }
+        }
+      ]
+    },
+    {
+      "name": "BCS Theory (Superconductivity)",
+      "discoverer": "John Bardeen, Leon Cooper, & John Robert Schrieffer",
+      "year": 1957,
+      "description": "The first microscopic theory of superconductivity since its 1911 discovery. It explains that below a critical temperature, electrons pair up into 'Cooper pairs' mediated by lattice vibrations (phonons), moving through the lattice without electrical resistance.",
+      "equations": [
+        {
+          "name": "London Penetration Depth (Meissner Effect)",
+          "ascii": "\u2207^2 B = (1 / \u03bb_L^2) B",
+          "latex": "$$ \\nabla^2 \\mathbf{B} = \\frac{1}{\\lambda_L^2} \\mathbf{B} $$",
+          "variables": {
+            "\\nabla^2": "Laplacian operator",
+            "\\mathbf{B}": "Magnetic field inside the superconductor",
+            "\\lambda_L": "London penetration depth (distance the magnetic field penetrates before decaying to zero)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quantum Hall Effect",
+      "discoverer": "Klaus von Klitzing",
+      "year": 1980,
+      "description": "A quantum-mechanical version of the Hall effect, observed in two-dimensional electron systems subjected to low temperatures and strong magnetic fields, where the Hall conductance is precisely quantized.",
+      "equations": [
+        {
+          "name": "Quantized Hall Resistance",
+          "ascii": "R_K = h / e^2",
+          "latex": "$$ R_K = \\frac{h}{e^2} $$",
+          "variables": {
+            "R_K": "von Klitzing constant (fundamental unit of resistance)",
+            "h": "Planck constant",
+            "e": "Elementary charge"
+          }
+        }
+      ]
+    }
+  ]
+}

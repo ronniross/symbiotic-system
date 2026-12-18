@@ -1,0 +1,114 @@
+{
+  "id": "quantum_mechanics",
+  "field": "physics",
+  "category": "quantum_physics",
+  "name": "Quantum Mechanics",
+  "discovery_period": "1900-1927",
+  "overall_description": "A fundamental theory in physics that provides a description of the physical properties of nature at the scale of atoms and subatomic particles. It departs from classical mechanics primarily at the quantum realm, introducing discrete energy, wave-particle duality, the uncertainty principle, and the probabilistic nature of physical reality.",
+  "theories": [
+    {
+      "name": "Planck-Einstein Relation",
+      "discoverer": "Max Planck & Albert Einstein",
+      "year": 1905,
+      "description": "The foundational principle of quantum theory stating that the energy of a photon is directly proportional to its frequency. This introduced the concept of energy quantization, where electromagnetic energy is emitted or absorbed in discrete 'quanta'.",
+      "equations": [
+        {
+          "name": "Energy of a Photon",
+          "ascii": "E = h\u03bd = \u0127\u03c9",
+          "latex": "$$ E = h\\nu = \\hbar\\omega $$",
+          "variables": {
+            "E": "Energy of the photon",
+            "h": "Planck constant",
+            "\\nu": "Frequency of the wave",
+            "\\hbar": "Reduced Planck constant (h / 2\u03c0)",
+            "\\omega": "Angular frequency"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wave-Particle Duality (De Broglie Hypothesis)",
+      "discoverer": "Louis de Broglie",
+      "year": 1924,
+      "description": "Postulates that all matter exhibits wave-like behavior. Specifically, the wavelength of a particle is inversely proportional to its momentum. This bridged the gap between particles (matter) and waves.",
+      "equations": [
+        {
+          "name": "De Broglie Wavelength",
+          "ascii": "\u03bb = h / p",
+          "latex": "$$ \\lambda = \\frac{h}{p} $$",
+          "variables": {
+            "\\lambda": "De Broglie wavelength",
+            "h": "Planck constant",
+            "p": "Momentum of the particle"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Schr\u00f6dinger Equation",
+      "discoverer": "Erwin Schr\u00f6dinger",
+      "year": 1925,
+      "description": "A linear partial differential equation that governs the wave function of a quantum-mechanical system. It is the quantum equivalent of Newton's second law, describing how the quantum state of a physical system changes over time.",
+      "equations": [
+        {
+          "name": "Time-Dependent Schr\u00f6dinger Equation",
+          "ascii": "i\u0127 \u2202\u03a8/\u2202t = \u0124\u03a8",
+          "latex": "$$ i\\hbar \\frac{\\partial \\Psi}{\\partial t} = \\hat{H}\\Psi $$",
+          "variables": {
+            "i": "Imaginary unit",
+            "\\hbar": "Reduced Planck constant",
+            "\\Psi": "Time-dependent wave function of the quantum system",
+            "t": "Time",
+            "\\hat{H}": "Hamiltonian operator (total energy of the system)"
+          }
+        },
+        {
+          "name": "Time-Independent Schr\u00f6dinger Equation",
+          "ascii": "\u0124\u03c8 = E\u03c8",
+          "latex": "$$ \\hat{H}\\psi = E\\psi $$",
+          "variables": {
+            "\\hat{H}": "Hamiltonian operator",
+            "\\psi": "Time-independent (stationary) wave function",
+            "E": "Energy eigenvalue"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Heisenberg Uncertainty Principle",
+      "discoverer": "Werner Heisenberg",
+      "year": 1927,
+      "description": "States that certain pairs of complementary physical properties, such as position and momentum, cannot both be known to arbitrary precision simultaneously. The more precisely one variable is measured, the less precisely the other can be known.",
+      "equations": [
+        {
+          "name": "Position-Momentum Uncertainty",
+          "ascii": "\u0394x \u0394p \u2265 \u0127 / 2",
+          "latex": "$$ \\Delta x \\Delta p \\ge \\frac{\\hbar}{2} $$",
+          "variables": {
+            "\\Delta x": "Uncertainty in position",
+            "\\Delta p": "Uncertainty in momentum",
+            "\\hbar": "Reduced Planck constant"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Born Rule",
+      "discoverer": "Max Born",
+      "year": 1926,
+      "description": "Provides the link between the mathematical formalism of quantum mechanics and experimental observation. It states that the probability density of finding a particle at a given point is proportional to the square of the magnitude of the particle's wave function at that point.",
+      "equations": [
+        {
+          "name": "Probability Density",
+          "ascii": "P(x) = |\u03c8(x)|^2 = \u03c8*(x)\u03c8(x)",
+          "latex": "$$ P(x) = |\\psi(x)|^2 = \\psi^*(x)\\psi(x) $$",
+          "variables": {
+            "P(x)": "Probability density at position x",
+            "\\psi(x)": "Wave function evaluated at position x",
+            "\\psi^*(x)": "Complex conjugate of the wave function"
+          }
+        }
+      ]
+    }
+  ]
+}

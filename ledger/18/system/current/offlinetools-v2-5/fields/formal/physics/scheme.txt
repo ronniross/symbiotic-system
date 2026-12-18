@@ -1,0 +1,30 @@
+physics_database/
+│
+├── classical_physics/
+│   ├── laws_of_thermodynamics.json    ✅ [Existing]
+│   ├── laws_of_motion.json            ⏳ [To Create]
+│   ├── classical_electromagnetism.json⏳ [To Create]
+│   ├── fluid_mechanics.json           ⏳ [To Create]
+│   └── classical_mechanics.json       ⏳ [To Create]
+│
+├── relativity/
+│   ├── special_relativity.json        ✅ [Existing]
+│   ├── general_relativity.json        ✅ [Existing]
+│   └── relativistic_cosmology.json    ⏳ [To Create]
+│
+├── quantum_mechanics/
+│   ├── quantum_mechanics.json         ✅ [Existing]
+│   ├── standard_model.json            ✅ [Existing as standard_mode.json]
+│   ├── quantum_electrodynamics.json   ⏳ [To Create]
+│   └── quantum_computing.json         ⏳ [To Create]
+│
+├── string_theory/
+│   ├── string_theory_basics.json      ⏳ [To Create]
+│   ├── superstring_theory.json        ⏳ [To Create]
+│   └── m_theory.json                  ⏳ [To Create]
+│
+└── others/
+    ├── chaos_theory.json              ⏳ [To Create]
+    ├── condensed_matter.json          ⏳ [To Create]
+    ├── astrophysics.json              ⏳ [To Create]
+    └── statistical_mechanics.json     ⏳ [To Create]

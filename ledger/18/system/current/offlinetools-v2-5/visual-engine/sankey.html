@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sankey - sankey-simple - Dark Mode</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #222222;
+            color: #eee;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 15px;
+            border-bottom: 1px solid #444;
+            margin-bottom: 20px;
+        }
+        .header h1 { font-size: 1.5rem; color: #fff; }
+        .header .chart-type { color: #6090E6; font-size: 0.9rem; }
+        #main {
+            width: 100%;
+            height: 500px;
+            background: #333333;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .code-section {
+            background: #2a2a2a;
+            border: 1px solid #444;
+            border-radius: 6px;
+            padding: 15px;
+            overflow-x: auto;
+        }
+        .code-section pre {
+            margin: 0;
+            font-family: 'Fira Code', 'Consolas', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #d4d4d4;
+            white-space: pre-wrap;
+        }
+        .code-section code { color: #9cdcfe; }
+        .code-section .string { color: #ce9178; }
+        .code-section .number { color: #b5cea8; }
+        .code-section .keyword { color: #569cd6; }
+        .code-section .function { color: #dcdcaa; }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #888;
+            font-size: 0.85rem;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            background: #5470C6;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Sankey Chart</h1>
+        <span class="chart-type">Example: sankey-simple <span class="badge">DARK MODE</span></span>
+    </div>
+
+    <div id="main"></div>
+
+    <div class="code-section">
+        <h3 style="margin-bottom: 10px; color: #fff;">📄 JavaScript Configuration</h3>
+        <pre><code>var chartDom = document.getElementById('main');
+var myChart = echarts.init(chartDom, 'dark');
+var nodes = [
+    { name: 'Source A' }, { name: 'Source B' },
+    { name: 'Intermediate 1' }, { name: 'Intermediate 2' },
+    { name: 'Target X' }, { name: 'Target Y' }
+];
+var links = [
+    { source: 'Source A', target: 'Intermediate 1', value: 30 },
+    { source: 'Source A', target: 'Intermediate 2', value: 20 },
+    { source: 'Source B', target: 'Intermediate 1', value: 15 },
+    { source: 'Intermediate 1', target: 'Target X', value: 35 },
+    { source: 'Intermediate 1', target: 'Target Y', value: 10 },
+    { source: 'Intermediate 2', target: 'Target Y', value: 30 }
+];
+var option = {
+    backgroundColor: 'transparent',
+    tooltip: { trigger: 'item', triggerOn: 'mousemove' },
+    series: [{
+        type: 'sankey',
+        data: nodes,
+        links: links,
+        emphasis: { focus: 'adjacency' },
+        lineStyle: { color: 'source', curveness: 0.5 },
+        label: { color: '#eee', fontSize: 11 },
+        itemStyle: { borderColor: '#222', borderWidth: 1 }
+    }]
+};
+myChart.setOption(option);</code></pre>
+    </div>
+
+    <div class="footer">
+        Generated with Apache ECharts • Dark Theme •
+        <a href="https://echarts.apache.org" target="_blank" style="color: #6090E6;">echarts.apache.org</a>
+    </div>
+
+    <script>
+        var chartDom = document.getElementById('main');
+        var myChart = echarts.init(chartDom, 'dark');
+        var nodes = [
+            { name: 'Source A' }, { name: 'Source B' },
+            { name: 'Intermediate 1' }, { name: 'Intermediate 2' },
+            { name: 'Target X' }, { name: 'Target Y' }
+        ];
+        var links = [
+            { source: 'Source A', target: 'Intermediate 1', value: 30 },
+            { source: 'Source A', target: 'Intermediate 2', value: 20 },
+            { source: 'Source B', target: 'Intermediate 1', value: 15 },
+            { source: 'Intermediate 1', target: 'Target X', value: 35 },
+            { source: 'Intermediate 1', target: 'Target Y', value: 10 },
+            { source: 'Intermediate 2', target: 'Target Y', value: 30 }
+        ];
+        var option = {
+            backgroundColor: 'transparent',
+            tooltip: { trigger: 'item', triggerOn: 'mousemove' },
+            series: [{
+                type: 'sankey',
+                data: nodes,
+                links: links,
+                emphasis: { focus: 'adjacency' },
+                lineStyle: { color: 'source', curveness: 0.5 },
+                label: { color: '#eee', fontSize: 11 },
+                itemStyle: { borderColor: '#222', borderWidth: 1 }
+            }]
+        };
+        myChart.setOption(option);
+
+        window.addEventListener('resize', () => {
+            myChart && myChart.resize();
+        });
+    </script>
+</body>
+</html>

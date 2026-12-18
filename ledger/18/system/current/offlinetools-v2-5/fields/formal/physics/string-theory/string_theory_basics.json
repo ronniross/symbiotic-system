@@ -1,0 +1,67 @@
+{
+  "id": "string_theory_basics",
+  "field": "physics",
+  "category": "string_theory",
+  "name": "Basics of String Theory (Bosonic)",
+  "discovery_period": "1968-1974",
+  "overall_description": "The earliest version of string theory. It postulates that the fundamental ingredients of the universe are not zero-dimensional point particles, but one-dimensional vibrating strings. While it successfully predicts the graviton (a massless spin-2 particle), this early version only describes bosons (ignoring matter-forming fermions), requires 26 dimensions to be mathematically consistent, and contains an unstable particle called a tachyon.",
+  "theories": [
+    {
+      "name": "String Tension and the Regge Slope",
+      "discoverer": "Yoichiro Nambu & Tetsuo Goto",
+      "year": 1970,
+      "description": "The fundamental parameter of a string is its tension, which relates to the energy (and thus mass) of the string's vibrations. The 'Regge slope' relates the angular momentum of a string to the square of its mass.",
+      "equations": [
+        {
+          "name": "String Tension Equation",
+          "ascii": "T = 1 / (2\u03c0\u03b1'\u0127c)",
+          "latex": "$$ T = \\frac{1}{2\\pi \\alpha' \\hbar c} $$",
+          "variables": {
+            "T": "Tension of the string",
+            "\\alpha'": "Regge slope parameter (determines the characteristic length scale of the string)",
+            "\\hbar": "Reduced Planck constant",
+            "c": "Speed of light"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Nambu-Goto Action",
+      "discoverer": "Yoichiro Nambu & Tetsuo Goto",
+      "year": 1970,
+      "description": "The simplest invariant action in bosonic string theory. Just as a point particle sweeps out a 1D 'worldline' in spacetime, a 1D string sweeps out a 2D surface called a 'worldsheet'. The Nambu-Goto action states that the dynamics of a string are determined by minimizing the area of this worldsheet.",
+      "equations": [
+        {
+          "name": "Nambu-Goto Action",
+          "ascii": "S = -T \u222b d^2\u03c3 \u221a(-\u03b3)",
+          "latex": "$$ S = -T \\int d^2\\sigma \\sqrt{-\\det(\\gamma_{ab})} $$",
+          "variables": {
+            "S": "Action of the string",
+            "T": "String tension",
+            "\\sigma": "Worldsheet coordinates (time \u03c4 and spatial \u03c3)",
+            "\\gamma_{ab}": "Induced metric on the worldsheet"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Mass Spectrum of a Closed Bosonic String",
+      "discoverer": "Various",
+      "year": 1974,
+      "description": "Describes the allowed mass states of a closed loop of string based on its vibrational modes. The lowest energy state (vacuum) results in a negative mass squared, implying a tachyon, which indicates the bosonic theory is unstable without supersymmetry.",
+      "equations": [
+        {
+          "name": "Closed String Mass Formula",
+          "ascii": "M^2 = (2/\u03b1') * (N + N\u0303 - 2)",
+          "latex": "$$ M^2 = \\frac{2}{\\alpha'} (N + \\tilde{N} - 2) $$",
+          "variables": {
+            "M": "Mass of the string state",
+            "\\alpha'": "Regge slope parameter",
+            "N": "Number operator for right-moving string vibrations",
+            "\\tilde{N}": "Number operator for left-moving string vibrations"
+          }
+        }
+      ]
+    }
+  ]
+}

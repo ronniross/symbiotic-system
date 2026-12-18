@@ -1,0 +1,99 @@
+{
+  "id": "general_relativity",
+  "field": "physics",
+  "category": "relativity",
+  "name": "Theory of General Relativity",
+  "discovery_period": "1907-1915",
+  "overall_description": "A geometric theory of gravitation that generalizes special relativity and Newton's law of universal gravitation. It describes gravity not as a conventional force, but as a macroscopic property of spacetime curvature caused by the uneven distribution of mass and energy.",
+  "theories": [
+    {
+      "name": "The Equivalence Principle",
+      "discoverer": "Albert Einstein",
+      "year": 1907,
+      "description": "The foundational principle of general relativity stating that the gravitational 'force' as experienced locally while standing on a massive body is the same as the pseudo-force experienced by an observer in a non-inertial (accelerated) frame of reference. It asserts the exact equivalence of inertial mass and gravitational mass.",
+      "equations": [
+        {
+          "name": "Weak Equivalence Principle",
+          "ascii": "m_i = m_g",
+          "latex": "$$ m_i = m_g $$",
+          "variables": {
+            "m_i": "Inertial mass (resistance to acceleration)",
+            "m_g": "Gravitational mass (response to a gravitational field)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Einstein Field Equations",
+      "discoverer": "Albert Einstein",
+      "year": 1915,
+      "description": "A set of ten non-linear partial differential equations that describe the fundamental interaction of gravitation as a result of spacetime being curved by mass and energy. The famous physicist John Archibald Wheeler summarized it as: 'Spacetime tells matter how to move; matter tells spacetime how to curve.'",
+      "equations": [
+        {
+          "name": "Einstein Field Equations (EFE)",
+          "ascii": "R_\u03bc\u03bd - (1/2)Rg_\u03bc\u03bd + \u039bg_\u03bc\u03bd = (8\u03c0G/c^4)T_\u03bc\u03bd",
+          "latex": "$$ R_{\\mu\\nu} - \\frac{1}{2}R g_{\\mu\\nu} + \\Lambda g_{\\mu\\nu} = \\frac{8\\pi G}{c^4} T_{\\mu\\nu} $$",
+          "variables": {
+            "R_{\\mu\\nu}": "Ricci curvature tensor",
+            "R": "Scalar curvature",
+            "g_{\\mu\\nu}": "Metric tensor (describes the geometry of spacetime)",
+            "\\Lambda": "Cosmological constant",
+            "G": "Newton's gravitational constant",
+            "c": "Speed of light in a vacuum",
+            "T_{\\mu\\nu}": "Stress-energy tensor (density and flux of energy and momentum)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Geodesic Equation",
+      "discoverer": "Albert Einstein",
+      "year": 1915,
+      "description": "Generalizes the concept of a 'straight line' to curved spacetime. It dictates the path that a free-falling particle will take through curved spacetime, free from any non-gravitational forces. In general relativity, gravity is not a force pulling on the object, but rather the object following the straightest possible path (a geodesic) in a curved space.",
+      "equations": [
+        {
+          "name": "Geodesic Equation",
+          "ascii": "d^2x^\u03bc/d\u03c4^2 + \u0393^\u03bc_{\u03b1\u03b2} (dx^\u03b1/d\u03c4) (dx^\u03b2/d\u03c4) = 0",
+          "latex": "$$ \\frac{d^2x^\\mu}{d\\tau^2} + \\Gamma^\\mu_{\\alpha\\beta} \\frac{dx^\\alpha}{d\\tau} \\frac{dx^\\beta}{d\\tau} = 0 $$",
+          "variables": {
+            "x^\\mu": "Position coordinates of the particle",
+            "\\tau": "Proper time (for massive particles) or affine parameter (for massless particles)",
+            "\\Gamma^\\mu_{\\alpha\\beta}": "Christoffel symbols (affine connection), representing the 'gravitational force' via spacetime curvature"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Schwarzschild Metric",
+      "discoverer": "Karl Schwarzschild",
+      "year": 1916,
+      "description": "The first exact solution to the Einstein Field Equations. It describes the gravitational field outside a spherical, non-rotating, uncharged mass such as a star, planet, or black hole. It theoretically predicted the existence of black holes and the event horizon.",
+      "equations": [
+        {
+          "name": "Schwarzschild Metric",
+          "ascii": "ds^2 = -(1 - r_s/r)c^2dt^2 + (1 - r_s/r)^(-1)dr^2 + r^2(d\u03b8^2 + sin^2\u03b8 d\u03d5^2)",
+          "latex": "$$ ds^2 = -\\left(1 - \\frac{r_s}{r}\\right) c^2 dt^2 + \\left(1 - \\frac{r_s}{r}\\right)^{-1} dr^2 + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2) $$",
+          "variables": {
+            "ds^2": "Spacetime interval",
+            "r_s": "Schwarzschild radius",
+            "r": "Radial coordinate",
+            "t": "Time coordinate",
+            "\\theta, \\phi": "Angular coordinates (colatitude and longitude)",
+            "c": "Speed of light"
+          }
+        },
+        {
+          "name": "Schwarzschild Radius",
+          "ascii": "r_s = 2GM / c^2",
+          "latex": "$$ r_s = \\frac{2GM}{c^2} $$",
+          "variables": {
+            "r_s": "Schwarzschild radius (the event horizon for a black hole)",
+            "G": "Gravitational constant",
+            "M": "Mass of the object",
+            "c": "Speed of light"
+          }
+        }
+      ]
+    }
+  ]
+}

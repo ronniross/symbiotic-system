@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visual Engine - Mermaid</title>
+    <style>
+        #graph-container {
+            border: 1px solid #ccc;
+            padding: 20px;
+            margin-top: 20px;
+            min-height: 200px;
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Logic to Graph Converter</h2>
+    <div id="graph-container">Graph will appear here...</div>
+
+    <!-- Note: Use type="module" so we can import our mermaid.js file -->
+    <script type="module">
+        import { getMermaidPrompt, renderToUI } from './mermaid.js';
+
+        // --- SIMULATED LLM WORKFLOW ---
+
+        async function processLogic() {
+            const userLogic = "If the user is logged in, show the dashboard. If not, redirect to login page. Both pages lead to the footer.";
+            
+            // 1. Get the prompt to send to the LLM
+            const promptForModel = getMermaidPrompt(userLogic);
+            console.log("Sending this to LLM:", promptForModel);
+
+            // 2. SIMULATE the LLM returning a response (Notice it includes conversational text we don't want)
+            const mockLLMResponse = `
+            Here is the graph you requested:
+            \`\`\`mermaid
+            graph TD;
+                A[Check Login Status]-->|Logged In| B[Dashboard];
+                A-->|Not Logged In| C[Login Page];
+                B-->D[Footer];
+                C-->D;
+            \`\`\`
+            Hope this helps!
+            `;
+
+            // 3. Render it to the UI (This automatically extracts and validates)
+            await renderToUI('graph-container', mockLLMResponse);
+        }
+
+        // Run the process
+        processLogic();
+    </script>
+</body>
+</html>

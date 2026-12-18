@@ -1,0 +1,85 @@
+{
+  "id": "math_constants",
+  "field": "mathematics",
+  "category": "constants",
+  "name": "Fundamental Mathematical Constants",
+  "discovery_period": "250 BC - 1978",
+  "overall_description": "Mathematical constants are pure, unitless numbers that arise naturally in mathematics. They frequently appear across completely different fields, from geometry and calculus to number theory and chaos dynamics.",
+  "theories": [
+    {
+      "name": "Geometric and Exponential Constants",
+      "discoverer": "Archimedes & Jacob Bernoulli",
+      "year": 1683,
+      "description": "The most famous transcendental numbers, foundational to the geometry of circles, trigonometry, calculus, and exponential growth.",
+      "equations": [
+        {
+          "name": "Pi (Archimedes' Constant)",
+          "ascii": "\u03c0 \u2248 3.1415926535...",
+          "latex": "$$ \\pi = \\frac{C}{d} \\approx 3.141592653589793 $$",
+          "variables": {
+            "\\pi": "Ratio of a circle's circumference to its diameter",
+            "C": "Circumference",
+            "d": "Diameter"
+          }
+        },
+        {
+          "name": "Euler's Number (Napier's Constant)",
+          "ascii": "e \u2248 2.7182818284...",
+          "latex": "$$ e = \\lim_{n \\to \\infty} \\left(1 + \\frac{1}{n}\\right)^n \\approx 2.718281828459045 $$",
+          "variables": {
+            "e": "Base of the natural logarithm (defining continuous growth)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Proportional and Analytic Constants",
+      "discoverer": "Phidias & Leonhard Euler",
+      "year": 1735,
+      "description": "Constants that define harmonious proportions in nature and art, as well as bounds in harmonic series.",
+      "equations": [
+        {
+          "name": "The Golden Ratio",
+          "ascii": "\u03c6 = (1 + \u221a5) / 2 \u2248 1.6180339887...",
+          "latex": "$$ \\varphi = \\frac{1 + \\sqrt{5}}{2} \\approx 1.618033988749895 $$",
+          "variables": {
+            "\\varphi": "The Golden Ratio (where the ratio of the whole to the larger part equals the ratio of the larger part to the smaller part)"
+          }
+        },
+        {
+          "name": "Euler-Mascheroni Constant",
+          "ascii": "\u03b3 \u2248 0.5772156649...",
+          "latex": "$$ \\gamma = \\lim_{n \\to \\infty} \\left( \\sum_{k=1}^n \\frac{1}{k} - \\ln(n) \\right) \\approx 0.577215664901532 $$",
+          "variables": {
+            "\\gamma": "Limiting difference between the harmonic series and the natural logarithm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Complex and Chaotic Constants",
+      "discoverer": "Gerolamo Cardano & Mitchell Feigenbaum",
+      "year": 1978,
+      "description": "Constants that expand the number line into multiple dimensions and define the universal mathematical limits of chaos.",
+      "equations": [
+        {
+          "name": "The Imaginary Unit",
+          "ascii": "i = \u221a(-1)",
+          "latex": "$$ i^2 = -1 \\implies i = \\sqrt{-1} $$",
+          "variables": {
+            "i": "The foundational unit of complex numbers"
+          }
+        },
+        {
+          "name": "Feigenbaum Constant (Bifurcation velocity)",
+          "ascii": "\u03b4 \u2248 4.6692016091...",
+          "latex": "$$ \\delta = \\lim_{n \\to \\infty} \\frac{r_{n-1} - r_{n-2}}{r_n - r_{n-1}} \\approx 4.669201609102990 $$",
+          "variables": {
+            "\\delta": "Universal constant for functions approaching chaos via period doubling",
+            "r_n": "The parameter values at which period doubling bifurcations occur"
+          }
+        }
+      ]
+    }
+  ]
+}

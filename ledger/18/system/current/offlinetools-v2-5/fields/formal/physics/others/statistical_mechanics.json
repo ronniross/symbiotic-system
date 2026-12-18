@@ -1,0 +1,68 @@
+{
+  "id": "statistical_mechanics",
+  "field": "physics",
+  "category": "others",
+  "name": "Statistical Mechanics",
+  "discovery_period": "1868-1926",
+  "overall_description": "The branch of physics that uses probability theory and statistics to deduce the macroscopic properties of a system (like temperature, pressure, and entropy) from the statistical behavior of its microscopic constituents (atoms and molecules).",
+  "theories": [
+    {
+      "name": "Boltzmann Entropy Formula",
+      "discoverer": "Ludwig Boltzmann",
+      "year": 1877,
+      "description": "A probability equation relating the entropy of an ideal gas to the number of microstates corresponding to a given macrostate. It physically defines entropy as a measure of atomic-level disorder or uncertainty.",
+      "equations": [
+        {
+          "name": "Statistical Entropy",
+          "ascii": "S = k_B * ln(W)",
+          "latex": "$$ S = k_B \\ln W $$",
+          "variables": {
+            "S": "Macroscopic entropy of the system",
+            "k_B": "Boltzmann constant",
+            "W": "Number of accessible microscopic configurations (microstates)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Partition Function",
+      "discoverer": "Josiah Willard Gibbs",
+      "year": 1902,
+      "description": "The central mathematical object in statistical mechanics. It encodes the statistical properties of a system in thermodynamic equilibrium. Almost all macroscopic thermodynamic variables can be derived from it.",
+      "equations": [
+        {
+          "name": "Canonical Partition Function",
+          "ascii": "Z = \u2211 e^{-E_i / (k_B T)}",
+          "latex": "$$ Z = \\sum_{i} e^{-\\beta E_i} $$",
+          "variables": {
+            "Z": "Partition function",
+            "i": "Index over all exact quantum states of the system",
+            "E_i": "Energy of the i-th state",
+            "\\beta": "Thermodynamic beta (1 / k_B T)",
+            "k_B T": "Thermal energy"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Quantum Statistical Distributions",
+      "discoverer": "Enrico Fermi, Paul Dirac, Satyendra Nath Bose, & Albert Einstein",
+      "year": 1926,
+      "description": "Describes the average number of particles in a single-particle state in quantum systems. The Fermi-Dirac distribution applies to fermions (which obey the Pauli exclusion principle), while the Bose-Einstein distribution applies to bosons (which can cluster in the same state).",
+      "equations": [
+        {
+          "name": "Fermi-Dirac / Bose-Einstein Statistics",
+          "ascii": "\u27e8n_i\u27e9 = 1 / (e^{(E_i - \u03bc)/k_B T} \u00b1 1)",
+          "latex": "$$ \\langle n_i \\rangle = \\frac{1}{e^{(E_i - \\mu)/k_B T} \\pm 1} $$",
+          "variables": {
+            "\\langle n_i \\rangle": "Average number of particles in state i",
+            "E_i": "Energy of state i",
+            "\\mu": "Chemical potential",
+            "k_B T": "Thermal energy",
+            "\\pm": "+ for Fermi-Dirac (Fermions), - for Bose-Einstein (Bosons)"
+          }
+        }
+      ]
+    }
+  ]
+}

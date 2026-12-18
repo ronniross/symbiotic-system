@@ -1,0 +1,97 @@
+{
+  "id": "laws_of_thermodynamics",
+  "field": "physics",
+  "category": "thermodynamics",
+  "name": "The Laws of Thermodynamics",
+  "discovery_period": "1824-1931",
+  "overall_description": "The four fundamental laws that define the physical quantities (temperature, energy, and entropy) characterizing thermodynamic systems at thermal equilibrium.",
+  "theories": [
+    {
+      "name": "Zeroth Law of Thermodynamics",
+      "discoverer": "Ralph H. Fowler",
+      "year": 1931,
+      "description": "If two thermodynamic systems are each in thermal equilibrium with a third system, then they are in thermal equilibrium with each other. This establishes temperature as a fundamental and measurable property.",
+      "equations": [
+        {
+          "name": "Transitive Thermal Equilibrium",
+          "ascii": "If T(A) = T(B) and T(B) = T(C), then T(A) = T(C)",
+          "latex": "$$ T_A = T_B \\land T_B = T_C \\implies T_A = T_C $$",
+          "variables": {
+            "T": "Temperature of system A, B, or C"
+          }
+        }
+      ]
+    },
+    {
+      "name": "First Law of Thermodynamics",
+      "discoverer": "Rudolf Clausius & William Thomson",
+      "year": 1850,
+      "description": "Also known as the Law of Conservation of Energy. Energy can neither be created nor destroyed; it can only be transferred or changed from one form to another. The change in internal energy of a closed system is equal to the heat added to the system minus the work done by the system.",
+      "equations": [
+        {
+          "name": "Conservation of Energy (Closed System)",
+          "ascii": "dU = Q - W",
+          "latex": "$$ \\Delta U = Q - W $$",
+          "variables": {
+            "\\Delta U": "Change in internal energy",
+            "Q": "Heat added to the system",
+            "W": "Work done by the system"
+          }
+        },
+        {
+          "name": "Differential Form",
+          "ascii": "dU = \u03b4Q - \u03b4W",
+          "latex": "$$ dU = \\delta Q - \\delta W $$",
+          "variables": {
+            "dU": "Infinitesimal increase in internal energy",
+            "\\delta Q": "Infinitesimal amount of heat added",
+            "\\delta W": "Infinitesimal amount of work done"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Second Law of Thermodynamics",
+      "discoverer": "Nicolas L\u00e9onard Sadi Carnot & Rudolf Clausius",
+      "year": 1824,
+      "description": "The total entropy of an isolated system can never decrease over time. Heat cannot spontaneously flow from a colder location to a hotter location.",
+      "equations": [
+        {
+          "name": "Entropy Increase in an Isolated System",
+          "ascii": "dS \u2265 0",
+          "latex": "$$ \\Delta S_{\\text{universe}} \\ge 0 $$",
+          "variables": {
+            "\\Delta S": "Change in entropy"
+          }
+        },
+        {
+          "name": "Clausius Inequality",
+          "ascii": "dS \u2265 \u03b4Q / T",
+          "latex": "$$ dS \\ge \\frac{\\delta Q}{T} $$",
+          "variables": {
+            "dS": "Change in entropy",
+            "\\delta Q": "Heat transfer",
+            "T": "Absolute temperature"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Third Law of Thermodynamics",
+      "discoverer": "Walther Nernst",
+      "year": 1906,
+      "description": "The entropy of a system approaches a constant value as the temperature approaches absolute zero. For a perfect crystal at absolute zero, the entropy is exactly zero.",
+      "equations": [
+        {
+          "name": "Nernst Heat Theorem",
+          "ascii": "lim (T \u2192 0) S = 0",
+          "latex": "$$ \\lim_{T \\to 0} S = 0 $$",
+          "variables": {
+            "S": "Entropy",
+            "T": "Temperature in Kelvin"
+          }
+        }
+      ]
+    }
+  ]
+}

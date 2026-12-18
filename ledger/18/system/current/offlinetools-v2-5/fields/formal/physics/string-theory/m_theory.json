@@ -1,0 +1,79 @@
+{
+  "id": "m_theory",
+  "field": "physics",
+  "category": "string_theory",
+  "name": "M-Theory and Branes",
+  "discovery_period": "1995-1997",
+  "overall_description": "The 'Second Superstring Revolution.' Proposed by Edward Witten, M-theory unifies the five mathematically consistent versions of 10D superstring theory into a single underlying framework by adding an 11th dimension. It introduces higher-dimensional objects called 'Branes' and relies heavily on dualities (S-Duality and T-Duality).",
+  "theories": [
+    {
+      "name": "T-Duality (Target-Space Duality)",
+      "discoverer": "Various",
+      "year": 1989,
+      "description": "A profound quantum equivalence stating that a string propagating on a circle of radius R is physically equivalent to a string propagating on a circle of radius 1/R. This implies there is a fundamental minimum size to the universe in string theory.",
+      "equations": [
+        {
+          "name": "T-Duality Radius Relation",
+          "ascii": "R \u2194 \u03b1' / R",
+          "latex": "$$ R \\longleftrightarrow \\frac{\\alpha'}{R} $$",
+          "variables": {
+            "R": "Radius of the compactified spatial dimension",
+            "\\alpha'": "String length parameter squared"
+          }
+        }
+      ]
+    },
+    {
+      "name": "S-Duality (Strong-Weak Duality)",
+      "discoverer": "Ashoke Sen & Edward Witten",
+      "year": 1994,
+      "description": "An equivalence relating a string theory with a strong coupling constant to another string theory with a weak coupling constant. It proved that the five seemingly different superstring theories were actually aspects of the same 11-dimensional M-Theory.",
+      "equations": [
+        {
+          "name": "S-Duality Coupling Relation",
+          "ascii": "g_s \u2194 1 / g_s",
+          "latex": "$$ g_s \\longleftrightarrow \\frac{1}{g_s} $$",
+          "variables": {
+            "g_s": "String coupling constant (determines the probability of strings splitting and joining)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "D-Branes (Dirichlet Branes)",
+      "discoverer": "Joseph Polchinski",
+      "year": 1995,
+      "description": "Extended multidimensional physical objects in string theory (where 'p' denotes the number of spatial dimensions, e.g., a 2-brane is a membrane). Open strings must have their endpoints attached to D-branes. They are crucial for understanding black hole entropy in string theory.",
+      "equations": [
+        {
+          "name": "D-Brane Tension",
+          "ascii": "T_p = 1 / (g_s (2\u03c0)^p (\u03b1')^{(p+1)/2})",
+          "latex": "$$ T_p = \\frac{1}{g_s (2\\pi)^p (\\alpha')^{\\frac{p+1}{2}}} $$",
+          "variables": {
+            "T_p": "Mass/Tension of a p-dimensional D-brane",
+            "g_s": "String coupling constant (showing that D-branes become heavy at weak coupling)",
+            "p": "Number of spatial dimensions of the brane",
+            "\\alpha'": "Regge slope parameter"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AdS/CFT Correspondence (Holographic Principle)",
+      "discoverer": "Juan Maldacena",
+      "year": 1997,
+      "description": "A conjectured relationship equating a string theory with gravity in an Anti-de Sitter (AdS) space to a conformal quantum field theory (CFT) without gravity on the boundary of that space. It mathematically realizes the 'Holographic Principle'.",
+      "equations": [
+        {
+          "name": "AdS/CFT Duality Partition Function",
+          "ascii": "Z_{string}[AdS] = Z_{CFT}[Boundary]",
+          "latex": "$$ Z_{\\text{string}}[\\text{AdS}] = Z_{\\text{CFT}}[\\text{Boundary}] $$",
+          "variables": {
+            "Z_{\\text{string}}": "Partition function (generating functional) of the bulk string theory/gravity",
+            "Z_{\\text{CFT}}": "Partition function of the boundary conformal field theory"
+          }
+        }
+      ]
+    }
+  ]
+}

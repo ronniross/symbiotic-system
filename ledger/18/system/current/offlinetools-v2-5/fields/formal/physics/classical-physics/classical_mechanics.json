@@ -1,0 +1,88 @@
+{
+  "id": "classical_mechanics",
+  "field": "physics",
+  "category": "classical_physics",
+  "name": "Advanced Classical Mechanics",
+  "discovery_period": "1788-1833",
+  "overall_description": "Mathematical reformulations of Newtonian mechanics that focus on scalar quantities like energy rather than vector forces. These frameworks are essential for analyzing complex dynamical systems and form the mathematical bridge to quantum mechanics.",
+  "theories": [
+    {
+      "name": "Lagrangian Mechanics",
+      "discoverer": "Joseph-Louis Lagrange",
+      "year": 1788,
+      "description": "A formulation of mechanics based on the principle of stationary action. The state of a system is described by a function called the Lagrangian, which summarizes the dynamics of the system.",
+      "equations": [
+        {
+          "name": "The Lagrangian",
+          "ascii": "L = T - V",
+          "latex": "$$ L = T - V $$",
+          "variables": {
+            "L": "Lagrangian",
+            "T": "Total kinetic energy of the system",
+            "V": "Total potential energy of the system"
+          }
+        },
+        {
+          "name": "Euler-Lagrange Equation",
+          "ascii": "(d/dt)(\u2202L/\u2202q\u0307_i) - \u2202L/\u2202q_i = 0",
+          "latex": "$$ \\frac{d}{dt} \\left( \\frac{\\partial L}{\\partial \\dot{q}_i} \\right) - \\frac{\\partial L}{\\partial q_i} = 0 $$",
+          "variables": {
+            "L": "Lagrangian",
+            "q_i": "Generalized coordinates",
+            "\\dot{q}_i": "Generalized velocities (time derivative of q_i)",
+            "t": "Time"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hamiltonian Mechanics",
+      "discoverer": "William Rowan Hamilton",
+      "year": 1833,
+      "description": "A reformulation of Lagrangian mechanics using generalized momenta instead of generalized velocities. It provides a deep geometric understanding of phase space.",
+      "equations": [
+        {
+          "name": "The Hamiltonian",
+          "ascii": "H = T + V",
+          "latex": "$$ H = \\sum_i p_i \\dot{q}_i - L $$",
+          "variables": {
+            "H": "Hamiltonian (often equal to total energy T + V)",
+            "p_i": "Generalized momenta",
+            "\\dot{q}_i": "Generalized velocities",
+            "L": "Lagrangian"
+          }
+        },
+        {
+          "name": "Hamilton's Equations of Motion",
+          "ascii": "dq_i/dt = \u2202H/\u2202p_i , dp_i/dt = -\u2202H/\u2202q_i",
+          "latex": "$$ \\dot{q}_i = \\frac{\\partial H}{\\partial p_i}, \\quad \\dot{p}_i = -\\frac{\\partial H}{\\partial q_i} $$",
+          "variables": {
+            "\\dot{q}_i": "Time derivative of position",
+            "\\dot{p}_i": "Time derivative of momentum",
+            "H": "Hamiltonian",
+            "q_i, p_i": "Position and momentum variables"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hamilton's Principle (Principle of Least Action)",
+      "discoverer": "William Rowan Hamilton",
+      "year": 1834,
+      "description": "States that the path taken by a physical system between two states is the one for which the action integral is stationary (usually a minimum).",
+      "equations": [
+        {
+          "name": "Stationary Action",
+          "ascii": "\u03b4S = \u03b4 \u222b L dt = 0",
+          "latex": "$$ \\delta S = \\delta \\int_{t_1}^{t_2} L dt = 0 $$",
+          "variables": {
+            "\\delta": "Variation operator",
+            "S": "Action",
+            "L": "Lagrangian",
+            "t_1, t_2": "Initial and final time"
+          }
+        }
+      ]
+    }
+  ]
+}

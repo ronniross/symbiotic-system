@@ -1,0 +1,110 @@
+{
+  "id": "relativistic_cosmology",
+  "field": "physics",
+  "category": "relativity",
+  "name": "Relativistic Cosmology",
+  "discovery_period": "1922-1998",
+  "overall_description": "The application of Einstein's Theory of General Relativity to the universe as a whole. It provides the mathematical and theoretical framework for the Big Bang theory, describing the origin, evolution, and large-scale structure of the cosmos, including the expansion of space, the geometry of the universe, and the effects of dark energy.",
+  "theories": [
+    {
+      "name": "FLRW Metric (Friedmann-Lema\u00eetre-Robertson-Walker)",
+      "discoverer": "Alexander Friedmann, Georges Lema\u00eetre, Howard Robertson, & Arthur Walker",
+      "year": 1935,
+      "description": "An exact solution of Einstein's field equations of general relativity. It describes a homogeneous, isotropic, expanding (or contracting) universe that is path-connected, serving as the standard mathematical model of our universe.",
+      "equations": [
+        {
+          "name": "FLRW Line Element",
+          "ascii": "ds^2 = -c^2 dt^2 + a(t)^2 * [dr^2/(1 - kr^2) + r^2(d\u03b8^2 + sin^2(\u03b8)d\u03d5^2)]",
+          "latex": "$$ ds^2 = -c^2 dt^2 + a(t)^2 \\left( \\frac{dr^2}{1 - kr^2} + r^2 (d\\theta^2 + \\sin^2\\theta d\\phi^2) \\right) $$",
+          "variables": {
+            "ds^2": "Spacetime interval",
+            "c": "Speed of light",
+            "t": "Cosmic time",
+            "a(t)": "Scale factor (describing the expansion of the universe over time)",
+            "k": "Curvature parameter (-1 for open, 0 for flat, +1 for closed universe)",
+            "r, \\theta, \\phi": "Comoving spatial coordinates"
+          }
+        }
+      ]
+    },
+    {
+      "name": "The Friedmann Equations",
+      "discoverer": "Alexander Friedmann",
+      "year": 1922,
+      "description": "A set of equations derived from Einstein's field equations that govern the expansion of space in homogeneous and isotropic models of the universe. They relate the expansion rate to the matter density, radiation, and vacuum energy (cosmological constant) of the universe.",
+      "equations": [
+        {
+          "name": "First Friedmann Equation",
+          "ascii": "H^2 = (a\u0307/a)^2 = (8\u03c0G/3)\u03c1 - kc^2/a^2 + \u039bc^2/3",
+          "latex": "$$ H^2 = \\left(\\frac{\\dot{a}}{a}\\right)^2 = \\frac{8\\pi G}{3}\\rho - \\frac{kc^2}{a^2} + \\frac{\\Lambda c^2}{3} $$",
+          "variables": {
+            "H": "Hubble parameter",
+            "a": "Scale factor",
+            "\\dot{a}": "Time derivative of the scale factor",
+            "G": "Gravitational constant",
+            "\\rho": "Total mass-energy density",
+            "k": "Spatial curvature",
+            "\\Lambda": "Cosmological constant (Dark Energy)"
+          }
+        },
+        {
+          "name": "Second Friedmann Equation (Acceleration Equation)",
+          "ascii": "a\u0308/a = -(4\u03c0G/3)(\u03c1 + 3p/c^2) + \u039bc^2/3",
+          "latex": "$$ \\frac{\\ddot{a}}{a} = -\\frac{4\\pi G}{3}\\left(\\rho + \\frac{3p}{c^2}\\right) + \\frac{\\Lambda c^2}{3} $$",
+          "variables": {
+            "\\ddot{a}": "Second time derivative of the scale factor (cosmic acceleration)",
+            "\\rho": "Mass-energy density",
+            "p": "Pressure of the cosmic fluid",
+            "\\Lambda": "Cosmological constant"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hubble-Lema\u00eetre Law",
+      "discoverer": "Georges Lema\u00eetre & Edwin Hubble",
+      "year": 1929,
+      "description": "The observation in physical cosmology that galaxies are moving away from Earth at speeds proportional to their distance. This was the first observational basis for the expansion of the universe and serves as a fundamental piece of evidence for the Big Bang.",
+      "equations": [
+        {
+          "name": "Recession Velocity Equation",
+          "ascii": "v = H_0 * D",
+          "latex": "$$ v = H_0 D $$",
+          "variables": {
+            "v": "Recession velocity of the galaxy",
+            "H_0": "Hubble constant (current value of the Hubble parameter)",
+            "D": "Proper distance to the galaxy"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Cosmological Critical Density",
+      "discoverer": "Alexander Friedmann",
+      "year": 1922,
+      "description": "The specific mass-energy density required to make the universe spatially flat (where the curvature parameter k = 0). If the actual density is higher, the universe is closed and may eventually collapse; if lower, it is open and will expand forever.",
+      "equations": [
+        {
+          "name": "Critical Density Equation",
+          "ascii": "\u03c1_c = 3H^2 / (8\u03c0G)",
+          "latex": "$$ \\rho_c = \\frac{3H^2}{8\\pi G} $$",
+          "variables": {
+            "\\rho_c": "Critical density",
+            "H": "Hubble parameter",
+            "G": "Gravitational constant"
+          }
+        },
+        {
+          "name": "Density Parameter",
+          "ascii": "\u03a9 = \u03c1 / \u03c1_c",
+          "latex": "$$ \\Omega = \\frac{\\rho}{\\rho_c} $$",
+          "variables": {
+            "\\Omega": "Total density parameter (If \u03a9 = 1, the universe is exactly flat)",
+            "\\rho": "Actual total density of the universe",
+            "\\rho_c": "Critical density"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "type": "treemap",
+    "description": "Best for showing hierarchical data or proportions (e.g., Budgets, Disk Space).",
+    "format_example": { "series": [{ "type": "treemap", "data": [{"name": "A", "value": 10}, {"name": "B", "value": 20}] }] }
+  },
+  {
+    "type": "heatmap",
+    "description": "Best for 2D matrix data, like time-series punchcards (e.g., Activity by hour and day).",
+    "format_example": { "xAxis": {"type": "category", "data": ["Mon", "Tue"]}, "yAxis": {"type": "category", "data": ["12a", "1a"]}, "series": [{ "type": "heatmap", "data": [[0,0,15], [1,0,20]] }] }
+  },
+  {
+    "type": "radar",
+    "description": "Best for comparing multiple attributes of a single entity (e.g., Stats, Skills).",
+    "format_example": { "radar": { "indicator": [{"name": "Speed", "max": 100}, {"name": "Power", "max": 100}] }, "series": [{ "type": "radar", "data": [{"value": [80, 90], "name": "Player 1"}] }] }
+  },
+  {
+    "type": "sankey",
+    "description": "Best for flow, relationships, and transfers between nodes (e.g., Energy flow, Money flow).",
+    "format_example": { "series": [{ "type": "sankey", "data": [{"name": "Source"}, {"name": "Target"}], "links": [{"source": "Source", "target": "Target", "value": 5}] }] }
+  },
+  {
+    "type": "sunburst",
+    "description": "Best for multi-level hierarchical breakdown in a circular format.",
+    "format_example": { "series": { "type": "sunburst", "data": [{"name": "Root", "children": [{"name": "A", "value": 10}]}] } }
+  },
+  {
+    "type": "graph",
+    "description": "Best for network nodes and connections.",
+    "format_example": { "series": [{ "type": "graph", "layout": "force", "data": [{"name": "Node1"}], "links": [{"source": "Node1", "target": "Node2"}] }] }
+  }
+]

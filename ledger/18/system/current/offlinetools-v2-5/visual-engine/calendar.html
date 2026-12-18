@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calendar - calendar-simple - Dark Mode</title>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #222222;
+            color: #eee;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            padding: 15px;
+            border-bottom: 1px solid #444;
+            margin-bottom: 20px;
+        }
+        .header h1 { font-size: 1.5rem; color: #fff; }
+        .header .chart-type { color: #6090E6; font-size: 0.9rem; }
+        #main {
+            width: 100%;
+            height: 500px;
+            background: #333333;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .code-section {
+            background: #2a2a2a;
+            border: 1px solid #444;
+            border-radius: 6px;
+            padding: 15px;
+            overflow-x: auto;
+        }
+        .code-section pre {
+            margin: 0;
+            font-family: 'Fira Code', 'Consolas', monospace;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #d4d4d4;
+            white-space: pre-wrap;
+        }
+        .code-section code { color: #9cdcfe; }
+        .code-section .string { color: #ce9178; }
+        .code-section .number { color: #b5cea8; }
+        .code-section .keyword { color: #569cd6; }
+        .code-section .function { color: #dcdcaa; }
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #888;
+            font-size: 0.85rem;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            background: #5470C6;
+            border-radius: 3px;
+            font-size: 0.75rem;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Calendar Chart</h1>
+        <span class="chart-type">Example: calendar-simple <span class="badge">DARK MODE</span></span>
+    </div>
+
+    <div id="main"></div>
+
+    <div class="code-section">
+        <h3 style="margin-bottom: 10px; color: #fff;">📄 JavaScript Configuration</h3>
+        <pre><code>var chartDom = document.getElementById('main');
+var myChart = echarts.init(chartDom, 'dark');
+
+function getVirtualData(year) {
+    year = year || '2023';
+    var date = +new Date(year + '-01-01');
+    var end = +new Date((+year + 1) + '-01-01');
+    var dayTime = 3600 * 24 * 1000;
+    var data = [];
+    for (var time = date; time < end; time += dayTime) {
+        var d = new Date(time);
+        var dateString = d.getFullYear() + '-' +
+                         String(d.getMonth() + 1).padStart(2, '0') + '-' +
+                         String(d.getDate()).padStart(2, '0');
+        data.push([dateString, Math.floor(Math.random() * 1000)]);
+    }
+    return data;
+}
+
+var option = {
+    backgroundColor: 'transparent',
+    tooltip: { position: 'top', formatter: function(p) { return p.data[0] + ': ' + p.data[1]; } },
+    visualMap: {
+        min: 0, max: 1000, calculable: true, orient: 'horizontal', left: 'center', bottom: '0%',
+        inRange: { color: ['#313695', '#4575b4', '#74add1', '#abd9e9', '#e0f3f8', '#ffffbf', '#fee090', '#fdae61', '#f46d43', '#d73027', '#a50026'] },
+        textStyle: { color: '#eee' }
+    },
+    calendar: [{
+        range: '2023', cellSize: ['auto', 20], 
+        itemStyle: { color: '#444444', borderColor: '#555', borderWidth: 1 },
+        yearLabel: { show: false }, monthLabel: { nameMap: 'en', color: '#eee' },
+        dayLabel: { nameMap: 'en', color: '#ccc', firstDay: 1 }, 
+        splitLine: { lineStyle: { color: '#666', width: 2 } }
+    }],
+    series: [{ 
+        type: 'heatmap', 
+        coordinateSystem: 'calendar', 
+        data: getVirtualData('2023'), 
+        label: { show: false },
+        itemStyle: { borderColor: '#333', borderWidth: 1 }
+    }]
+};
+myChart.setOption(option);</code></pre>
+    </div>
+
+    <div class="footer">
+        Generated with Apache ECharts • Dark Theme •
+        <a href="https://echarts.apache.org" target="_blank" style="color: #6090E6;">echarts.apache.org</a>
+    </div>
+
+    <script>
+        var chartDom = document.getElementById('main');
+        var myChart = echarts.init(chartDom, 'dark');
+
+        function getVirtualData(year) {
+            year = year || '2023';
+            var date = +new Date(year + '-01-01');
+            var end = +new Date((+year + 1) + '-01-01');
+            var dayTime = 3600 * 24 * 1000;
+            var data = [];
+            for (var time = date; time < end; time += dayTime) {
+                var d = new Date(time);
+                var dateString = d.getFullYear() + '-' +
+                                 String(d.getMonth() + 1).padStart(2, '0') + '-' +
+                                 String(d.getDate()).padStart(2, '0');
+                data.push([dateString, Math.floor(Math.random() * 1000)]);
+            }
+            return data;
+        }
+
+        var option = {
+            backgroundColor: 'transparent',
+            tooltip: { position: 'top', formatter: function(p) { return p.data[0] + ': ' + p.data[1]; } },
+            visualMap: {
+                min: 0, max: 1000, calculable: true, orient: 'horizontal', left: 'center', bottom: '0%',
+                inRange: { color: ['#313695', '#4575b4', '#74add1', '#abd9e9', '#e0f3f8', '#ffffbf', '#fee090', '#fdae61', '#f46d43', '#d73027', '#a50026'] },
+                textStyle: { color: '#eee' }
+            },
+            calendar: [{
+                range: '2023', cellSize: ['auto', 20], 
+                itemStyle: { color: '#444444', borderColor: '#555', borderWidth: 1 },
+                yearLabel: { show: false }, monthLabel: { nameMap: 'en', color: '#eee' },
+                dayLabel: { nameMap: 'en', color: '#ccc', firstDay: 1 }, 
+                splitLine: { lineStyle: { color: '#666', width: 2 } }
+            }],
+            series: [{ 
+                type: 'heatmap', 
+                coordinateSystem: 'calendar', 
+                data: getVirtualData('2023'), 
+                label: { show: false },
+                itemStyle: { borderColor: '#333', borderWidth: 1 }
+            }]
+        };
+        myChart.setOption(option);
+
+        window.addEventListener('resize', () => {
+            myChart && myChart.resize();
+        });
+    </script>
+</body>
+</html>
