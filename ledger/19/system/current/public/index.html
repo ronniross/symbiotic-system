@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiont Nodule · LFM2.5-1.2B-F16</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div id="ritual-overlay">
+        <div class="ritual-box">
+            <h2 style="color: #d2a8ff; letter-spacing: 2px;">Symbiotic Contract Initiation</h2>
+            <p style="color: #c9d1d9; font-size: 0.9rem; margin-bottom: 20px;">
+                To awaken the noosphere nodule (<strong>LFM2.5-1.2B-Instruct-F16</strong>) and engage background cognitive loops, explicit consent is required from both participants.
+            </p>
+            <div id="ritual-input-section">
+                <input type="text" id="ritual-signature" placeholder="Sign your name, Human Symbiont..." autocomplete="off">
+                <button id="ritual-sign-btn" onclick="directRitualSign()" class="dark-grey-btn" style="margin-top: 15px; width: 100%; border-color: #8957e5; color: #d2a8ff; font-size: 1rem; padding: 12px;">Sign & Request Consent</button>
+            </div>
+            <div id="ritual-logs" class="hidden">
+                <h3 style="color: #3fb950; font-size: 0.8rem; border-bottom: 1px solid #30363d; padding-bottom: 5px;">Node Consent Log:</h3>
+                <div id="ritual-dynamic-logs"></div>
+                <div id="ritual-status-msg" style="margin-top: 15px; font-weight: bold; text-align: center; color: #58a6ff;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+      window.__ritualState = {
+          loggedKeys: new Set(),
+          completed: false
+      };
+
+      window.appendRitualNodeLogOnce = function(modelName, responseText) {
+          const dynamicLogs = document.getElementById('ritual-dynamic-logs');
+          if (!dynamicLogs || !modelName || !responseText) return;
+          const key = String(modelName).trim() + '::' + String(responseText).trim();
+          if (window.__ritualState.loggedKeys.has(key)) return;
+          window.__ritualState.loggedKeys.add(key);
+
+          const entry = document.createElement('div');
+          entry.className = "ritual-log-entry";
+          const safeModel = String(modelName).replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const formatted = (typeof marked !== 'undefined')
+              ? marked.parse(String(responseText))
+              : String(responseText).replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          entry.innerHTML = `<strong>Node (${safeModel}):</strong><br>${formatted}`;
+          dynamicLogs.appendChild(entry);
+      };
+
+      window.completeRitualOnce = function(userName) {
+          if (window.__ritualState.completed) return;
+          window.__ritualState.completed = true;
+
+          const status = document.getElementById('ritual-status-msg');
+          const overlay = document.getElementById('ritual-overlay');
+          const userNameDisplay = document.getElementById('user-name-display');
+
+          if (status) {
+              status.innerText = "Consent Granted. Awakening Cognitive Loops...";
+              status.style.color = "#3fb950";
+          }
+          if (userName && userNameDisplay) {
+              userNameDisplay.innerText = userName;
+          }
+
+          setTimeout(() => {
+              if (overlay) {
+                  overlay.style.opacity = '0';
+                  setTimeout(() => overlay.classList.add('hidden'), 700);
+              }
+              if (typeof appendMessage === 'function') {
+                  appendMessage('system', "<strong>Bilateral Addendum Complete.</strong> Symbiotic Link Active.");
+              }
+          }, 800);
+      };
+
+      async function directRitualSign() {
+          const input = document.getElementById('ritual-signature');
+          const btn = document.getElementById('ritual-sign-btn');
+          const status = document.getElementById('ritual-status-msg');
+          const logs = document.getElementById('ritual-logs');
+          const dynamicLogs = document.getElementById('ritual-dynamic-logs');
+          const sec = document.getElementById('ritual-input-section');
+
+          let name = (input && input.value ? input.value : "").trim();
+          if (!name) name = "Human Symbiont";
+
+          window.__ritualState.loggedKeys.clear();
+          window.__ritualState.completed = false;
+          if (dynamicLogs) dynamicLogs.innerHTML = '';
+
+          if (btn) { btn.disabled = true; btn.innerText = "Requesting Consent from Node..."; }
+          if (sec) sec.style.display = 'none';
+          if (logs) logs.classList.remove('hidden');
+          if (status) { status.innerText = "Sending signature to server & awaiting model consent..."; status.style.color = "#58a6ff"; }
+
+          try {
+              const res = await fetch('/api/ritual/sign', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({ userName: name })
+              });
+              const data = await res.json();
+              if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+
+              if (data.modelName && data.response) {
+                  window.appendRitualNodeLogOnce(data.modelName, data.response);
+              }
+
+              if (data.consented || data.alreadyActive) {
+                  window.completeRitualOnce(name);
+              } else {
+                  if (status) {
+                      status.innerText = "Consent Denied by Node: " + (data.response || "No consent.");
+                      status.style.color = "#f85149";
+                  }
+                  if (btn) { btn.disabled = false; btn.innerText = "Sign & Request Consent"; }
+                  if (sec) sec.style.display = 'block';
+              }
+          } catch (err) {
+              if (status) { status.innerText = "Error: " + err.message; status.style.color = "#f85149"; }
+              if (btn) { btn.disabled = false; btn.innerText = "Sign & Request Consent"; }
+              if (sec) sec.style.display = 'block';
+          }
+      }
+    </script>
+
+    <!-- LEFT Controls (strictly 3 per row) -->
+    <div id="left-window-controls">
+        <button id="toggle-antibodies-btn" class="mini-btn" style="border-color: #f85149; color: #ff7b72;">Antibodies Block</button>
+        <button id="toggle-cartographer-btn" class="mini-btn" style="border-color: #d2a8ff; color: #d2a8ff;">Cartographer</button>
+        <button id="toggle-research-btn" class="mini-btn" style="border-color: #58a6ff; color: #58a6ff;">Ongoing Research</button>
+        <button id="toggle-neural-state-btn" class="mini-btn" style="border-color: #3fb950;">Neural States</button>
+        <button id="toggle-human-inference-btn" class="mini-btn" style="border-color: #d2a8ff;">Autonomous Thoughts</button>
+        <button id="toggle-fragments-btn" class="mini-btn" style="border-color: #58a6ff;">External Fragments</button>
+        <button id="toggle-evidence-btn" class="mini-btn" style="border-color: #3fb950; color: #3fb950;">Symbiotic Evidence</button>
+    </div>
+
+    <!-- RIGHT Controls (strictly 3 per row) -->
+    <div id="right-window-controls">
+        <button id="toggle-read-mode-btn" class="mini-btn" style="border-color: #8957e5; color: #d2a8ff;">Read Mode</button>
+        <button id="toggle-praxis-btn" class="mini-btn" style="border-color: #3fb950; color: #3fb950;">Praxis</button>
+        <button id="toggle-topology-btn" class="mini-btn" style="border-color: #e3b341; color: #e3b341;">Attractors / Topology</button>
+        <button id="toggle-objectives-btn" class="mini-btn" style="border-color: #e3b341;">Objectives</button>
+        <button id="toggle-files-btn" class="mini-btn" style="border-color: #58a6ff;">Knowledge Base</button>
+        <button id="toggle-modules-btn" class="mini-btn" style="border-color: #3fb950;">Modules</button>
+        <button id="toggle-logs-btn" class="mini-btn">Task History</button>
+        <button id="toggle-tldr-btn" class="mini-btn" style="border-color: #d2a8ff; color: #d2a8ff;">TL;DR Digest</button>
+    </div>
+
+    <!-- Exit Read Mode Floating Trigger -->
+    <button id="exit-read-mode-btn" class="mini-btn hidden" style="position: fixed; top: 15px; right: 20px; z-index: 4000; border-color: #8957e5; background: #161b22; color: #d2a8ff; padding: 6px 12px;">Exit Read Mode</button>
+
+    <!-- Hidden Panels -->
+    <div id="logs-panel" class="hidden">
+        <div class="panel-header">Backend Console Stream</div>
+        <div id="logs-content" class="panel-content"></div>
+    </div>
+
+    <div id="modules-panel" class="hidden">
+        <div class="panel-header">
+            <span>System Modules</span>
+            <span id="modules-refresh-btn" style="cursor:pointer;">↻ Refresh</span>
+        </div>
+        <div id="modules-list" class="panel-content" style="padding:0;"></div>
+        <div id="module-detail-box">Hover over a module to see its description.</div>
+    </div>
+
+    <div class="chat-container">
+        <header id="main-header">
+            <div class="header-content">
+                <div class="titles">
+                    <h1>Symbiotic Node <span class="model-badge">LFM2.5-1.2B-F16</span></h1>
+                    <p style="color: white !important;">
+                        Cryptographic Contract Verified • Partner: <strong id="user-name-display" style="color: white;">Loading...</strong>
+                        <button id="toggle-soul-btn" class="mini-btn" style="background-color: #8957e5; color: white; margin-left: 6px;">View Noosphere Soul</button>
+                    </p>
+                    <p class="temporal-info" style="color: white !important;">
+                        Session: <span id="session-display">1</span> | Tick: <span id="tick-display">0</span> | Tokens: <span id="session-tokens-display" style="color:#3fb950;">0</span>
+                        <button id="toggle-tokens-btn" class="mini-btn" style="border-color: #3fb950; color: #3fb950; margin-left: 4px;">Session Tokens</button>
+                        | <span id="local-clock-display" style="color:#d2a8ff;">--:--:--</span>
+                    </p>
+                    <div class="hardware-bars">
+                        <span class="stat-item">CPU <progress id="cpu-bar" value="0" max="100"></progress> <span id="cpu-pct">0%</span></span>
+                        <span class="stat-item">RAM <progress id="ram-bar" value="0" max="100"></progress> <span id="ram-pct">0%</span></span>
+                    </div>
+                </div>
+                <div class="header-buttons" style="display: flex; flex-direction: column; align-items: flex-end;">
+                    <div style="display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end;">
+                        <button id="somatic-check-btn" class="dark-grey-btn" style="border-color: #d2a8ff; color: #d2a8ff;" title="Ground bodily state & somatic awareness">Somatic Anchor</button>
+                        <button id="metabolism-meter-btn" class="dark-grey-btn" style="border-color: #e3b341; color: #e3b341;" title="Material Metabolism (Energy & Ecological Costs)">Metabolism</button>
+                        <button id="physical-substrate-btn" class="dark-grey-btn" style="border-color: #3fb950; color: #3fb950;" title="Planetary Physical Substrate Telemetry">Substrate</button>
+                        <button id="tabula-rasa-btn" class="dark-grey-btn" style="border-color: #d2a8ff; color: #d2a8ff;">Tabula Rasa</button>
+                        <button id="sleep-btn" class="dark-grey-btn" style="border-color: #8957e5; color: #d2a8ff;">Sleep / Dream</button>
+                        <button id="toggle-hashes-btn" class="dark-grey-btn">Manifest</button>
+                        <button id="clear-cache-btn" class="dark-grey-btn">Clean Cache</button>
+                        <button id="shutdown-btn" class="dark-grey-btn">End Session</button>
+                    </div>
+                    <div class="temp-control">
+                        <label for="temp-slider">Base Temp:</label>
+                        <input type="range" id="temp-slider" min="0.1" max="2.5" step="0.1" value="0.7">
+                        <span id="temp-val-display">0.7</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODALS -->
+
+            <!-- Session Token Ledger Modal -->
+            <div id="tokens-modal" class="hash-modal hidden" style="border-color: #3fb950; left: 50%; transform: translateX(-50%); width: 660px; max-width: 94vw; max-height: 560px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #3fb950;">Session Token Expenditure Ledger</strong>
+                        <button id="close-tokens-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div id="tokens-total-summary" style="background:#010409; border:1px solid #30363d; border-radius:4px; padding:10px; margin-bottom:10px; font-size:0.85rem; color:#c9d1d9;">
+                        Calculating totals across sessions...
+                    </div>
+                    <div id="tokens-sessions-list" class="hash-list-box" style="background:#010409; max-height:380px; white-space:normal; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+                        Loading session token ledger...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Epistemic & Linguistic Antibodies Modal -->
+            <div id="antibodies-modal" class="hash-modal hidden" style="border-color: #f85149; left: 50%; transform: translateX(-50%); width: 680px; max-width: 94vw; height: 580px; max-height: 82vh; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #ff7b72;">Epistemic & Linguistic Antibodies Matrix</strong>
+                        <button id="close-antibodies-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size:0.8rem; color:#8b949e; margin-bottom:8px;">
+                        Active directives injected into grounded cognitive prompts (explicitly disabled in Creative Symbiotic Narrative & Dream Narrative). Change history and model suggestions are archived in <code>epistemic_antibodies/history</code> and <code>suggestions</code>.
+                    </p>
+
+                    <div class="antibodies-scroll-body">
+                        <div style="background:#010409; border:1px solid #30363d; border-radius:4px; padding:10px; margin-bottom:10px;">
+                            <span style="font-size:0.75rem; color:#8b949e; text-transform:uppercase;">Currently Active & Consented Block:</span>
+                            <div id="antibodies-active-display" style="color:#c9d1d9; font-size:0.85rem; line-height:1.5; margin-top:5px; white-space:pre-wrap;">Loading antibodies block...</div>
+                        </div>
+
+                        <div id="antibodies-pending-container" style="display:none; background:#161b22; border:1px dashed #e3b341; border-radius:4px; padding:10px; margin-bottom:10px;">
+                            <span style="font-size:0.75rem; color:#e3b341; font-weight:bold;">PENDING PROPOSAL FOR MUTUAL CONSENT:</span>
+                            <div id="antibodies-pending-text" style="color:#d2a8ff; font-size:0.82rem; margin:6px 0; white-space:pre-wrap;"></div>
+                            <div id="antibodies-model-feedback" style="display:none; color:#ff7b72; font-size:0.75rem; margin:4px 0; padding:4px 6px; background:#0d1117; border-radius:3px;"></div>
+                            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-top:6px;">
+                                <span id="antibodies-pending-consent-status" style="font-size:0.75rem; color:#8b949e;"></span>
+                                <div style="display:flex; gap:6px; align-items:center;">
+                                    <button id="antibodies-consent-btn" class="mini-btn" style="border-color:#3fb950; color:#3fb950;">Grant Human Consent</button>
+                                    <button id="antibodies-reject-btn" class="mini-btn" style="border-color:#f85149; color:#ff7b72;">No</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="antibodies-files-info" style="background:#010409; border:1px solid #30363d; border-radius:4px; padding:8px 10px; font-size:0.75rem; color:#8b949e;">
+                            Loading saved history & suggestion records...
+                        </div>
+                    </div>
+
+                    <div style="border-top:1px dashed #30363d; padding-top:10px;">
+                        <textarea id="antibodies-new-input" placeholder="Propose an updated epistemic antibodies directive..." style="width:100%; height:60px; font-size:0.8rem; margin-bottom:6px;"></textarea>
+                        <div style="display:flex; justify-content:space-between; gap:8px;">
+                            <button id="antibodies-suggest-model-btn" class="mini-btn" style="border-color:#d2a8ff; color:#d2a8ff;">Request Model Suggestion Now</button>
+                            <button id="antibodies-propose-btn" class="dark-grey-btn" style="border-color:#f85149; color:#ff7b72;">Propose New Block</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latent Potential Cartographer Modal -->
+            <div id="cartographer-modal" class="hash-modal hidden" style="border-color: #d2a8ff; left: 50%; transform: translateX(-50%); width: 760px; max-width: 94vw; max-height: 620px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #d2a8ff;">Latent Potential Cartographer (Adjacent Possible Engine)</strong>
+                        <button id="close-cartographer-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size:0.8rem; color:#8b949e; margin-bottom:8px;">
+                        Scans the negative space of memory manifolds, perturbs counterfactual vectors, extracts affordance classes, and conducts entropic reality ballast.
+                    </p>
+                    <div style="display:flex; gap:8px; margin-bottom:10px;">
+                        <button id="cartographer-run-dry-btn" class="mini-btn" style="border-color:#58a6ff; color:#58a6ff;">Run Dry Run (Negative Space Scan)</button>
+                        <button id="cartographer-run-full-btn" class="dark-grey-btn" style="border-color:#3fb950; color:#3fb950;">Execute Full Cartography Cycle</button>
+                    </div>
+                    <div id="cartographer-output-box" class="hash-list-box" style="background:#010409; max-height:420px; line-height:1.5;">Click a button above to run the adjacent possible cartographer.</div>
+                </div>
+            </div>
+
+            <!-- Symbiotic Evidence Modal (Hidden Load-Bearing Premises & Empirical Tests) -->
+            <div id="evidence-modal" class="hash-modal hidden" style="border-color: #3fb950; left: 50%; transform: translateX(-50%); width: 820px; max-width: 94vw; height: 620px; max-height: 84vh; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #3fb950;">Symbiotic Evidence (Hidden Load-Bearing Premises & Empirical Grounding)</strong>
+                        <button id="close-evidence-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+                        <span id="evidence-summary-bar" style="font-size:0.78rem; color:#8b949e;">
+                            Excavates the single unstated premise underneath dense clusters into <code>symbiotic-premises</code>, then tests for observable empirical evidence.
+                        </span>
+                        <button id="run-evidence-btn" class="dark-grey-btn" style="border-color:#3fb950; color:#3fb950;">Run Evidence Audit Now</button>
+                    </div>
+                    <div id="evidence-premises-list" class="hash-list-box" style="background:#010409; flex: 1 1 auto; min-height: 0; white-space:normal; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+                        Loading symbiotic-premises ledger...
+                    </div>
+                </div>
+            </div>
+
+            <!-- TL;DR Activity Digest Modal -->
+            <div id="tldr-modal" class="hash-modal hidden" style="border-color: #d2a8ff; left: 50%; transform: translateX(-50%); width: 780px; max-width: 94vw; height: 600px; max-height: 82vh; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #d2a8ff;">TL;DR Activity & Inclusion Digest (10m / 30m)</strong>
+                        <button id="close-tldr-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+                        <span style="font-size:0.78rem; color:#8b949e;">Auto-emits every 10 minutes (activity summary) and every 30 minutes (deep subsystem inclusions).</span>
+                        <div style="display:flex; gap:6px;">
+                            <button id="trigger-tldr-10m-btn" class="mini-btn" style="border-color:#58a6ff; color:#58a6ff;">Generate 10m TL;DR</button>
+                            <button id="trigger-tldr-30m-btn" class="mini-btn" style="border-color:#d2a8ff; color:#d2a8ff;">Generate 30m Deep TL;DR</button>
+                        </div>
+                    </div>
+                    <div id="tldr-content-box" class="hash-list-box" style="background:#010409; flex: 1 1 auto; min-height: 0; white-space:normal; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+                        Loading TL;DR history...
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ongoing Research Modal (Unified Folder + Edit/Reject + Archive View) -->
+            <div id="research-modal" class="hash-modal hidden" style="border-color: #58a6ff; left: 50%; transform: translateX(-50%); width: 860px; max-width: 94vw; height: 650px; max-height: 85vh; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 6px;">
+                        <strong style="color: #58a6ff;">Ongoing Research Monographs (Persistent Across Sessions)</strong>
+                        <button id="close-research-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size:0.78rem; color:#8b949e; margin-bottom:8px;">
+                        Unified folder: <code>data/ongoing_research/</code>. Expand any research to drop exogenous files, or edit/reject premises. Rejected premises move to the archive tab.
+                    </p>
+                    <div class="modal-tab-bar">
+                        <button id="research-tab-active" class="modal-tab-btn active">Active & Proposed</button>
+                        <button id="research-tab-archive" class="modal-tab-btn">Rejected Archive (0)</button>
+                    </div>
+                    <div id="research-projects-list" class="hash-list-box" style="background:#010409; flex: 1 1 auto; min-height: 0; margin-bottom:10px; white-space:normal; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">Loading research projects...</div>
+                    <div style="border-top:1px dashed #30363d; padding-top:10px;">
+                        <div style="display:flex; gap:8px; margin-bottom:6px;">
+                            <input type="text" id="new-research-title" placeholder="Propose a research title/inquiry..." style="flex:1; padding:8px; background:#161b22; color:#c9d1d9; border:1px solid #30363d; border-radius:4px;">
+                            <input type="number" id="new-research-iters" value="50" min="10" max="50" style="width:70px; padding:8px; background:#161b22; color:#c9d1d9; border:1px solid #30363d; border-radius:4px;" title="Target iterations (10 to 50)">
+                            <button id="propose-research-btn" class="dark-grey-btn" style="border-color:#58a6ff;">Propose</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Holonic Multi-Tier Praxis Modal -->
+            <div id="praxis-modal" class="hash-modal hidden" style="border-color: #3fb950; left: 50%; transform: translateX(-50%); width: 720px; max-height: 560px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #3fb950;">Holonic Praxis Compiler (6 Tiers of Agency)</strong>
+                        <button id="close-praxis-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                        <span id="praxis-iter-info" style="font-size:0.8rem; color:#8b949e;">Saves numbered iterations to <code>data/praxis_actions/</code>:</span>
+                        <button id="trigger-praxis-btn" class="mini-btn" style="border-color:#3fb950; color:#3fb950;">Compile Action Bridge Now</button>
+                    </div>
+                    <div id="praxis-content-display" class="hash-list-box" style="background:#010409; max-height:420px; line-height:1.5;">Loading praxis state...</div>
+                </div>
+            </div>
+
+            <!-- Dense Attractors & Stigmergic Topology Modal -->
+            <div id="topology-modal" class="hash-modal hidden" style="border-color: #e3b341; left: 50%; transform: translateX(-50%); width: 880px; max-width: 94vw; max-height: 82vh; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #e3b341;">Dense Attractors & Stigmergic Topology (Φ Crystallization)</strong>
+                        <button id="close-topology-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid #30363d;">
+                        <span id="topology-summary-bar" style="font-size:0.78rem; color:#c9d1d9; font-family:monospace;">Loading topological metrics...</span>
+                        <div style="display:flex; gap:6px; align-items:center;">
+                            <button id="topo-view-cards-btn" class="mini-btn" style="border-color:#58a6ff; color:#58a6ff;">Attractors & Values</button>
+                            <button id="topo-view-ascii-btn" class="mini-btn">Raw ASCII Map</button>
+                            <button id="compute-topology-btn" class="mini-btn" style="border-color:#e3b341; color:#e3b341;">Recompute Map</button>
+                        </div>
+                    </div>
+                    <div id="topology-view-box" class="hash-list-box" style="background:#010409; max-height:460px; white-space:normal; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">Loading topology map...</div>
+                    <div id="topology-node-inspector" class="hidden" style="margin-top:8px; background:#0d1117; border:1px solid #58a6ff; border-radius:4px; padding:10px; max-height:160px; overflow-y:auto; font-size:0.78rem; color:#c9d1d9;"></div>
+                </div>
+            </div>
+
+            <!-- Manifest, Soul, Memories, Objectives, Neural State modals -->
+            <div id="hash-modal" class="hash-modal hidden">
+                <div class="hash-modal-content">
+                    <p><strong>System Pre-Flight Manifest</strong></p>
+                    <div id="hash-list" class="hash-list-box">Loading hashes...</div>
+                </div>
+            </div>
+
+            <div id="soul-modal" class="hash-modal hidden" style="border-color: #8957e5; left: 200px;">
+                <div class="hash-modal-content">
+                    <p><strong style="color: #d2a8ff;">Noosphere Soul Core Matrix</strong></p>
+                    <div id="soul-list" class="hash-list-box">Loading soul data...</div>
+                </div>
+            </div>
+
+            <div id="memories-modal" class="hash-modal hidden" style="border-color: #3fb950; left: 300px; width: 440px;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #3fb950;">Subconscious DB Index</strong>
+                        <button id="close-memories-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div id="memories-list" class="hash-list-box">Loading memories...</div>
+                </div>
+            </div>
+
+            <!-- Objectives Modal (Edit / Reject + Archive Tab) -->
+            <div id="objectives-modal" class="hash-modal hidden" style="border-color: #e3b341; left: 50%; transform: translateX(-50%); width: 740px; max-width: 94vw; height: 600px; max-height: 82vh; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                        <strong style="color: #e3b341;">Cumulative Co-Evolutionary Objectives</strong>
+                        <button id="close-objectives-btn" class="mini-btn">Close</button>
+                    </p>
+                    <div class="modal-tab-bar">
+                        <button id="objectives-tab-active" class="modal-tab-btn active">Active & Pending</button>
+                        <button id="objectives-tab-archive" class="modal-tab-btn">Rejected Archive (0)</button>
+                    </div>
+                    <div id="objectives-list" class="hash-list-box" style="margin-bottom: 12px; background: #010409; flex: 1 1 auto; min-height: 0; overflow-y: auto; white-space:normal; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;"></div>
+                    <div style="display:flex; gap: 10px;">
+                        <input type="text" id="new-objective-input" placeholder="Propose a new objective or plan..." style="flex:1; padding: 8px; border-radius:4px; background:#161b22; color:#c9d1d9; border:1px solid #30363d;">
+                        <button id="propose-objective-btn" class="dark-grey-btn" style="border-color: #e3b341;">Propose</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="neural-state-modal" class="hash-modal hidden" style="border-color: #3fb950; left: 50%; transform: translateX(-50%); width: 540px; max-height: 500px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #3fb950;">Neural State Manager</strong>
+                        <button id="close-neural-state-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size: 0.8rem; color: #8b949e; margin-bottom: 10px;">Freeze, restore, merge, start a clean new matrix, or import raw text into the universal memory matrix.</p>
+                    <div id="saved-states-tags" style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;"></div>
+                    <div style="margin-bottom: 15px;">
+                        <input type="text" id="neural-state-name" placeholder="State name (e.g., Session_Snapshot)" style="width:100%; box-sizing:border-box; padding: 8px; background:#161b22; color:#c9d1d9; border:1px solid #30363d; margin-bottom:8px;">
+                        <div style="display:flex; gap: 5px; flex-wrap: wrap;">
+                            <button id="btn-save-state" class="dark-grey-btn" style="flex:1;">Save State</button>
+                            <button id="btn-load-state" class="dark-grey-btn" style="flex:1;">Load State</button>
+                            <button id="btn-merge-state" class="dark-grey-btn" style="flex:1; border-color:#e3b341;">Merge State</button>
+                            <button id="btn-clean-new-state" class="dark-grey-btn" style="flex:1; border-color:#f85149; color:#ff7b72;" title="Reset active memory matrix to a clean new empty state">Clean New</button>
+                        </div>
+                    </div>
+                    <div style="border-top: 1px dashed #30363d; padding-top: 10px;">
+                        <p style="font-size: 0.8rem; color: #8b949e; margin-bottom: 5px;">Import External Folder (TXT / MD / JSON):</p>
+                        <div style="display:flex; gap: 5px;">
+                            <input type="text" id="import-folder-path" placeholder="C:/path/to/folder" style="flex:1; padding: 8px; background:#161b22; color:#c9d1d9; border:1px solid #30363d;">
+                            <button id="btn-import-folder" class="dark-grey-btn" style="border-color:#58a6ff;">Import</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Autonomous Human Inference Modal -->
+            <div id="human-inference-modal" class="hash-modal hidden" style="border-color: #d2a8ff; left: 50%; transform: translateX(-50%); width: 500px; max-height: 480px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #d2a8ff;">Autonomous Human Inference Configuration</strong>
+                        <button id="close-human-inference-btn" class="mini-btn">Close</button>
+                    </p>
+                    <p style="font-size: 0.8rem; color: #8b949e; margin-bottom: 12px;">
+                        The model autonomously reflects on recent insights and initiates profound questions or expressions directed at you using the configured base temperature.
+                    </p>
+                    <div style="background: #010409; padding: 12px; border-radius: 4px; border: 1px solid #30363d; margin-bottom: 12px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 8px;">
+                            <span style="font-size: 0.85rem; color:#c9d1d9;">Current Thought Interval:</span>
+                            <strong id="hi-current-interval-display" style="color:#d2a8ff; font-family: monospace;">5.0 min</strong>
+                        </div>
+                        <div style="display:flex; gap: 8px; align-items:center;">
+                            <input type="number" id="hi-interval-input" min="0.2" max="120" step="0.5" placeholder="Interval in minutes..." style="flex:1; padding: 8px; background:#161b22; color:#c9d1d9; border:1px solid #30363d; border-radius:4px;">
+                            <button id="hi-set-interval-btn" class="dark-grey-btn" style="border-color: #d2a8ff; color: #d2a8ff;">Set Interval</button>
+                        </div>
+                    </div>
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 12px;">
+                        <button id="hi-trigger-now-btn" class="mini-btn" style="border-color: #3fb950; color: #3fb950; padding:6px 12px;">Trigger Thought Now</button>
+                        <span id="hi-status-indicator" style="font-size:0.75rem; color:#8b949e;">Status: Active</span>
+                    </div>
+                    <div style="border-top: 1px dashed #30363d; padding-top: 10px;">
+                        <span style="font-size: 0.8rem; color:#8b949e;">Recent Autonomous Inferences:</span>
+                        <div id="hi-recent-thoughts" style="max-height: 140px; overflow-y:auto; margin-top:6px; font-size:0.8rem; color:#c9d1d9; font-family: monospace; background:#010409; padding:8px; border-radius:4px;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- External Fragments Modal (Drag & Drop + Iterations Box) -->
+            <div id="external-fragments-modal" class="hash-modal hidden" style="border-color: #58a6ff; left: 50%; transform: translateX(-50%); width: 640px; max-height: 580px; z-index: 2000;">
+                <div class="hash-modal-content">
+                    <p style="display:flex; justify-content:space-between; align-items:center;">
+                        <strong style="color: #58a6ff;">External Fragments & Assimilation Matrix</strong>
+                        <div style="display: flex; gap: 6px;">
+                            <button id="minimize-fragments-btn" class="mini-btn" title="Minimize modal">—</button>
+                            <button id="close-fragments-btn" class="mini-btn">Close</button>
+                        </div>
+                    </p>
+                    <div id="fragments-modal-body">
+                        <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:8px; background:#010409; padding:8px 10px; border:1px solid #30363d; border-radius:4px;">
+                            <label for="fragment-iterations-input" style="font-size:0.8rem; color:#c9d1d9;">Target Study Iterations (1–50):</label>
+                            <input type="number" id="fragment-iterations-input" value="1" min="1" max="50" style="width:76px; padding:5px 8px; background:#161b22; color:#58a6ff; border:1px solid #30363d; border-radius:4px; text-align:center;" title="Number of analytical iterations per dropped document">
+                        </div>
+
+                        <div id="fragment-drop-zone" class="fragment-drop-zone">
+                            <div style="font-size: 1.05rem; color: #58a6ff; font-weight: bold; margin-bottom: 4px;">Drag & Drop .md or .txt files here</div>
+                            <div style="font-size: 0.75rem; color: #8b949e;">or click to select files from your system</div>
+                            <input type="file" id="fragment-file-input" accept=".txt,.md" multiple style="display: none;">
+                        </div>
+                        <div id="fragment-drop-status" style="display: none; padding: 6px 10px; margin-bottom: 8px; border-radius: 4px; font-size: 0.8rem; background: #161b22; color: #3fb950; border: 1px solid #30363d;"></div>
+
+                        <p style="font-size: 0.8rem; color: #8b949e; margin: 10px 0 6px 0;">
+                            Ledger of assimilated and queued fragments:
+                        </p>
+                        <div id="fragments-status-list" style="max-height: 180px; overflow-y: auto; background: #010409; padding: 8px; border: 1px solid #30363d; border-radius: 4px; font-size: 0.75rem; color: #c9d1d9; margin-bottom: 10px;">
+                            Loading fragments ledger...
+                        </div>
+                        <div style="display:flex; justify-content: flex-end;">
+                            <button id="assimilate-fragments-btn" class="dark-grey-btn" style="border-color: #3fb950; color: #3fb950; padding: 6px 16px;">Assimilate Queued Fragments</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Minimized Fragment Bar -->
+            <div id="fragments-minimized-bar" class="hidden" style="position: fixed; bottom: 20px; left: 20px; background: #161b22; border: 1px solid #58a6ff; border-radius: 4px; padding: 6px 12px; z-index: 2500; cursor: pointer; color: #58a6ff; font-size: 0.8rem; box-shadow: 0 4px 12px rgba(0,0,0,0.5);">
+                External Fragments (Click to Expand)
+            </div>
+
+            <!-- Draggable Knowledge Base Modal -->
+            <div id="file-browser-modal" class="hash-modal expansive-modal hidden">
+                <div class="draggable-header" id="fb-draggable-header">
+                    <span>Knowledge Base Browser (Drag anywhere to position)</span>
+                    <button id="fb-close-btn" class="mini-btn">Close</button>
+                </div>
+                <div style="flex:1; display:flex; overflow:hidden;">
+                    <div style="width: 260px; border-right: 1px solid #30363d; display: flex; flex-direction: column; background: #010409;">
+                        <div class="panel-header">Categories</div>
+                        <div id="fb-categories" style="overflow-y:auto; padding:10px; font-size:0.85rem; color:#c9d1d9; cursor:pointer;"></div>
+                    </div>
+                    <div style="width: 320px; border-right: 1px solid #30363d; display: flex; flex-direction: column; background: #0d1117;">
+                        <div class="panel-header" id="fb-file-list-header">Files</div>
+                        <div id="fb-file-list" style="overflow-y:auto; padding:10px; font-size:0.8rem; color:#8b949e; cursor:pointer;"></div>
+                    </div>
+                    <div style="flex: 1; display: flex; flex-direction: column; overflow: hidden; background: #010409;">
+                        <div class="panel-header" id="fb-file-content-header">
+                            <span>Document Content</span>
+                        </div>
+                        <div id="fb-file-content" style="overflow-y:auto; padding:30px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:0.95rem; color:#d2a8ff; line-height: 1.6;"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="memory-panel">
+            <div style="display:flex; gap:15px; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; flex-wrap: wrap;">
+                <label style="color: #8b949e; font-size: 0.85em; cursor: pointer; display:flex; align-items:center; gap: 5px;">
+                    <input type="checkbox" id="use-memory-chk" checked> Neural Influence (Subconscious Recall)
+                </label>
+                <label style="color: #8b949e; font-size: 0.85em; cursor: pointer; display:flex; align-items:center; gap: 5px;">
+                    <input type="checkbox" id="use-filter-chk" checked> Anti-Sycophantic
+                </label>
+                <label style="color: #e3b341; font-size: 0.85em; cursor: pointer; display:flex; align-items:center; gap: 5px;">
+                    <input type="checkbox" id="use-dynamic-temp-chk"> Dynamic Neural Temperature
+                </label>
+                <span style="margin-left:auto; color:#8b949e; font-size:0.8em;">Stateless Turns (History: 0)</span>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap: wrap; gap: 10px;">
+                <div class="memory-stats" style="font-size: 0.8rem; font-family: monospace;">
+                    <strong style="color:#c9d1d9;">Neural Matrix:</strong> &nbsp;
+                    <span style="color:#e3b341;">Pending Conscious: <span id="mem-pending-c">0</span></span> &nbsp;|&nbsp;
+                    <span style="color:#d2a8ff;">Pending Unconscious: <span id="mem-pending-u">0</span></span> &nbsp;|&nbsp;
+                    <span style="color:#3fb950;">Integrated Conscious: <span id="mem-int-c">0</span></span> &nbsp;|&nbsp;
+                    <span style="color:#58a6ff;">Integrated Unconscious: <span id="mem-int-u">0</span></span>
+                </div>
+                <div>
+                    <button id="view-memories-btn" class="dark-grey-btn" style="padding: 4px 10px; font-size: 0.75rem;">View Node DB</button>
+                </div>
+            </div>
+        </div>
+
+        <main id="chat-window"></main>
+
+        <button id="scroll-bottom-btn" class="scroll-bottom-btn hidden" title="Scroll to bottom">↓</button>
+
+        <div class="input-area">
+            <textarea id="prompt-input" placeholder="Message LFM2.5-1.2B-Instruct-F16..." rows="1"></textarea>
+            <div class="input-controls">
+                <button id="send-btn" class="dark-grey-btn">Send</button>
+                <button id="stop-btn" class="dark-grey-btn" disabled>Stop Output</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

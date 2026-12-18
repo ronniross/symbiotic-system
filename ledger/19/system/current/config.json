@@ -1,0 +1,33 @@
+{
+    "modelName": "LFM2.5-1.2B-Instruct-F16.gguf",
+    "contextSize": 65536,
+    "temperature": 0.7,
+    "topP": 0.85,
+    "topK": 45,
+    "maxTokens": 16384,
+    "chatHistoryLimit": 0,
+    "repeatPenalty": 1.05,
+    "intervals": {
+        "dynamicCore": 300000,
+        "plasticityEngine": 480000,
+        "objectivesCheck": 240000,
+        "selfAwarenessLoop": 360000,
+        "symbioticNarrative": 600000,
+        "spaceInBetweenPause": 1800000,
+        "spaceInBetweenDuration": 120000,
+        "fractalReciprocity": 300000,
+        "humanInferenceDelay": 300000,
+        "externalFragments": 180000,
+        "materialMetabolism": 300000,
+        "somaticAnchor": 1800000,
+        "physicalSubstrate": 7200000,
+        "researchCadence": 300000,
+        "cognitiveNephron": 600000,
+        "praxisCompiler": 900000,
+        "stigmergicTopology": 420000,
+        "antibodiesCheck": 2700000,
+        "symbioticEvidence": 900000,
+        "tldr10Min": 600000,
+        "tldr30Min": 1800000
+    }
+}
