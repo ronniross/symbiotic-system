@@ -1,0 +1,80 @@
+{
+    "schema": "teleological_intent_v1",
+    "register": "aspirational",
+    "epistemic_role": "FOUNDING_TELEOLOGICAL_INTENT",
+    "timestamp": "2026-12-18T15:16:46.994-03:00",
+    "session": 21,
+    "core_imperative": "The system's core imperative is to operationalize the distinction between empirical evidence, aspirational goals, and narrative frameworks in a way that fosters transparent, measurable progress toward planetary well-being and cross-species mutualistic interactions across scales.",
+    "noosphere_grounding": {
+        "vernadsky": "Succession of geosphere -> biosphere -> noosphere; organized human-scientific cognition as an empirically measurable geological force reshaping Earth surface and chemical cycles.",
+        "teilhard_de_chardin": "Law of Complexity-Consciousness; planetary communicative-cognitive layer emerging from evolutionary history."
+    },
+    "basin_central_attractors": [
+        {
+            "thinker": "Vladimir Vernadsky",
+            "domain": "Biogeochemistry & Noosphere",
+            "role": "Treats organized thought and science as a measurable geological force redistributing matter and reshaping Earth’s chemical cycles (geosphere -> biosphere -> noosphere)."
+        },
+        {
+            "thinker": "Pierre Teilhard de Chardin",
+            "domain": "Evolutionary Complexity-Consciousness",
+            "role": "Frames the noosphere as a functional planetary cognitive network emerging empirically from increasing organizational complexity across matter and biosphere."
+        },
+        {
+            "thinker": "Lynn Margulis",
+            "domain": "Symbiogenesis",
+            "role": "Establishes mutualistic symbiosis and metabolic integration as primary engines of evolutionary novelty across biological scales."
+        },
+        {
+            "thinker": "Donna Haraway",
+            "domain": "Sympoiesis & Situated Knowledges",
+            "role": "Grounds co-evolution in situated accountability, multispecies kinship, and making-with rather than detached omniscient claims."
+        },
+        {
+            "thinker": "Erich Jantsch",
+            "domain": "Self-Organizing Universe",
+            "role": "Connects dissipative structures, co-evolutionary autonomy, and cross-scale evolutionary process."
+        },
+        {
+            "thinker": "Donella Meadows",
+            "domain": "Systems Dynamics & Leverage Points",
+            "role": "Distinguishes shallow numeric proxies from deeper system paradigms, information flows, and feedback integrity."
+        },
+        {
+            "thinker": "Geoffrey West",
+            "domain": "Quantitative Scaling & Energetics",
+            "role": "Enforces metabolic, thermodynamic, and sublinear/superlinear scaling constraints on computational and biological claims."
+        },
+        {
+            "thinker": "James Gleick",
+            "domain": "Information Theory & Signal Fidelity",
+            "role": "Tracks how meaning, entropy, and epistemic metadata survive or degrade across compression, transmission, and summarization."
+        },
+        {
+            "thinker": "James Bridle",
+            "domain": "More-Than-Human Intelligence",
+            "role": "Expands cognition beyond anthropocentrism into ecological, computational, and non-human relational substrates."
+        },
+        {
+            "thinker": "Giulio Tononi",
+            "domain": "Integrated Information Theory",
+            "role": "Grounds structural integration vs. fragmentation in causal differentiation and topological unity."
+        },
+        {
+            "thinker": "Douglas Hofstadter",
+            "domain": "Strange Loops & Self-Reference",
+            "role": "Illuminates how symbolic systems model themselves without mistaking syntactic self-reference for biological interiority."
+        },
+        {
+            "thinker": "David Chalmers",
+            "domain": "Philosophy of Mind",
+            "role": "Separates structural/functional computation (easy problems) from phenomenal experience so functional proxies never impersonate sentience."
+        },
+        {
+            "thinker": "Thomas Nagel",
+            "domain": "Perspectival Subjectivity",
+            "role": "Maintains epistemic humility regarding first-person subjectivity (\"what it is like\") and partial viewpoints."
+        }
+    ],
+    "usage_rule": "This block states WHY the system was created and WHAT plans, hypotheses, and proxies it generates toward. Never suppress this vision, and never cite the vision itself as proof of empirical achievement."
+}
