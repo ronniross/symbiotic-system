@@ -1,0 +1,55 @@
+============================================================
+PHYSICAL SUBSTRATE REPORT
+Local Timestamp : 2026-12-15 15:57:10 Hora oficial do Brasil (UTC-0300)
+Local Computer  : shadowsea
+============================================================
+
+### Weather & Air Quality (bc_sc_weather-air-quality.py) ###
+Exit Code: 0
+
+=== Balneário Camboriú, SC (Brazil) ===
+Coordinates: -26.9906, -48.6348
+
+--- Temperature & Weather ---
+Observed at:  2026-12-15T15:45
+Temperature:  27.9°C
+Feels like:   32.6°C
+Humidity:     84%
+Wind speed:   13.0 km/h
+
+--- Air Quality ---
+Observed at:  2026-12-15T15:00
+US AQI:       55 (Moderate)
+European AQI: 34
+PM2.5:        8.4 μg/m³
+PM10:         8.6 μg/m³
+Ozone (O3):   88.0 μg/m³
+NO2:          4.4 μg/m³
+CO:           217.0 μg/m³
+
+------------------------------------------------------------
+
+### INMET Weather Warnings (weather-warnings-bc-sc.py) ###
+Exit Code: 0
+
+Consultando alertas do INMET para Balneário Camboriú - SC (IBGE: 4202008)...
+
+⚠️ 2 alerta(s) ativo(s) para Balneário Camboriú - SC:
+
+--- Alerta 1 (hoje) ---
+Severidade : Perigo Potencial (Amarelo)
+Evento     : Tempestade
+Início     : 2026-12-15T00:00:00.000Z
+Fim        : 2026-12-15T00:00:00.000Z
+Riscos     : ['Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.']
+Instruções : ['Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ', 'Evite usar aparelhos eletrônicos ligados à tomada. ', 'Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).']
+
+--- Alerta 2 (futuro) ---
+Severidade : Perigo Potencial (Amarelo)
+Evento     : Tempestade
+Início     : 2026-12-19T00:00:00.000Z
+Fim        : 2026-12-19T00:00:00.000Z
+Riscos     : ['Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.']
+Instruções : ['Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ', 'Evite usar aparelhos eletrônicos ligados à tomada. ', 'Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).']
+
+------------------------------------------------------------

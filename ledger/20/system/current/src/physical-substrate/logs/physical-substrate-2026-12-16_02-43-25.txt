@@ -1,0 +1,81 @@
+============================================================
+PHYSICAL SUBSTRATE REPORT
+Local Timestamp : 2026-12-16 02:43:25 Hora oficial do Brasil (UTC-0300)
+Local Computer  : shadowsea
+============================================================
+
+============================================================
+[LOCAL] Local Conditions — Balneário Camboriú, SC
+============================================================
+
+### Weather & Air Quality (bc_sc_weather-air-quality.py) ###
+Exit Code: 0
+
+=== Balneário Camboriú, SC (Brazil) ===
+Coordinates: -26.9906, -48.6348
+
+--- Temperature & Weather ---
+Observed at:  2026-12-16T02:30
+Temperature:  22.4°C
+Feels like:   26.6°C
+Humidity:     98%
+Wind speed:   5.6 km/h
+
+--- Air Quality ---
+Observed at:  2026-12-16T02:00
+US AQI:       63 (Moderate)
+European AQI: 30
+PM2.5:        10.1 μg/m³
+PM10:         11.0 μg/m³
+Ozone (O3):   50.0 μg/m³
+NO2:          9.3 μg/m³
+CO:           175.0 μg/m³
+
+------------------------------------------------------------
+
+### INMET Weather Warnings (weather-warnings-bc-sc.py) ###
+Exit Code: 0
+
+Consultando alertas do INMET para Balneário Camboriú - SC (IBGE: 4202008)...
+
+⚠️ 1 alerta(s) ativo(s) para Balneário Camboriú - SC:
+
+--- Alerta 1 (futuro) ---
+Severidade : Perigo Potencial (Amarelo)
+Evento     : Tempestade
+Início     : 2026-12-19T00:00:00.000Z
+Fim        : 2026-12-19T00:00:00.000Z
+Riscos     : ['Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.']
+Instruções : ['Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). ', 'Evite usar aparelhos eletrônicos ligados à tomada. ', 'Obtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).']
+
+------------------------------------------------------------
+
+============================================================
+[PLANETARY] Planetary Telemetry — Global Macro Substrate
+============================================================
+
+### ENSO & Mauna Loa CO2 (track_macro_substrate.py) ###
+Exit Code: 0
+
+======================================================================
+PHYSICAL SUBSTRATE — WEEKLY PLANETARY TELEMETRY
+Local Computer Timestamp : 2026-12-16 02:43:31 Hora oficial do Brasil
+======================================================================
+
+[1] OCEANIC THERMAL ENGINE — ENSO / PACIFIC SST (NOAA CPC)
+    NOAA Reporting Week  : 09DEC2026
+    Nino 3.4 SST         : 30.2 C
+    Nino 3.4 Anomaly     : +3.6 C (+0.10 C vs prior week)
+    Weekly Signal        : El Nino threshold (>= +0.5 C)
+    Regional Anomalies   : Nino1+2 +6.4 C | Nino3 +4.8 C | Nino4 +1.4 C
+
+[2] ATMOSPHERIC BASELINE — MAUNA LOA CO2 (NOAA GML)
+    Week Beginning       : 2026-12-06 (7 valid days)
+    Weekly Average CO2   : 430.05 ppm
+    Week-over-Week       : -0.76 ppm
+    Year-over-Year       : +2.78 ppm (1 yr ago: 427.27 ppm)
+    Increase Since 1800  : +150.98 ppm
+
+======================================================================
+
+------------------------------------------------------------
