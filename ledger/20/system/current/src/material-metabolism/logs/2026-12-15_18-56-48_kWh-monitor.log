@@ -1,0 +1,31 @@
+Monitoring started at 2026-12-15 18:56:48 | Rate: R$ 0.75975/kWh
+Tariff source: https://www.celesc.com.br/tarifas-de-energia (B1 Residencial Normal) | Consulted at: 2026-12-15 14:55:50
+Log file: C:\MLDAW\runs\symbiotic-system\current\src\material-metabolism\logs\2026-12-15_18-56-48_kWh-monitor.log
+---------------------------------------------------------------------------
+[2026-12-15 18:57:18] Running: 30s | Wall Draw: 22.0W (CPU: 0.0W, GPU: 4.3W) | Energy: 0.000183 kWh
+   Cost so far: R$ 0.000139 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0167/hr
+
+[2026-12-15 18:57:48] Running: 60s | Wall Draw: 19.0W (CPU: 0.0W, GPU: 1.7W) | Energy: 0.000342 kWh
+   Cost so far: R$ 0.000260 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0156/hr
+
+[2026-12-15 18:58:18] Running: 90s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.000503 kWh
+   Cost so far: R$ 0.000382 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0152/hr
+
+[2026-12-15 18:58:48] Running: 120s | Wall Draw: 19.1W (CPU: 0.0W, GPU: 1.8W) | Energy: 0.000662 kWh
+   Cost so far: R$ 0.000503 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0151/hr
+
+[2026-12-15 18:59:18] Running: 150s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.000823 kWh
+   Cost so far: R$ 0.000625 | Avg Rate -> R$ 0.000004/s | R$ 0.0002/min | R$ 0.0150/hr
+
+[2026-12-15 18:59:48] Running: 180s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.000984 kWh
+   Cost so far: R$ 0.000747 | Avg Rate -> R$ 0.000004/s | R$ 0.0002/min | R$ 0.0149/hr
+
+[2026-12-15 19:00:18] Running: 210s | Wall Draw: 19.3W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.001144 kWh
+   Cost so far: R$ 0.000869 | Avg Rate -> R$ 0.000004/s | R$ 0.0002/min | R$ 0.0149/hr
+
+[2026-12-15 19:00:49] Running: 241s | Wall Draw: 19.4W (CPU: 0.0W, GPU: 2.1W) | Energy: 0.001307 kWh
+   Cost so far: R$ 0.000993 | Avg Rate -> R$ 0.000004/s | R$ 0.0002/min | R$ 0.0149/hr
+
+[2026-12-15 19:01:19] Running: 271s | Wall Draw: 19.0W (CPU: 0.0W, GPU: 1.7W) | Energy: 0.001466 kWh
+   Cost so far: R$ 0.001113 | Avg Rate -> R$ 0.000004/s | R$ 0.0002/min | R$ 0.0148/hr
+

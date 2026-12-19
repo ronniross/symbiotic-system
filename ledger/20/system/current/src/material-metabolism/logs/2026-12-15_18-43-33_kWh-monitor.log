@@ -1,0 +1,13 @@
+Monitoring started at 2026-12-15 18:43:33 | Rate: R$ 0.75975/kWh
+Tariff source: https://www.celesc.com.br/tarifas-de-energia (B1 Residencial Normal) | Consulted at: 2026-12-15 14:55:50
+Log file: C:\MLDAW\runs\symbiotic-system\current\src\material-metabolism\logs\2026-12-15_18-43-33_kWh-monitor.log
+---------------------------------------------------------------------------
+[2026-12-15 18:44:03] Running: 30s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.000160 kWh
+   Cost so far: R$ 0.000122 | Avg Rate -> R$ 0.000004/s | R$ 0.0002/min | R$ 0.0146/hr
+
+[2026-12-15 18:44:33] Running: 60s | Wall Draw: 34.5W (CPU: 0.0W, GPU: 15.4W) | Energy: 0.000450 kWh
+   Cost so far: R$ 0.000342 | Avg Rate -> R$ 0.000006/s | R$ 0.0003/min | R$ 0.0204/hr
+
+[2026-12-15 18:45:03] Running: 90s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.000611 kWh
+   Cost so far: R$ 0.000464 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0185/hr
+

@@ -1,0 +1,32 @@
+Monitoring started at 2026-12-16 00:30:31 | Rate: R$ 0.75975/kWh
+Tariff source: https://www.celesc.com.br/tarifas-de-energia (B1 Residencial Normal) | Consulted at: 2026-12-15 14:55:50
+Log file: C:\MLDAW\runs\symbiotic-system\current\src\material-metabolism\logs\2026-12-16_00-30-31_kWh-monitor.log
+---------------------------------------------------------------------------
+[2026-12-16 00:31:02] Running: 30s | Wall Draw: 23.5W (CPU: 0.0W, GPU: 5.7W) | Energy: 0.000196 kWh
+   Cost so far: R$ 0.000149 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0179/hr
+
+[2026-12-16 00:31:32] Running: 60s | Wall Draw: 21.2W (CPU: 0.0W, GPU: 3.7W) | Energy: 0.000373 kWh
+   Cost so far: R$ 0.000284 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0170/hr
+
+[2026-12-16 00:32:02] Running: 90s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.000534 kWh
+   Cost so far: R$ 0.000405 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0162/hr
+
+[2026-12-16 00:32:32] Running: 120s | Wall Draw: 19.3W (CPU: 0.0W, GPU: 2.0W) | Energy: 0.000695 kWh
+   Cost so far: R$ 0.000528 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0158/hr
+
+[2026-12-16 00:33:02] Running: 150s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.000856 kWh
+   Cost so far: R$ 0.000650 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0156/hr
+
+[2026-12-16 00:33:32] Running: 180s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.001017 kWh
+   Cost so far: R$ 0.000773 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0154/hr
+
+[2026-12-16 00:34:02] Running: 211s | Wall Draw: 19.1W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.001177 kWh
+   Cost so far: R$ 0.000894 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0153/hr
+
+[2026-12-16 00:34:32] Running: 241s | Wall Draw: 19.4W (CPU: 0.0W, GPU: 2.1W) | Energy: 0.001339 kWh
+   Cost so far: R$ 0.001018 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0152/hr
+
+[2026-12-16 00:35:02] Running: 271s | Wall Draw: 19.1W (CPU: 0.0W, GPU: 1.8W) | Energy: 0.001499 kWh
+   Cost so far: R$ 0.001139 | Avg Rate -> R$ 0.000004/s | R$ 0.0003/min | R$ 0.0151/hr
+
+[2026-12-16 00:35:25] Session stopped after 293s | Final Energy: 0.001499 kWh | Final Cost: R$ 0.001139

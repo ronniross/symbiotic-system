@@ -1,0 +1,7 @@
+Monitoring started at 2026-12-15 14:55:50 | Rate: R$ 0.75975/kWh
+Tariff source: https://www.celesc.com.br/tarifas-de-energia (B1 Residencial Normal) | Consulted at: <INSERT_CURRENT_TIMESTAMP>
+Log file: 2026-12-15_14-55-50_kWh-monitor.log
+---------------------------------------------------------------------------
+[2026-12-15 14:56:51] Running: 61s | Wall Draw: 35.1W (CPU: 0.0W, GPU: 15.9W) | Energy: 0.000554 kWh
+   Cost so far: R$ 0.000421 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0250/hr
+

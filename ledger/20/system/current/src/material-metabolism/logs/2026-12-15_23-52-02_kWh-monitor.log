@@ -1,0 +1,5 @@
+Monitoring started at 2026-12-15 23:52:02 | Rate: R$ 0.75975/kWh
+Tariff source: https://www.celesc.com.br/tarifas-de-energia (B1 Residencial Normal) | Consulted at: 2026-12-15 14:55:50
+Log file: C:\MLDAW\runs\symbiotic-system\current\src\material-metabolism\logs\2026-12-15_23-52-02_kWh-monitor.log
+---------------------------------------------------------------------------
+[2026-12-15 23:52:30] Session stopped after 28s | Final Energy: 0.000000 kWh | Final Cost: R$ 0.000000

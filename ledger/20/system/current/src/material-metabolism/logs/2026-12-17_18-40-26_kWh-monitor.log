@@ -1,0 +1,172 @@
+Monitoring started at 2026-12-17 18:40:26 | Rate: R$ 0.75975/kWh
+Tariff source: https://www.celesc.com.br/tarifas-de-energia (B1 Residencial Normal) | Consulted at: 2026-12-15 14:55:50
+Log file: C:\MLDAW\runs\symbiotic-system\current\src\material-metabolism\logs\2026-12-17_18-40-26_kWh-monitor.log
+---------------------------------------------------------------------------
+[2026-12-17 18:40:56] Running: 30s | Wall Draw: 19.3W (CPU: 0.0W, GPU: 2.0W) | Energy: 0.000161 kWh
+   Cost so far: R$ 0.000122 | Avg Rate -> R$ 0.000004/s | R$ 0.0002/min | R$ 0.0146/hr
+
+[2026-12-17 18:41:26] Running: 60s | Wall Draw: 30.7W (CPU: 0.0W, GPU: 12.0W) | Energy: 0.000417 kWh
+   Cost so far: R$ 0.000317 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0190/hr
+
+[2026-12-17 18:41:56] Running: 90s | Wall Draw: 19.6W (CPU: 0.0W, GPU: 2.3W) | Energy: 0.000581 kWh
+   Cost so far: R$ 0.000442 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0176/hr
+
+[2026-12-17 18:42:26] Running: 120s | Wall Draw: 19.5W (CPU: 0.0W, GPU: 2.2W) | Energy: 0.000744 kWh
+   Cost so far: R$ 0.000566 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0169/hr
+
+[2026-12-17 18:42:56] Running: 150s | Wall Draw: 52.6W (CPU: 0.0W, GPU: 31.3W) | Energy: 0.001184 kWh
+   Cost so far: R$ 0.000900 | Avg Rate -> R$ 0.000006/s | R$ 0.0004/min | R$ 0.0215/hr
+
+[2026-12-17 18:43:26] Running: 180s | Wall Draw: 20.3W (CPU: 0.0W, GPU: 2.9W) | Energy: 0.001354 kWh
+   Cost so far: R$ 0.001028 | Avg Rate -> R$ 0.000006/s | R$ 0.0003/min | R$ 0.0205/hr
+
+[2026-12-17 18:43:56] Running: 210s | Wall Draw: 19.5W (CPU: 0.0W, GPU: 2.1W) | Energy: 0.001516 kWh
+   Cost so far: R$ 0.001152 | Avg Rate -> R$ 0.000005/s | R$ 0.0003/min | R$ 0.0197/hr
+
+[2026-12-17 18:44:27] Running: 241s | Wall Draw: 84.0W (CPU: 0.0W, GPU: 58.9W) | Energy: 0.002217 kWh
+   Cost so far: R$ 0.001685 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0252/hr
+
+[2026-12-17 18:44:57] Running: 271s | Wall Draw: 19.4W (CPU: 0.0W, GPU: 2.1W) | Energy: 0.002380 kWh
+   Cost so far: R$ 0.001808 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0241/hr
+
+[2026-12-17 18:45:27] Running: 301s | Wall Draw: 47.1W (CPU: 0.0W, GPU: 26.4W) | Energy: 0.002773 kWh
+   Cost so far: R$ 0.002107 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0252/hr
+
+[2026-12-17 18:45:57] Running: 331s | Wall Draw: 67.1W (CPU: 0.0W, GPU: 44.1W) | Energy: 0.003333 kWh
+   Cost so far: R$ 0.002533 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0276/hr
+
+[2026-12-17 18:46:27] Running: 361s | Wall Draw: 45.8W (CPU: 0.0W, GPU: 25.3W) | Energy: 0.003716 kWh
+   Cost so far: R$ 0.002823 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0282/hr
+
+[2026-12-17 18:46:57] Running: 391s | Wall Draw: 19.9W (CPU: 0.0W, GPU: 2.5W) | Energy: 0.003882 kWh
+   Cost so far: R$ 0.002949 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0272/hr
+
+[2026-12-17 18:47:27] Running: 421s | Wall Draw: 19.5W (CPU: 0.0W, GPU: 2.2W) | Energy: 0.004045 kWh
+   Cost so far: R$ 0.003073 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0263/hr
+
+[2026-12-17 18:47:57] Running: 451s | Wall Draw: 19.3W (CPU: 0.0W, GPU: 2.0W) | Energy: 0.004206 kWh
+   Cost so far: R$ 0.003196 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0255/hr
+
+[2026-12-17 18:48:27] Running: 481s | Wall Draw: 20.2W (CPU: 0.0W, GPU: 2.8W) | Energy: 0.004375 kWh
+   Cost so far: R$ 0.003324 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0249/hr
+
+[2026-12-17 18:48:57] Running: 511s | Wall Draw: 19.3W (CPU: 0.0W, GPU: 2.0W) | Energy: 0.004536 kWh
+   Cost so far: R$ 0.003447 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0243/hr
+
+[2026-12-17 18:49:27] Running: 541s | Wall Draw: 19.2W (CPU: 0.0W, GPU: 1.9W) | Energy: 0.004697 kWh
+   Cost so far: R$ 0.003569 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0237/hr
+
+[2026-12-17 18:49:58] Running: 571s | Wall Draw: 85.1W (CPU: 0.0W, GPU: 59.9W) | Energy: 0.005410 kWh
+   Cost so far: R$ 0.004110 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0259/hr
+
+[2026-12-17 18:50:28] Running: 602s | Wall Draw: 19.5W (CPU: 0.0W, GPU: 2.1W) | Energy: 0.005573 kWh
+   Cost so far: R$ 0.004234 | Avg Rate -> R$ 0.000007/s | R$ 0.0004/min | R$ 0.0253/hr
+
+[2026-12-17 18:50:58] Running: 632s | Wall Draw: 85.4W (CPU: 0.0W, GPU: 60.1W) | Energy: 0.006286 kWh
+   Cost so far: R$ 0.004776 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0272/hr
+
+[2026-12-17 18:51:28] Running: 662s | Wall Draw: 69.7W (CPU: 0.0W, GPU: 46.3W) | Energy: 0.006868 kWh
+   Cost so far: R$ 0.005218 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0284/hr
+
+[2026-12-17 18:51:58] Running: 692s | Wall Draw: 30.8W (CPU: 0.0W, GPU: 12.1W) | Energy: 0.007125 kWh
+   Cost so far: R$ 0.005413 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0282/hr
+
+[2026-12-17 18:52:28] Running: 722s | Wall Draw: 84.9W (CPU: 0.0W, GPU: 59.7W) | Energy: 0.007835 kWh
+   Cost so far: R$ 0.005953 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0297/hr
+
+[2026-12-17 18:52:58] Running: 752s | Wall Draw: 68.7W (CPU: 0.0W, GPU: 45.5W) | Energy: 0.008411 kWh
+   Cost so far: R$ 0.006390 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0306/hr
+
+[2026-12-17 18:53:28] Running: 782s | Wall Draw: 19.8W (CPU: 0.0W, GPU: 2.5W) | Energy: 0.008576 kWh
+   Cost so far: R$ 0.006516 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0300/hr
+
+[2026-12-17 18:53:58] Running: 812s | Wall Draw: 19.6W (CPU: 0.0W, GPU: 2.2W) | Energy: 0.008740 kWh
+   Cost so far: R$ 0.006640 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0294/hr
+
+[2026-12-17 18:54:28] Running: 842s | Wall Draw: 40.6W (CPU: 0.0W, GPU: 20.7W) | Energy: 0.009079 kWh
+   Cost so far: R$ 0.006898 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0295/hr
+
+[2026-12-17 18:54:58] Running: 872s | Wall Draw: 19.6W (CPU: 0.0W, GPU: 2.2W) | Energy: 0.009244 kWh
+   Cost so far: R$ 0.007023 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0290/hr
+
+[2026-12-17 18:55:29] Running: 903s | Wall Draw: 84.3W (CPU: 0.0W, GPU: 59.2W) | Energy: 0.009948 kWh
+   Cost so far: R$ 0.007558 | Avg Rate -> R$ 0.000008/s | R$ 0.0005/min | R$ 0.0301/hr
+
+[2026-12-17 18:55:59] Running: 933s | Wall Draw: 86.6W (CPU: 0.0W, GPU: 61.2W) | Energy: 0.010671 kWh
+   Cost so far: R$ 0.008107 | Avg Rate -> R$ 0.000009/s | R$ 0.0005/min | R$ 0.0313/hr
+
+[2026-12-17 18:56:29] Running: 963s | Wall Draw: 82.2W (CPU: 0.0W, GPU: 57.3W) | Energy: 0.011358 kWh
+   Cost so far: R$ 0.008629 | Avg Rate -> R$ 0.000009/s | R$ 0.0005/min | R$ 0.0323/hr
+
+[2026-12-17 18:56:59] Running: 993s | Wall Draw: 76.9W (CPU: 0.0W, GPU: 52.7W) | Energy: 0.012001 kWh
+   Cost so far: R$ 0.009118 | Avg Rate -> R$ 0.000009/s | R$ 0.0006/min | R$ 0.0331/hr
+
+[2026-12-17 18:57:29] Running: 1023s | Wall Draw: 42.1W (CPU: 0.0W, GPU: 22.1W) | Energy: 0.012352 kWh
+   Cost so far: R$ 0.009385 | Avg Rate -> R$ 0.000009/s | R$ 0.0006/min | R$ 0.0330/hr
+
+[2026-12-17 18:57:59] Running: 1053s | Wall Draw: 88.8W (CPU: 0.0W, GPU: 63.1W) | Energy: 0.013094 kWh
+   Cost so far: R$ 0.009948 | Avg Rate -> R$ 0.000009/s | R$ 0.0006/min | R$ 0.0340/hr
+
+[2026-12-17 18:58:29] Running: 1083s | Wall Draw: 85.3W (CPU: 0.0W, GPU: 60.1W) | Energy: 0.013807 kWh
+   Cost so far: R$ 0.010490 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0349/hr
+
+[2026-12-17 18:58:59] Running: 1113s | Wall Draw: 19.6W (CPU: 0.0W, GPU: 2.2W) | Energy: 0.013970 kWh
+   Cost so far: R$ 0.010614 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0343/hr
+
+[2026-12-17 18:59:29] Running: 1143s | Wall Draw: 28.8W (CPU: 0.0W, GPU: 10.4W) | Energy: 0.014211 kWh
+   Cost so far: R$ 0.010797 | Avg Rate -> R$ 0.000009/s | R$ 0.0006/min | R$ 0.0340/hr
+
+[2026-12-17 18:59:59] Running: 1173s | Wall Draw: 19.5W (CPU: 0.0W, GPU: 2.2W) | Energy: 0.014374 kWh
+   Cost so far: R$ 0.010921 | Avg Rate -> R$ 0.000009/s | R$ 0.0006/min | R$ 0.0335/hr
+
+[2026-12-17 19:00:29] Running: 1203s | Wall Draw: 73.1W (CPU: 0.0W, GPU: 49.4W) | Energy: 0.014985 kWh
+   Cost so far: R$ 0.011385 | Avg Rate -> R$ 0.000009/s | R$ 0.0006/min | R$ 0.0341/hr
+
+[2026-12-17 19:00:59] Running: 1233s | Wall Draw: 79.1W (CPU: 0.0W, GPU: 54.6W) | Energy: 0.015645 kWh
+   Cost so far: R$ 0.011886 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0347/hr
+
+[2026-12-17 19:01:29] Running: 1263s | Wall Draw: 47.9W (CPU: 0.0W, GPU: 27.2W) | Energy: 0.016046 kWh
+   Cost so far: R$ 0.012191 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0347/hr
+
+[2026-12-17 19:02:00] Running: 1294s | Wall Draw: 68.2W (CPU: 0.0W, GPU: 45.0W) | Energy: 0.016616 kWh
+   Cost so far: R$ 0.012624 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0351/hr
+
+[2026-12-17 19:02:30] Running: 1324s | Wall Draw: 85.8W (CPU: 0.0W, GPU: 60.5W) | Energy: 0.017333 kWh
+   Cost so far: R$ 0.013169 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0358/hr
+
+[2026-12-17 19:03:00] Running: 1354s | Wall Draw: 19.7W (CPU: 0.0W, GPU: 2.3W) | Energy: 0.017497 kWh
+   Cost so far: R$ 0.013293 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0354/hr
+
+[2026-12-17 19:03:30] Running: 1384s | Wall Draw: 84.5W (CPU: 0.0W, GPU: 59.4W) | Energy: 0.018205 kWh
+   Cost so far: R$ 0.013831 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0360/hr
+
+[2026-12-17 19:04:00] Running: 1414s | Wall Draw: 19.6W (CPU: 0.0W, GPU: 2.2W) | Energy: 0.018368 kWh
+   Cost so far: R$ 0.013955 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0355/hr
+
+[2026-12-17 19:04:30] Running: 1444s | Wall Draw: 44.4W (CPU: 0.0W, GPU: 24.1W) | Energy: 0.018739 kWh
+   Cost so far: R$ 0.014237 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0355/hr
+
+[2026-12-17 19:05:00] Running: 1474s | Wall Draw: 19.4W (CPU: 0.0W, GPU: 2.1W) | Energy: 0.018901 kWh
+   Cost so far: R$ 0.014360 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0351/hr
+
+[2026-12-17 19:05:30] Running: 1504s | Wall Draw: 43.6W (CPU: 0.0W, GPU: 23.4W) | Energy: 0.019267 kWh
+   Cost so far: R$ 0.014638 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0350/hr
+
+[2026-12-17 19:06:00] Running: 1534s | Wall Draw: 84.5W (CPU: 0.0W, GPU: 59.3W) | Energy: 0.019972 kWh
+   Cost so far: R$ 0.015174 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0356/hr
+
+[2026-12-17 19:06:30] Running: 1564s | Wall Draw: 76.7W (CPU: 0.0W, GPU: 52.5W) | Energy: 0.020612 kWh
+   Cost so far: R$ 0.015660 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0360/hr
+
+[2026-12-17 19:07:01] Running: 1594s | Wall Draw: 75.9W (CPU: 0.0W, GPU: 51.8W) | Energy: 0.021246 kWh
+   Cost so far: R$ 0.016142 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0364/hr
+
+[2026-12-17 19:07:31] Running: 1625s | Wall Draw: 81.7W (CPU: 0.0W, GPU: 56.9W) | Energy: 0.021930 kWh
+   Cost so far: R$ 0.016661 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0369/hr
+
+[2026-12-17 19:08:01] Running: 1655s | Wall Draw: 51.8W (CPU: 0.0W, GPU: 30.5W) | Energy: 0.022363 kWh
+   Cost so far: R$ 0.016991 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0370/hr
+
+[2026-12-17 19:08:31] Running: 1685s | Wall Draw: 41.2W (CPU: 0.0W, GPU: 21.3W) | Energy: 0.022709 kWh
+   Cost so far: R$ 0.017253 | Avg Rate -> R$ 0.000010/s | R$ 0.0006/min | R$ 0.0369/hr
+
